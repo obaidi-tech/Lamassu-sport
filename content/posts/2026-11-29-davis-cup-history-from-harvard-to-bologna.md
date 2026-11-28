@@ -15,6 +15,8 @@ sources:
   - إي إس بي إن ديبورتيس (جدول الألقاب) | https://espndeportes.espn.com/tenis/nota/_/id/15996076/italia-tricampeona-de-la-copa-davis-como-quedo-la-tabla-historica-de-titulos-estados-unidos-australia-gran-bretana | موقع
   - كأس ديفيز (الموقع الرسمي) | https://www.daviscup.com/en/news/great-britain-v-spain-sf-recap | رسمي
 no_image: true
+getty: |
+  <a id='l3f5hGboQk5n2tHYNdHGWw' class='gie-single' href='https://www.gettyimages.com/detail/112089684' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'l3f5hGboQk5n2tHYNdHGWw',sig:'OXIKFsCISDf6Puan2kkj01S9rCNys3JsOGaxA1zTOvw=',w:'594px',h:'435px',items:'112089684',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-28-davis-cup-spain-beat-britain-final-italy.md
   - 2026-11-27-davis-cup-musetti-mensik-italy-lead.md
