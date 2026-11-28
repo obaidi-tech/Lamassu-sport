@@ -23,6 +23,8 @@ sources:
   - فرانس جو (الشراكات الأمنية) | https://www.francsjeux.com/en/2026/07/01/Competition-venues--Olympic-village--partnerships--or-where-is-Dakar-2026-at/111546/ | موقع
   - ياهو سبورتس (تجربة التنقل) | https://sports.yahoo.com/articles/went-historic-dakar-2026-youth-100911749.html | موقع
 no_image: true
+getty: |
+  <a id='H6MtQ958TR9xItdSPfsvNA' class='gie-single' href='https://www.gettyimages.com/detail/2302892372' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'H6MtQ958TR9xItdSPfsvNA',sig:'aUncfaZaZtEgJ2UGxfkMVLvjuo8lJLwh80z9XynYby8=',w:'594px',h:'376px',items:'2302892372',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-07-zein-hesham-third-gold-dakar.md
   - 2026-11-10-dakar-2026-100m-gulf-medals.md
@@ -36,6 +38,8 @@ related:
 تصدرت الصين جدول الميداليات بـ18 ذهبية و8 فضيات و7 برونزيات، تلتها اليابان بـ11 ذهبية، ثم روسيا بثماني ذهبيات. وجاءت بعدها مصر بست ذهبيات، ثم إثيوبيا والسنغال المضيفة بخمس ذهبيات لكل منهما.
 
 وحققت القارة الأفريقية حصيلة قياسية بلغت 76 ميدالية، وحلّت خمس دول أفريقية بين العشرة الأوائل. وشهدت الدورة الظهور الأول للووشو رياضةً أولمبية بميداليات.
+
+<a id='ErLWAa8WRjJUREroVBipIw' class='gie-single' href='https://www.gettyimages.com/detail/2302897926' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ErLWAa8WRjJUREroVBipIw',sig:'5kHvtnaht4ti8LI4e3mfa0ayAiya8eQ6k-x8lCv0l14=',w:'594px',h:'397px',items:'2302897926',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 ## المشاركة العربية
 
@@ -72,6 +76,8 @@ related:
 - **المجموعة الاقتصادية لدول غرب أفريقيا (إيكواس):** تبرعت بـ300 ألف دولار.
 
 وأسهم هذا الدعم في ملفين كانا الأكثر حساسية: التنقل بين المواقع الثلاثة، والأمن. فقد انضمت الحافلات القطرية إلى منظومة النقل المخصصة للوفود، بينما دعمت المعدات الأمنية والخبرات الأجنبية خطة شارك فيها نحو 15 ألف عنصر من قوات الدفاع والأمن السنغالية.
+
+<a id='3N0aWxITQzdo6dV-kyxEjw' class='gie-single' href='https://www.gettyimages.com/detail/2304626374' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'3N0aWxITQzdo6dV-kyxEjw',sig:'Uyc34gmS9IlFdhjXbCoXRvKMXiLEM8UoWtTFdlDxJgA=',w:'594px',h:'439px',items:'2304626374',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 ## التحديات
 
