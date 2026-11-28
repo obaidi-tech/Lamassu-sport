@@ -42,6 +42,10 @@ related:
 
 وكان النظام يمنح حامل اللقب ميزة كبيرة: ينتظر في أرضه، ويختار الملعب ونوع الأرضية، فيما تتنافس بقية المنتخبات على حق تحديه في «جولة التحدي». واستمر هذا النظام حتى 1971.
 
+وبعد انتهاء الاحتكار، انفتحت البطولة على أبطال جدد. ففي ديسمبر 1988، قاد بوريس بيكر ألمانيا الغربية إلى الفوز على السويد 4-1 في نهائي أقيم بمدينة غوتنبرغ السويدية، لتحرز ألمانيا أول ألقابها.
+
+<a id='xu-OXAWFQsdhdQBuxTN6CA' class='gie-single' href='https://www.gettyimages.com/detail/2242127863' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'xu-OXAWFQsdhdQBuxTN6CA',sig:'UHrCwAFDetHYYMkSVuqn5hLqQCmgsaxMyZcAiRxc9J8=',w:'594px',h:'391px',items:'2242127863',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## إيطاليا وإسبانيا تدخلان التاريخ
 
 أحرزت إيطاليا لقبها الأول عام 1976 بالفوز على تشيلي 4-1 في سانتياغو، بقيادة القائد نيكولا بيترانجيلي. وكان نجم تلك المواجهة أدريانو باناتا بثلاثة انتصارات، اثنان في الفردي وواحد في الزوجي. ويسمي الإيطاليون الكأس «إنسالاتييرا»، أي وعاء السلطة، لشكلها.
