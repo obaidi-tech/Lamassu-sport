@@ -13,6 +13,8 @@ sources:
   - الجزيرة الإنجليزية (يونايتد - برنتفورد) | https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut | موقع
   - سبورت رادار (النتائج) | | بيانات
 no_image: true
+getty: |
+  <a id='yvfnffQTSpdQD9FN0BxbrA' class='gie-single' href='https://www.gettyimages.com/detail/2307249131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'yvfnffQTSpdQD9FN0BxbrA',sig:'Hfc1ueylCbrpE2ds-nN-t1z5hCAe5Sc6lBxzD1oMB9A=',w:'594px',h:'396px',items:'2307249131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-28-brentford-thrash-man-united-old-trafford.md
   - 2026-11-28-friday-europe-leagues-roundup.md
