@@ -9,6 +9,8 @@ sources:
   - تنس ميجورز | https://www.tennismajors.com/others-news/davis-cup-news/jodar-and-alcaraz-send-spain-past-great-britain-into-davis-cup-final-against-italy-867936.html | موقع
   - الشرق الأوسط الإنجليزية | https://english.aawsat.com/sports/5346679-alcaraz-leads-spain-davis-cup-final-showdown-italy | صحيفة
 no_image: true
+getty: |
+  <a id='_GWK5DakTa1WwNjySE0vUA' class='gie-single' href='https://www.gettyimages.com/detail/2307240803' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_GWK5DakTa1WwNjySE0vUA',sig:'kAPfJrmXLeVfHGKdqHUp3SVGPeffxCl_UOwh-mY9B5c=',w:'594px',h:'396px',items:'2307240803',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-27-davis-cup-musetti-mensik-italy-lead.md
 ---
