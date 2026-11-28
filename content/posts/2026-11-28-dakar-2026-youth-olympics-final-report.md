@@ -24,7 +24,7 @@ sources:
   - ياهو سبورتس (تجربة التنقل) | https://sports.yahoo.com/articles/went-historic-dakar-2026-youth-100911749.html | موقع
 no_image: true
 getty: |
-  <a id='H6MtQ958TR9xItdSPfsvNA' class='gie-single' href='https://www.gettyimages.com/detail/2302892372' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'H6MtQ958TR9xItdSPfsvNA',sig:'aUncfaZaZtEgJ2UGxfkMVLvjuo8lJLwh80z9XynYby8=',w:'594px',h:'376px',items:'2302892372',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='-3a2EtNAQrpizyvBwZP3hw' class='gie-single' href='https://www.gettyimages.com/detail/2302892372' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'-3a2EtNAQrpizyvBwZP3hw',sig:'W8dfsMsZu6f24vpDNLRtBWvCExxRdQWiWEfKwmd3uzQ=',w:'594px',h:'376px',items:'2302892372',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-07-zein-hesham-third-gold-dakar.md
   - 2026-11-10-dakar-2026-100m-gulf-medals.md
