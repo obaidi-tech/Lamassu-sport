@@ -65,6 +65,8 @@ related:
 - **قطر:** برونزية دانة سالم في سباق 100 متر.
 - **البحرين:** شاركت في السباحة والمبارزة والمصارعة الشاطئية، وحقق سباحاها أرقاماً شخصية جديدة.
 
+<a id='V-EjOYyNSapDge9NmnJZ2w' class='gie-single' href='https://www.gettyimages.com/detail/2304611318' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'V-EjOYyNSapDge9NmnJZ2w',sig:'u2FcT34kPtBEMzYydqEwHS8Swul0dtPB8lIRCaUxLyI=',w:'594px',h:'393px',items:'2304611318',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## الدعم الدولي في التنظيم
 
 اعتمدت السنغال في تنظيم الدورة على شراكات مع دول ومؤسسات عدة، أبرزها:
