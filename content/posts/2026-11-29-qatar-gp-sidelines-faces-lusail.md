@@ -3,7 +3,7 @@ title: "على هامش جائزة قطر: وجوه في لوسيل"
 category: other_sports
 label: تقرير خاص
 date: 2026-11-29 23:55
-excerpt: "زاوية مصورة من حلبة لوسيل الدولية: نجوم وضيوف حضروا جائزة قطر الكبرى للفورمولا 1، من بول بوغبا على شبكة الانطلاق إلى لويس هاميلتون في البادوك."
+excerpt: "زاوية مصورة من حلبة لوسيل الدولية: نجوم وضيوف حضروا جائزة قطر الكبرى للفورمولا 1، من بول بوغبا ومسعود أوزيل إلى لويس هاميلتون وماكس فيرستابن."
 tags: [الفورمولا 1]
 sources:
   - صور غيتي إيمجز (التضمين الرسمي) | | ناقل
@@ -21,6 +21,18 @@ getty: |
 ## بوغبا على شبكة الانطلاق
 
 ظهر لاعب الوسط الفرنسي بول بوغبا، بطل العالم مع منتخب بلاده عام 2018، على شبكة الانطلاق قبل بدء السباق، متابعاً الاستعدادات الأخيرة للسائقين. وكان بوغبا قد تصدّر الأخبار هذا الأسبوع بدعوته ناديه السابق مانشستر يونايتد إلى منح مدربه الوقت، على غرار ما فعله آرسنال.
+
+## أوزيل في البادوك
+
+<a id='8G4_mSyYStNDV0ac-l-jiw' class='gie-single' href='https://www.gettyimages.com/detail/2307378497' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'8G4_mSyYStNDV0ac-l-jiw',sig:'-OHazylP2MSMFQ8WYnurj4C0pxBgn6R5Yqh4yUNOtlg=',w:'447px',h:'594px',items:'2307378497',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وصل الألماني مسعود أوزيل، بطل العالم مع منتخب بلاده عام 2014 ولاعب ريال مدريد وآرسنال السابق، إلى البادوك قبل انطلاق السباق.
+
+## فيرستابن ورايندرز
+
+<a id='BxWvBpvQQTFSCcbU4bFuBQ' class='gie-single' href='https://www.gettyimages.com/detail/2307389184' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BxWvBpvQQTFSCcbU4bFuBQ',sig:'CgfIEzTad1kdlOtfFFkMQo91M22FElxeeX1vUX19qDI=',w:'594px',h:'396px',items:'2307389184',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+والتقط ماكس فيرستابن، سائق ريد بول، صورة مع مواطنه الهولندي تيجاني رايندرز، لاعب وسط منتخب هولندا، قبل السباق الذي أنهاه رابعاً وحسم به وصافة بطولة السائقين.
 
 ## هاميلتون في البادوك
 
@@ -41,5 +53,9 @@ getty: |
 <a id='_cTRnJenTjZSaDXTn8BAWQ' class='gie-single' href='https://www.gettyimages.com/detail/2249001720' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_cTRnJenTjZSaDXTn8BAWQ',sig:'klurjk9gT9Rv22_JvbfxIr2dETFG1ybxcgRc-hVFq6w=',w:'594px',h:'396px',items:'2249001720',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 **من نسخة 2025:** راسل ورفيقته في بادوك لوسيل خلال عطلة جائزة قطر العام الماضي.
+
+<a id='mWA1F8M6R6FjLgsz2GXe-Q' class='gie-single' href='https://www.gettyimages.com/detail/2249188304' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'mWA1F8M6R6FjLgsz2GXe-Q',sig:'nRzqUjaF5-ig4pLjFzisolVVnWoEe6e3UeongnJtOI0=',w:'594px',h:'396px',items:'2249188304',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+**من نسخة 2025:** المذيعة البريطانية مايا جاما في مرآب ريد بول قبل سباق العام الماضي.
 
 > **ملاحظة لاماسو:** هذه الزاوية مفتوحة، وسنضيف إليها صوراً أخرى من عطلة السباق.
