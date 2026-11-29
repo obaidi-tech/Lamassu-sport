@@ -38,6 +38,10 @@ getty: |
 
 وصل الألماني مسعود أوزيل، بطل العالم مع منتخب بلاده عام 2014 ولاعب ريال مدريد وآرسنال السابق، إلى البادوك قبل انطلاق السباق.
 
+<a id='MWP2g_O-RRhND4D6ddq9Fw' class='gie-single' href='https://www.gettyimages.com/detail/2307364827' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'MWP2g_O-RRhND4D6ddq9Fw',sig:'4VTSAuLDhLm-IJTOmGnw4uqLCAqQQB3gi_54an93dR8=',w:'594px',h:'396px',items:'2307364827',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+ومن ألمانيا أيضاً، حضر يوليان دراكسلر، زميل أوزيل في المنتخب المتوج بكأس العالم 2014، إلى البادوك قبل السباق.
+
 ## فيرستابن ورايندرز
 
 <a id='BxWvBpvQQTFSCcbU4bFuBQ' class='gie-single' href='https://www.gettyimages.com/detail/2307389184' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BxWvBpvQQTFSCcbU4bFuBQ',sig:'CgfIEzTad1kdlOtfFFkMQo91M22FElxeeX1vUX19qDI=',w:'594px',h:'396px',items:'2307389184',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
@@ -49,6 +53,12 @@ getty: |
 <a id='zL6MvKeLRVBtCUqw94nAFw' class='gie-single' href='https://www.gettyimages.com/detail/2307352141' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'zL6MvKeLRVBtCUqw94nAFw',sig:'w6AD0pd_bsPF09qb-LE1zSPMhd8iKQ6Sui5ywERf16I=',w:'396px',h:'594px',items:'2307352141',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 وصل لويس هاميلتون، سائق فيراري وبطل العالم سبع مرات، إلى البادوك قبل السباق بإطلالته المعتادة التي تحظى دائماً باهتمام المصورين، قبل أن ينهي السباق في المركز السادس.
+
+## ديرولو يوم التجارب التأهيلية
+
+<a id='fF0Gd-umSMZsYJa8NuHFkA' class='gie-single' href='https://www.gettyimages.com/detail/2307277396' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fF0Gd-umSMZsYJa8NuHFkA',sig:'HffS2cC70SkONa9BCsozP3rbdVVmUO40-RG-0zK1n0M=',w:'594px',h:'396px',items:'2307277396',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+ومن عالم الموسيقى، تجوّل المغني الأمريكي جيسون ديرولو في البادوك يوم السبت خلال التجارب التأهيلية التي انتزع فيها جورج راسل مركز الانطلاق الأول.
 
 ## ضيوف البادوك
 
