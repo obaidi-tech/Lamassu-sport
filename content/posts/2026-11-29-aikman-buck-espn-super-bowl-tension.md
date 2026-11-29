@@ -12,6 +12,8 @@ sources:
   - فوربس | https://www.forbes.com/sites/johncassillo/2026/10/15/why-espn-is-handling-joe-buck-troy-aikman-contracts-differently/ | مجلة
   - شيكاغو صن تايمز | https://chicago.suntimes.com/sports-media/2026/11/26/espn-joe-buck-troy-aikman-super-bowl-jimmy-pitaro-roger-goodell-josh-damaro-mike-greenberg-mike-golic | صحيفة
 no_image: true
+getty: |
+  <a id='Q_vsRrCSRf5t7jQlS2i0og' class='gie-single' href='https://www.gettyimages.com/detail/2302185448' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Q_vsRrCSRf5t7jQlS2i0og',sig:'rRuuLKVb-XMzJttE7gEwsHC68eJ45nA6672lfAaUfLM=',w:'594px',h:'396px',items:'2302185448',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 يقترب أشهر ثنائي في تعليق مباريات دوري كرة القدم الأمريكية (NFL) من الافتراق بعد ربع قرن من العمل المشترك، إذ يواصل المعلق جو بك والمحلل تروي أيكمان عملهما معاً في برنامج «مونداي نايت فوتبول» على شبكة ESPN، وسط توتر علني بينهما، قبل أسابيع من أول سوبر بول تنقله الشبكة في تاريخها.
