@@ -11,6 +11,8 @@ sources:
   - سوارا غاروت (الهدف العكسي) | https://suaragarut.id/en/frimpong-own-goal-everton-liverpool-derby | موقع
   - إيفرتون (الموقع الرسمي) | https://www.evertonfc.com/news/2026/november/29/live-blog--merseyside-derby | رسمي
 no_image: true
+getty: |
+  <a id='Zk7L4KiyTJJw9Sq0Cnvopw' class='gie-single' href='https://www.gettyimages.com/detail/2307362079' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Zk7L4KiyTJJw9Sq0Cnvopw',sig:'5uIbbGvK6AAR6xl3uex7naJ_Jqk5nzQlt_CxSON7944=',w:'594px',h:'396px',items:'2307362079',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 انتهى ديربي ميرسيسايد بين إيفرتون وضيفه ليفربول بالتعادل 1-1، اليوم الأحد على ملعب هيل ديكنسون، في الجولة الثانية عشرة من الدوري الإنجليزي الممتاز.
