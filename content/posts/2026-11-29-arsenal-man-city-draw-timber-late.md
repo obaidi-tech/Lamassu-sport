@@ -13,6 +13,8 @@ sources:
 related:
   - 2026-11-29-sunday-preview-davis-qatar-arsenal-city.md
 no_image: true
+getty: |
+  <a id='Rc40egOsQTVCrMyAW2n3Fg' class='gie-single' href='https://www.gettyimages.com/detail/2306899160' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Rc40egOsQTVCrMyAW2n3Fg',sig:'-y0NCr9zalNaHgl9U05Sks681TOqT_06_BHFJizvg2c=',w:'594px',h:'364px',items:'2306899160',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 تعادل أرسنال مع ضيفه مانشستر سيتي 2-2، اليوم الأحد في ملعب الإمارات بلندن، في الجولة الثانية عشرة من الدوري الإنجليزي الممتاز، بعدما عاد أصحاب الأرض في النتيجة مرتين، آخرهما قبل سبع دقائق من النهاية.
