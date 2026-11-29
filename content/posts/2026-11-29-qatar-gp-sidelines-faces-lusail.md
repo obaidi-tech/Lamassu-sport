@@ -1,0 +1,45 @@
+---
+title: "على هامش جائزة قطر: وجوه في لوسيل"
+category: other_sports
+label: تقرير خاص
+date: 2026-11-29 23:55
+excerpt: "زاوية مصورة من حلبة لوسيل الدولية: نجوم وضيوف حضروا جائزة قطر الكبرى للفورمولا 1، من بول بوغبا على شبكة الانطلاق إلى لويس هاميلتون في البادوك."
+tags: [الفورمولا 1]
+sources:
+  - صور غيتي إيمجز (التضمين الرسمي) | | ناقل
+  - غي بي بلوغ (رفيقة ساينز) | https://www.gpblog.com/en/lifestyle/getting-to-know-rebecca-donaldson-carlos-sainzs-girlfriend | موقع
+related:
+  - 2026-11-29-antonelli-wins-qatar-gp-verstappen-second.md
+  - 2026-11-27-pogba-united-arsenal-patience.md
+no_image: true
+getty: |
+  <a id='JmPI_uqqTth9PdLgUMIbKQ' class='gie-single' href='https://www.gettyimages.com/detail/2307382378' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'JmPI_uqqTth9PdLgUMIbKQ',sig:'y7ojXgj7-lqPtROlGPswigd6Oai-IjpLzAJIJdRwvdI=',w:'594px',h:'396px',items:'2307382378',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+---
+
+لا تقتصر جائزة قطر الكبرى على ما يجري فوق المسار؛ ففي البادوك وعلى شبكة الانطلاق بحلبة لوسيل الدولية، حضر نجوم من رياضات أخرى وضيوف من عالم الفورمولا 1 ليعيشوا أجواء الجولة قبل الأخيرة من الموسم، التي انتهت بفوز كيمي أنتونيلي. هذه زاوية مصورة نحدّثها تباعاً.
+
+## بوغبا على شبكة الانطلاق
+
+ظهر لاعب الوسط الفرنسي بول بوغبا، بطل العالم مع منتخب بلاده عام 2018، على شبكة الانطلاق قبل بدء السباق، متابعاً الاستعدادات الأخيرة للسائقين. وكان بوغبا قد تصدّر الأخبار هذا الأسبوع بدعوته ناديه السابق مانشستر يونايتد إلى منح مدربه الوقت، على غرار ما فعله آرسنال.
+
+## هاميلتون في البادوك
+
+<a id='zL6MvKeLRVBtCUqw94nAFw' class='gie-single' href='https://www.gettyimages.com/detail/2307352141' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'zL6MvKeLRVBtCUqw94nAFw',sig:'w6AD0pd_bsPF09qb-LE1zSPMhd8iKQ6Sui5ywERf16I=',w:'396px',h:'594px',items:'2307352141',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وصل لويس هاميلتون، سائق فيراري وبطل العالم سبع مرات، إلى البادوك قبل السباق بإطلالته المعتادة التي تحظى دائماً باهتمام المصورين، قبل أن ينهي السباق في المركز السادس.
+
+## ضيوف البادوك
+
+<a id='SrMqO8n0TjFyuoJBd4nFmA' class='gie-single' href='https://www.gettyimages.com/detail/2307352162' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'SrMqO8n0TjFyuoJBd4nFmA',sig:'HXivor64jXrJH_7WY7RLBJPTGxDNL3EAaJXciIVDits=',w:'396px',h:'594px',items:'2307352162',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+حضرت رفيقة سائق ويليامز كارلوس ساينز، عارضة الأزياء الاسكتلندية، إلى البادوك يوم السباق، وهي من الوجوه المعتادة في جولات البطولة.
+
+<a id='msAjkDT6RiRRrhPPZxj5qg' class='gie-single' href='https://www.gettyimages.com/detail/2307354202' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'msAjkDT6RiRRrhPPZxj5qg',sig:'uASEJ8Bbbitri2efPESjFWSWjzPH_RRZxd-l2T0PJz8=',w:'396px',h:'594px',items:'2307354202',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+كما حضرت رفيقة جورج راسل، سائق مرسيدس الذي انطلق من المركز الأول وأنهى السباق ثانياً.
+
+<a id='_cTRnJenTjZSaDXTn8BAWQ' class='gie-single' href='https://www.gettyimages.com/detail/2249001720' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_cTRnJenTjZSaDXTn8BAWQ',sig:'klurjk9gT9Rv22_JvbfxIr2dETFG1ybxcgRc-hVFq6w=',w:'594px',h:'396px',items:'2249001720',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+**من نسخة 2025:** راسل ورفيقته في بادوك لوسيل خلال عطلة جائزة قطر العام الماضي.
+
+> **ملاحظة لاماسو:** هذه الزاوية مفتوحة، وسنضيف إليها صوراً أخرى من عطلة السباق.
