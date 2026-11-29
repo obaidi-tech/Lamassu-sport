@@ -74,6 +74,12 @@ getty: |
 
 ومن تركيا، وصل الممثلان فخرية أوجن وبوراك أوزجيفيت إلى البادوك قبل السباق، وهما من أشهر وجوه الدراما التركية لدى الجمهور العربي.
 
+## صانعة المحتوى بيلا جيمس
+
+<a id='bHCeOYh3QHJK-5Lv1b_hFA' class='gie-single' href='https://www.gettyimages.com/detail/2307116583' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'bHCeOYh3QHJK-5Lv1b_hFA',sig:'dHqaMiIo3B-Za91e_M4ga2CUj7JZXUS79oktZQ_vXJc=',w:'412px',h:'594px',items:'2307116583',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وحضرت البريطانية بيلا جيمس، صانعة المحتوى ومقدمة البرامج المتخصصة في الفورمولا 1 على منصات التواصل، إلى البادوك منذ يوم التجارب الحرة الجمعة.
+
 ## ضيوف البادوك
 
 <a id='SrMqO8n0TjFyuoJBd4nFmA' class='gie-single' href='https://www.gettyimages.com/detail/2307352162' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'SrMqO8n0TjFyuoJBd4nFmA',sig:'HXivor64jXrJH_7WY7RLBJPTGxDNL3EAaJXciIVDits=',w:'396px',h:'594px',items:'2307352162',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
