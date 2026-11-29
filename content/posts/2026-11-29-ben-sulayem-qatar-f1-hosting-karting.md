@@ -11,6 +11,8 @@ sources:
 related:
   - 2026-11-29-antonelli-wins-qatar-gp-verstappen-second.md
 no_image: true
+getty: |
+  <a id='hH2OMZcCR_lcvkJhs0ptIw' class='gie-single' href='https://www.gettyimages.com/detail/2307350136' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'hH2OMZcCR_lcvkJhs0ptIw',sig:'k48YH2pe67NIJvZ0xnQNYUszJYSUd4o2Iu0tnZgRNkk=',w:'594px',h:'396px',items:'2307350136',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 أكد محمد بن سليم، رئيس الاتحاد الدولي للسيارات (FIA)، أن قطر تمتلك منظومة متكاملة لاستضافة سباقات الفورمولا 1، تجمع بين كفاءة التنظيم وسهولة الوصول إلى الحلبة والخروج منها، وتوفير بيئة مريحة للسائقين والفرق، وذلك في تصريحات لوكالة الأنباء القطرية (قنا) وفي مؤتمر صحفي بحلبة لوسيل الدولية عقب سباق جائزة قطر الكبرى.
