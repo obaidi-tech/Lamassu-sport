@@ -11,6 +11,8 @@ sources:
   - سوفاسكور | https://www.sofascore.com/news/raphinha-scores-a-hat-trick-as-barcelona-beat-deportivo-5-1 | موقع
   - سبورت رادار (الترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='iECEdLf5SHR6yA-2YrxDZQ' class='gie-single' href='https://www.gettyimages.com/detail/2306899260' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'iECEdLf5SHR6yA-2YrxDZQ',sig:'AD_8G8Fa8ER2jX0kYFaCQjF728x6lJ_dZKMLfrOceuI=',w:'594px',h:'396px',items:'2306899260',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 سجّل البرازيلي رافينيا ثلاثية في الشوط الثاني، وقاد برشلونة للفوز على مضيفه ديبورتيفو لاكورونيا 5-1، اليوم الأحد في ملعب أبانكا ريازور، في الجولة الرابعة عشرة من الدوري الإسباني، ليبتعد الفريق الكتالوني بفارق خمس نقاط في الصدارة.
