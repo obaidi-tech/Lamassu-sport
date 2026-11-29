@@ -22,6 +22,16 @@ getty: |
 
 ظهر لاعب الوسط الفرنسي بول بوغبا، بطل العالم مع منتخب بلاده عام 2018، على شبكة الانطلاق قبل بدء السباق، متابعاً الاستعدادات الأخيرة للسائقين. وكان بوغبا قد تصدّر الأخبار هذا الأسبوع بدعوته ناديه السابق مانشستر يونايتد إلى منح مدربه الوقت، على غرار ما فعله آرسنال.
 
+<a id='p1HXaRN-RzZsbw8ynYUhlw' class='gie-single' href='https://www.gettyimages.com/detail/2307382983' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'p1HXaRN-RzZsbw8ynYUhlw',sig:'KrZ5dqaSIdrYWUfTEpNsYc-G7tb940jmV7jeeldmMRw=',w:'594px',h:'396px',items:'2307382983',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+ورافق بوغبا في ممر الصيانة زميله السابق في مانشستر يونايتد، المدافع الإنجليزي ريو فرديناند.
+
+## فرديناند وكولابينتو
+
+<a id='eb6Kek4FTfZYQfqEGtyUfg' class='gie-single' href='https://www.gettyimages.com/detail/2307372044' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'eb6Kek4FTfZYQfqEGtyUfg',sig:'vNmnvIvmNzV1Tk9a0MpiVBK9L7PK9YX4etgSrGFLFtA=',w:'594px',h:'396px',items:'2307372044',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وتبادل فرديناند الحديث مع الأرجنتيني فرانكو كولابينتو، سائق ألبين، في ممر الصيانة قبل انطلاق السباق.
+
 ## أوزيل في البادوك
 
 <a id='8G4_mSyYStNDV0ac-l-jiw' class='gie-single' href='https://www.gettyimages.com/detail/2307378497' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'8G4_mSyYStNDV0ac-l-jiw',sig:'-OHazylP2MSMFQ8WYnurj4C0pxBgn6R5Yqh4yUNOtlg=',w:'447px',h:'594px',items:'2307378497',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
@@ -50,12 +60,5 @@ getty: |
 
 كما حضرت رفيقة جورج راسل، سائق مرسيدس الذي انطلق من المركز الأول وأنهى السباق ثانياً.
 
-<a id='_cTRnJenTjZSaDXTn8BAWQ' class='gie-single' href='https://www.gettyimages.com/detail/2249001720' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_cTRnJenTjZSaDXTn8BAWQ',sig:'klurjk9gT9Rv22_JvbfxIr2dETFG1ybxcgRc-hVFq6w=',w:'594px',h:'396px',items:'2249001720',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
-
-**من نسخة 2025:** راسل ورفيقته في بادوك لوسيل خلال عطلة جائزة قطر العام الماضي.
-
-<a id='nvn7tDMJSQ5Ux9EZs1KdqA' class='gie-single' href='https://www.gettyimages.com/detail/2249179928' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'nvn7tDMJSQ5Ux9EZs1KdqA',sig:'ycBhbH61el4xiI9l_NZQWni_dipYpcD6YazFEjnMj6g=',w:'594px',h:'396px',items:'2249179928',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
-
-**من نسخة 2025:** المذيعة البريطانية مايا جاما في لوسيل قبل سباق العام الماضي.
 
 > **ملاحظة لاماسو:** هذه الزاوية مفتوحة، وسنضيف إليها صوراً أخرى من عطلة السباق.
