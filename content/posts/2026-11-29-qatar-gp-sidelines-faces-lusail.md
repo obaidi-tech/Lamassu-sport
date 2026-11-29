@@ -54,11 +54,25 @@ getty: |
 
 وصل لويس هاميلتون، سائق فيراري وبطل العالم سبع مرات، إلى البادوك قبل السباق بإطلالته المعتادة التي تحظى دائماً باهتمام المصورين، قبل أن ينهي السباق في المركز السادس.
 
-## ديرولو يوم التجارب التأهيلية
+## ديرولو من البادوك إلى المسرح
 
 <a id='fF0Gd-umSMZsYJa8NuHFkA' class='gie-single' href='https://www.gettyimages.com/detail/2307277396' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fF0Gd-umSMZsYJa8NuHFkA',sig:'HffS2cC70SkONa9BCsozP3rbdVVmUO40-RG-0zK1n0M=',w:'594px',h:'396px',items:'2307277396',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 ومن عالم الموسيقى، تجوّل المغني الأمريكي جيسون ديرولو في البادوك يوم السبت خلال التجارب التأهيلية التي انتزع فيها جورج راسل مركز الانطلاق الأول.
+
+<a id='_GD4DI5KSNFWnXAe9pVIUg' class='gie-single' href='https://www.gettyimages.com/detail/2307268752' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_GD4DI5KSNFWnXAe9pVIUg',sig:'4JHBgzl_EjaAI5j-VpRCBq9HybW1g221lcM5UMyFVKk=',w:'396px',h:'594px',items:'2307268752',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وزار ديرولو مرآب فريق ريسينغ بولز خلال الحصة نفسها.
+
+<a id='THKzFmmLSht1zSrz_Y7sZQ' class='gie-single' href='https://www.gettyimages.com/detail/2307409624' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'THKzFmmLSht1zSrz_Y7sZQ',sig:'irNqwLOViCJ6ZCNPXbkEbHoMWk6h0jQHDl6j6lWYWZk=',w:'594px',h:'399px',items:'2307409624',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+وفي ختام عطلة السباق، أحيا ديرولو الحفل الموسيقي الذي أقيم في الحلبة بعد السباق مساء الأحد.
+
+## نجما الدراما التركية
+
+<a id='HY1xZkldTNRXFGPEJIroPA' class='gie-single' href='https://www.gettyimages.com/detail/2307379349' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'HY1xZkldTNRXFGPEJIroPA',sig:'UWu0TnqE-mI-SG9cofDYzKfL59FQg5jEKKxRPZww1kE=',w:'594px',h:'405px',items:'2307379349',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+ومن تركيا، وصل الممثلان فخرية أوجن وبوراك أوزجيفيت إلى البادوك قبل السباق، وهما من أشهر وجوه الدراما التركية لدى الجمهور العربي.
 
 ## ضيوف البادوك
 
