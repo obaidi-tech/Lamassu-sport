@@ -24,6 +24,8 @@ getty: |
 
 وعرض أنتونيلي على فريقه، قبل نحو 15 لفة من النهاية، أن يفسح الطريق لزميله ليكسب النقاط الإضافية في صراعه على المراكز المتقدمة في الترتيب العام، لكنه واصل حتى خط النهاية وحقق أول فوز له منذ تتويجه باللقب.
 
+<a id='5cl5UCVYSeZPB4Q4Ma7gjg' class='gie-single' href='https://www.gettyimages.com/detail/2307148900' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'5cl5UCVYSeZPB4Q4Ma7gjg',sig:'LxpR0Wi8jlto6-lwPvIKHPTbLtNe6VLsLnuxfwohiHg=',w:'594px',h:'396px',items:'2307148900',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## العشرة الأوائل
 
 | المركز | السائق | الفريق | الفارق |
