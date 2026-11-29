@@ -54,8 +54,8 @@ getty: |
 
 **من نسخة 2025:** راسل ورفيقته في بادوك لوسيل خلال عطلة جائزة قطر العام الماضي.
 
-<a id='mWA1F8M6R6FjLgsz2GXe-Q' class='gie-single' href='https://www.gettyimages.com/detail/2249188304' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'mWA1F8M6R6FjLgsz2GXe-Q',sig:'nRzqUjaF5-ig4pLjFzisolVVnWoEe6e3UeongnJtOI0=',w:'594px',h:'396px',items:'2249188304',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+<a id='nvn7tDMJSQ5Ux9EZs1KdqA' class='gie-single' href='https://www.gettyimages.com/detail/2249179928' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'nvn7tDMJSQ5Ux9EZs1KdqA',sig:'ycBhbH61el4xiI9l_NZQWni_dipYpcD6YazFEjnMj6g=',w:'594px',h:'396px',items:'2249179928',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
-**من نسخة 2025:** المذيعة البريطانية مايا جاما في مرآب ريد بول قبل سباق العام الماضي.
+**من نسخة 2025:** المذيعة البريطانية مايا جاما في لوسيل قبل سباق العام الماضي.
 
 > **ملاحظة لاماسو:** هذه الزاوية مفتوحة، وسنضيف إليها صوراً أخرى من عطلة السباق.
