@@ -12,6 +12,8 @@ sources:
 related:
   - 2026-11-28-russell-pole-qatar-gp.md
 no_image: true
+getty: |
+  <a id='i8vBYuTAS1NWaRPbY7mwYg' class='gie-single' href='https://www.gettyimages.com/detail/2307397568' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'i8vBYuTAS1NWaRPbY7mwYg',sig:'zxL4GwbtEVUlAW2vhgeCd25Co9Tfph3k2IdG0nSY1no=',w:'594px',h:'396px',items:'2307397568',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 فاز الإيطالي كيمي أنتونيلي، بطل العالم لهذا الموسم، بسباق جائزة قطر الكبرى للفورمولا 1 اليوم الأحد على حلبة لوسيل الدولية، في الجولة قبل الأخيرة من الموسم، متقدماً بفارق 31.476 ثانية على زميله في مرسيدس جورج راسل، فيما أكمل الأسترالي أوسكار بياستري (مكلارين) منصة التتويج.
