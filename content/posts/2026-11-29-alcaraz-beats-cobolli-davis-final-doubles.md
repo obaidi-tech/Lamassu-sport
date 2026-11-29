@@ -10,6 +10,7 @@ sources:
   - تنس ماجورز | https://www.tennismajors.com/others-news/davis-cup-news/alcaraz-beats-cobolli-to-send-davis-cup-final-to-deciding-doubles-867984.html | موقع
   - تنس ماجورز (المباراة الأولى) | https://www.tennismajors.com/others-news/davis-cup-news/musetti-beats-ailing-jodar-to-give-italy-the-lead-in-davis-cup-final-867972.html | موقع
 related:
+  - 2026-11-30-italy-win-fourth-straight-davis-cup.md
   - 2026-11-28-davis-cup-spain-beat-britain-final-italy.md
   - 2026-11-29-davis-cup-history-from-harvard-to-bologna.md
 no_image: true
@@ -35,6 +36,6 @@ getty: |
 |---|---|
 | موزيتي (إيطاليا) × خودار (إسبانيا) | 6-7 (4)، 6-2، 6-1 |
 | ألكاراز (إسبانيا) × كوبولي (إيطاليا) | 6-2، 7-6 (4) |
-| فافاسوري وموزيتي × ألكاراز وغرانويرز | تُلعب الآن |
+| فافاسوري وموزيتي × ألكاراز وغرانويرز | 6-2، 7-5 لإيطاليا |
 
-وسنوافيكم بنتيجة الزوجي فور انتهائها.
+> **تحديث:** فازت إيطاليا بمباراة الزوجي وتوّجت باللقب للمرة الرابعة توالياً. التفاصيل في خبرنا: «إيطاليا تتوج بكأس ديفيز للمرة الرابعة توالياً».
