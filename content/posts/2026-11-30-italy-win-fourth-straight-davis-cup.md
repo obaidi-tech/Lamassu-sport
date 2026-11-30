@@ -22,6 +22,8 @@ getty: |
 
 ## زوجي حاسم
 
+<a id='1c0ahN76SRpM5iO3ilpYhg' class='gie-single' href='https://www.gettyimages.com/detail/2307423492' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'1c0ahN76SRpM5iO3ilpYhg',sig:'f1v0udmHiq8bdtb7H_iJaoeOODUjF5P1h3lM5p8fgWQ=',w:'594px',h:'396px',items:'2307423492',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 كسر الثنائي الإيطالي إرسال منافسيه مرتين في المجموعة الأولى، ثم حسم الثانية 7-5 في مباراة استمرت ساعة و39 دقيقة، وأنهى فافاسوري اللقاء بإرسال ساحق في أول فرصة لحسم اللقب. وكان ألكاراز وغرانويرز على بُعد نقطة واحدة من فرض مجموعة ثالثة.
 
 وقال موزيتي بعد الفوز إن الثنائي قدّم «واحدة من أفضل مباريات الزوجي» في مسيرته.
