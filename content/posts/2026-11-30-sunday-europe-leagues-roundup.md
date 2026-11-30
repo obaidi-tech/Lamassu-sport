@@ -27,6 +27,8 @@ related:
   - 2026-11-29-raphinha-hat-trick-barcelona-deportivo.md
   - 2026-11-29-roma-thrash-monza-soule-brace.md
 no_image: true
+getty: |
+  <a id='XB1WYpKnTUBxFLuC3MQ8kQ' class='gie-single' href='https://www.gettyimages.com/detail/2307414173' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'XB1WYpKnTUBxFLuC3MQ8kQ',sig:'9xneABs2FJ2Buufv5INem2xmXaEkKoUXW8nuEVKZmpg=',w:'594px',h:'405px',items:'2307414173',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 شهد يوم الأحد 29 نوفمبر 20 مباراة في الدوريات الأوروبية الخمسة الكبرى، أبرزها سقوط متصدر الدوري الألماني بوروسيا دورتموند على أرضه، واكتساح كومو ليوفنتوس. ونشرنا أخباراً مستقلة عن أربع مباريات: تعادل أرسنال ومانشستر سيتي 2-2، وتعادل ديربي ميرسيسايد 1-1، وثلاثية رافينيا في فوز برشلونة على ديبورتيفو 5-1، وفوز روما على مونزا 4-0.
