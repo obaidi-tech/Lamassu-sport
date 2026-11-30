@@ -14,6 +14,8 @@ related:
   - 2026-11-28-davis-cup-spain-beat-britain-final-italy.md
   - 2026-11-29-davis-cup-history-from-harvard-to-bologna.md
 no_image: true
+getty: |
+  <a id='KJPa4-MHR5d9_7ZvO8qduw' class='gie-single' href='https://www.gettyimages.com/detail/2307428561' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'KJPa4-MHR5d9_7ZvO8qduw',sig:'KhfdnAAc70kD-US2EPqjO2mCA5GN5A06Eu7v-zje6DY=',w:'594px',h:'396px',items:'2307428561',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 توّجت إيطاليا بلقب كأس ديفيز للمرة الرابعة توالياً، بعد فوزها على إسبانيا 2-1 في النهائي الذي أقيم مساء الأحد في بولونيا، إثر تغلب ثنائيها لورينزو موزيتي وأندريا فافاسوري على كارلوس ألكاراز ومارسيل غرانويرز 6-2 و7-5 في مباراة الزوجي الحاسمة.
