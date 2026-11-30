@@ -33,4 +33,6 @@ getty: |
 | النجمة الصاعدة (سيدات) | الصينية يان زيي، صاحبة الرقم العالمي لفئة تحت 20 عاماً في رمي الرمح (71.74 متر) |
 | مدرب العام | البرازيلي فيليبي دي سيكيرا، مدرب دوس سانتوس |
 
-ومنح الاتحاد الدولي «جائزة الرئيس» لأربعة من أعضاء مجلسه تقديراً لخدماتهم.
+ومنح الاتحاد الدولي «جائزة الرئيس» لأربعة من أعضاء مجلسه تقديراً لخدماتهم، بينهم البطلة المغربية نوال المتوكل، أول عربية وإفريقية تفوز بذهبية أولمبية، إلى جانب الهولندية سيلفيا بارلاغ والإيطالية آنا ريكاردي والكندية آبي هوفمان.
+
+<a id='Ng_3qz9rTuFRXS_fJhYWxw' class='gie-single' href='https://www.gettyimages.com/detail/2306944072' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Ng_3qz9rTuFRXS_fJhYWxw',sig:'Qh1rE1NZ3CUN5-fmDEN0mYnKAZQJz87LkK8_erwU5V0=',w:'594px',h:'396px',items:'2306944072',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
