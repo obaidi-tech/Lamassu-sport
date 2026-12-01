@@ -3,7 +3,7 @@ title: "اليابان وصربيا ومالي والسنغال إلى دور ا
 category: top5
 label: حصاد
 date: 2026-12-01 20:45
-excerpt: "اليابان تكتسح كوريا الجنوبية 3-0، وصربيا تهزم الصين 4-2، ومالي تتجاوز الدومينيكان 4-1، والسنغال تُقصي أستراليا 2-0 في اليوم الثاني من دور الـ32 بمونديال تحت 17 سنة، فيما ودّعت مصر بالخسارة أمام كولومبيا 1-2."
+excerpt: "اليابان وصربيا ومالي والسنغال إلى دور الـ16 من مونديال تحت 17 سنة، ومعها كولومبيا وفنزويلا واليونان وفرنسا، فيما ودّعت مصر والجزائر البطولة من دور الـ32."
 tags: [فيفا]
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
@@ -11,6 +11,10 @@ sources:
   - الفيفا (حصاد اليوم الثاني) | https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/round-of-32-day-two-round-up-doha | رسمي
   - فوت موب (النتائج) | https://www.fotmob.com/leagues/306/fixtures/world-cup-u17?group=by-date | موقع
   - تي إن تي سبورتس (النتائج) | https://www.tntsports.co.uk/football/u-17-world-cup/calendar-results.shtml | موقع
+  - غول (خروج مصر والجزائر) | https://www.goal.com/en/news/video-egypt-exit-under-17-world-cup-amid-refereeing-controversy-as-algeria-follow-them-out/blta4a07d214d99f4dd | موقع
+  - إي إس بي إن (اليونان والإكوادور) | https://www.espn.com/soccer/match/_/gameId/401937021 | موقع
+updates:
+  - "2026-12-01 20:55 | أضيفت نتائج فنزويلا - الجزائر واليونان - الإكوادور وفرنسا - أوغندا."
 no_image: true
 getty: |
   <a id='0XMRJ2i9RvNKGeAzp9ZXsQ' class='gie-single' href='https://www.gettyimages.com/detail/2307690064' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'0XMRJ2i9RvNKGeAzp9ZXsQ',sig:'V2N6mmsmWUnnookfK82FXSdj6qnyd15piA6d0X-5JJ0=',w:'594px',h:'378px',items:'2307690064',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
@@ -20,7 +24,7 @@ related:
   - 2026-12-01-u17-expansion-by-numbers.md
 ---
 
-حجزت منتخبات اليابان وصربيا ومالي والسنغال مقاعدها في دور الـ16 من مونديال تحت 17 سنة في قطر، بعد فوزها اليوم الثلاثاء على كوريا الجنوبية والصين والدومينيكان وأستراليا على التوالي، في اليوم الثاني من دور الـ32. وفي المقابل، ودّع المنتخب المصري البطولة بخسارته أمام كولومبيا 1-2.
+حجزت منتخبات اليابان وصربيا ومالي والسنغال مقاعدها في دور الـ16 من مونديال تحت 17 سنة في قطر، بعد فوزها اليوم الثلاثاء على كوريا الجنوبية والصين والدومينيكان وأستراليا على التوالي، في اليوم الثاني من دور الـ32. وتأهلت أيضاً كولومبيا وفنزويلا واليونان وفرنسا. وفي المقابل، ودّع المنتخبان العربيان مصر والجزائر البطولة.
 
 ## نتائج اليوم
 
@@ -31,6 +35,9 @@ related:
 | مالي - الدومينيكان | 4-1 | مالي |
 | أستراليا - السنغال | 0-2 | السنغال |
 | مصر - كولومبيا | 1-2 | كولومبيا |
+| فنزويلا - الجزائر | 2-0 | فنزويلا |
+| اليونان - الإكوادور | 1-1 (4-3 بركلات الترجيح) | اليونان |
+| فرنسا - أوغندا | 1-0 | فرنسا |
 
 ## اليابان تحسم ديربي آسيا
 
@@ -48,10 +55,14 @@ related:
 
 احتاج المنتخب السنغالي إلى الشوط الثاني ليتجاوز أستراليا 2-0 في ملعب خالد سلمان. افتتح سيغا مبودجي التسجيل في الدقيقة 69، وأضاف إبراهيما ديون الثاني في الدقيقة 75.
 
-## مصر تودّع
+## مصر والجزائر تودّعان
 
 <a id='-tsLa8w1SUNx-tqg7DLyMg' class='gie-single' href='https://www.gettyimages.com/detail/2307691889' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'-tsLa8w1SUNx-tqg7DLyMg',sig:'79ILk65zfL9zM3CCSKzRqrOtaqLictpP7_W_oBpxkzM=',w:'594px',h:'407px',items:'2307691889',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 خسر المنتخب المصري أمام كولومبيا 1-2، ليغادر البطولة من دور الـ32 بعد أن تأهل من دور المجموعات بست نقاط.
 
-وكانت مباراة فنزويلا والجزائر لا تزال جارية عند نشر هذا الخبر، وتُستكمل نتيجتها ونتائج بقية مباريات اليوم في تحديث لاحق.
+ولحقت بها الجزائر، التي بلغت الأدوار الإقصائية للمرة الأولى في تاريخها، بخسارتها أمام فنزويلا 0-2. وتقدمت فنزويلا في الدقيقة 37، ثم أضافت الهدف الثاني في الشوط الثاني.
+
+## بقية المباريات
+
+تأهلت اليونان على حساب الإكوادور بركلات الترجيح 4-3 بعد التعادل 1-1، وفازت فرنسا على أوغندا 1-0، لتثأر من خسارتها أمامها في نسخة 2025.
