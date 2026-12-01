@@ -35,7 +35,6 @@ related:
 
 ## بطاقة تعريف
 
-<a id='cT7v2_kzRapKXPh2DWRMmg' class='gie-single' href='https://www.gettyimages.com/detail/1983880932' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'cT7v2_kzRapKXPh2DWRMmg',sig:'40_jqNGlzxg9x8vkJrBeSS6C_B4qj9ZKl5KMzjbONLg=',w:'594px',h:'396px',items:'1983880932',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 | البند | المعلومة |
 |---|---|
