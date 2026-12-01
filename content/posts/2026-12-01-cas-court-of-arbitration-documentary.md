@@ -287,6 +287,8 @@ source: المجلس الدولي للتحكيم الرياضي
 | 2024 | بول بوغبا (كرة قدم) | خفض إيقافه من 4 سنوات إلى 18 شهراً |
 | 2026 | نهائي كأس الأمم الأفريقية 2025 | إعادة اللقب للسنغال وفق مبدأ «قرارات الملعب» |
 
+<a id='XmYEfA8KSopZ6RReUIPvtQ' class='gie-single' href='https://www.gettyimages.com/detail/526027254' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'XmYEfA8KSopZ6RReUIPvtQ',sig:'2cWu3m2D3YyG2YFOEup8dO1Rd97uP2k605kOGddbyyo=',w:'594px',h:'395px',items:'526027254',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## أدوار تتجاوز الفصل في النزاعات
 
 - **الوساطة:** منذ 1999، بقائمة من الوسطاء وقواعد مستقلة، لتسوية النزاعات ودياً.
