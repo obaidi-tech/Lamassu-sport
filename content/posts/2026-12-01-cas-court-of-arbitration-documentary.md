@@ -173,6 +173,8 @@ source: مدونة التحكيم الرياضي 2025
 
 وتعمل المحكمة عبر ثلاث دوائر دائمة: **التحكيم العادي** للنزاعات التعاقدية بين طرفين، و**الاستئناف** للطعن في قرارات الهيئات الرياضية، و**مكافحة المنشطات** بوصفها درجة أولى حين تفوّضها الجهات المعنية. وإلى جانبها خدمة للوساطة، و**غرف مؤقتة** تعمل في الأولمبياد وكأس العالم والبطولات الكبرى، وتفصل خلال 24 ساعة مجاناً.
 
+<a id='tq2_mJdMQhtXEVjJ9VUvcQ' class='gie-single' href='https://www.gettyimages.com/detail/2166294573' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'tq2_mJdMQhtXEVjJ9VUvcQ',sig:'5AigkFZmiS_gH4y26VV9LiyM8SANwE6Q6SPhB2ov464=',w:'594px',h:'448px',items:'2166294573',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## كم تكلّف العدالة الرياضية؟
 
 | البند | التفاصيل |
@@ -193,6 +195,8 @@ source: مدونة التحكيم الرياضي 2025
 - **عبر المحاكم الوطنية:** أحكامها أحكام تحكيم سويسرية، يُعترف بها وتُنفَّذ في الدول الموقّعة على **اتفاقية نيويورك لعام 1958**، مع حق المحكمة الوطنية في رفض التنفيذ لأسباب محدودة، كمخالفة النظام العام.
 
 ولا يوجد جهاز عالمي يتابع تنفيذ كل حكم، ولا إحصاء منشور يقيس نسبة الأحكام المنفّذة طوعاً.
+
+<a id='pOaOymFBRghA6fF6Ebr_Yw' class='gie-single' href='https://www.gettyimages.com/detail/1247139235' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pOaOymFBRghA6fF6Ebr_Yw',sig:'yVjHj6X07OmOtzXkls4-UcNazvWT5Dbf8bFbhIiOpm0=',w:'594px',h:'396px',items:'1247139235',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 ## هل أحكامها نهائية فعلاً؟
 
