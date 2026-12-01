@@ -245,5 +245,81 @@
     "advanced": false
    }
   }
+ },
+ "2026": {
+  "teams": 48,
+  "all": {
+   "matches": 72,
+   "goals": 268,
+   "gpm": 3.72,
+   "margin_avg": 2.39,
+   "pct_margin5": 15.3,
+   "pct_margin3": 30.6,
+   "pct_close": 48.6,
+   "pct_draw": 15.3,
+   "biggest": 15
+  },
+  "group": {
+   "matches": 72,
+   "goals": 268,
+   "gpm": 3.72,
+   "margin_avg": 2.39,
+   "pct_margin5": 15.3,
+   "pct_margin3": 30.6,
+   "pct_close": 48.6,
+   "pct_draw": 15.3,
+   "biggest": 15
+  },
+  "knockout": null,
+  "ppg_by_confed": {
+   "AFC": 1.41,
+   "CAF": 1.5,
+   "CONCACAF": 0.5,
+   "CONMEBOL": 2.0,
+   "OFC": 0.11,
+   "UEFA": 2.03
+  },
+  "arab_group": {
+   "Qatar": {
+    "W": 1,
+    "D": 0,
+    "L": 2,
+    "gf": 3,
+    "ga": 6,
+    "advanced": false
+   },
+   "Egypt": {
+    "W": 2,
+    "D": 0,
+    "L": 1,
+    "gf": 7,
+    "ga": 3,
+    "advanced": false
+   },
+   "Saudi Arabia": {
+    "W": 2,
+    "D": 0,
+    "L": 1,
+    "gf": 5,
+    "ga": 4,
+    "advanced": false
+   },
+   "Morocco": {
+    "W": 1,
+    "D": 1,
+    "L": 1,
+    "gf": 8,
+    "ga": 4,
+    "advanced": false
+   },
+   "Algeria": {
+    "W": 2,
+    "D": 0,
+    "L": 1,
+    "gf": 5,
+    "ga": 5,
+    "advanced": false
+   }
+  }
  }
 }
