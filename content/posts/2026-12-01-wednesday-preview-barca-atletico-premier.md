@@ -12,6 +12,8 @@ sources:
   - نادي برشلونة (موعد المباراة المؤجلة) | https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play | رسمي
   - فوتبول ويب بيجز (الدوري الإسباني) | https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/december | موقع
 no_image: true
+getty: |
+  <a id='ObZJvy5GRQ1GX5IOxpXOYQ' class='gie-single' href='https://www.gettyimages.com/detail/2304174131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ObZJvy5GRQ1GX5IOxpXOYQ',sig:'5FEl2_h1kbR9C3uYqXvzfh9JrIPRMArTD-tCyOBrSoI=',w:'594px',h:'396px',items:'2304174131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-01-alonso-backs-fofana-palace.md
   - 2026-12-01-monday-europe-leagues-roundup.md
