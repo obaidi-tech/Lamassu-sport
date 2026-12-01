@@ -19,6 +19,7 @@ sources:
   - هسبريس (نسبة الإلغاء أمام القضاء السويسري) | https://en.hespress.com/149873-just-3-success-rate-moroccos-legal-challenge-to-cas-faces-long-odds.html | صحيفة
   - ذا ناشيونال (قرار نهائي أفريقيا) | https://www.thenationalnews.com/sport/football/2026/11/25/senegal-vs-morocco-afcon-verdict-cas-ruling-explained-and-what-happens-next/ | صحيفة
   - المجلس الدولي للتحكيم الرياضي (افتتاح المقر الجديد 2022) | https://www.tas-cas.org/fileadmin/user_upload/ICAS_Media_Release_-_Inauguration_new_CAS_headquarters.pdf | رسمي
+  - محكمة التحكيم الرياضي (قرار ألعاب القوى الروسية، 21 يوليو 2016) | https://www.tas-cas.org/fileadmin/user_upload/Media_Release_4684_210716.pdf | رسمي
   - نص من فريق تحرير لاماسو | | ناقل
 no_image: true
 getty: |
@@ -127,6 +128,8 @@ source: مدونة التحكيم الرياضي 2025
 | الحوكمة | الانتخابات الرياضية والعضوية والقرارات الإدارية |
 | المسابقات | التأهل وتطبيق اللوائح ونتائج المباريات |
 | النزاعات التجارية | الرعاية وحقوق البث، عند وجود اتفاق تحكيم |
+
+<a id='-jyw9pXiSJdmNIe6zZqy_w' class='gie-single' href='https://www.gettyimages.com/detail/578249112' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'-jyw9pXiSJdmNIe6zZqy_w',sig:'RaacvCsgc4gr1khH1tebVp8y1IPd08ujtJYC8KcLP0w=',w:'594px',h:'396px',items:'578249112',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 أما حدودها فثلاثة. **الأولى** أنها لا تملك صلاحية جنائية، فلا تسجن ولا تحقق في الجرائم العامة. **والثانية** أنها لا تراجع القرارات الفنية للحكّام داخل الملعب، كاحتساب ركلة جزاء أو هدف، إلا بدليل على سوء نية أو تعسف أو فساد، وهذا هو مبدأ «قرارات الملعب» الذي حسم نهائي أفريقيا. **والثالثة** أنها لا تشرّع، لكن أحكامها كثيراً ما تدفع الاتحادات إلى تعديل لوائحها.
 
@@ -278,6 +281,7 @@ source: المجلس الدولي للتحكيم الرياضي
 | 2014 | لويس سواريز (كرة قدم) | الإبقاء على إيقافه أربعة أشهر مع السماح له بالتدريب |
 | 2016 | ميشيل بلاتيني (كرة قدم) | خفض إيقافه من ست سنوات إلى أربع |
 | 2016 | ماريا شارابوفا (تنس) | خفض إيقافها من عامين إلى 15 شهراً |
+| 2016 | اللجنة الأولمبية الروسية و68 رياضياً (ألعاب قوى) | تأييد حرمان ألعاب القوى الروسية من أولمبياد ريو بسبب المنشطات المنظمة |
 | 2018 | 28 رياضياً روسياً (أولمبياد شتوي) | إلغاء عقوباتهم لعدم كفاية الأدلة الفردية |
 | 2019 | كاستر سيمينيا (ألعاب قوى) | تأييد لوائح هرمون التستوستيرون، وانتهى النزاع بإدانة سويسرا أوروبياً 2025 |
 | 2020 | مانشستر سيتي (كرة قدم) | إلغاء حرمانه أوروبياً موسمين وخفض غرامته من 30 إلى 10 ملايين يورو |
