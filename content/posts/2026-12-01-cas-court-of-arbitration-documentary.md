@@ -261,6 +261,8 @@ source: المجلس الدولي للتحكيم الرياضي
 
 ## قضايا صنعت نفوذ المحكمة
 
+<a id='K0xpHnyCSIB79e6mJjS3rg' class='gie-single' href='https://www.gettyimages.com/detail/453326696' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'K0xpHnyCSIB79e6mJjS3rg',sig:'GmI_9M57hNaYeVtZRx2OBzUykzp_7lnKfp0j62vNUXw=',w:'594px',h:'407px',items:'453326696',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 | سنة الحكم | القضية | ما قررته المحكمة وأثره |
 |---|---|---|
 | 1992 | إلمار غوندل (فروسية) | تخفيف إيقافه، ثم طعنه في استقلالها قاد إلى إصلاح 1994 |
