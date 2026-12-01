@@ -2,8 +2,7 @@
 title: "توسيع مونديال تحت 17 سنة في أرقام"
 category: top5
 label: تقرير خاص
-date: 2026-12-01 13:00
-draft: true
+date: 2026-12-01 16:45
 excerpt: "قراءة بالأرقام في أثر توسيع مونديال تحت 17 سنة إلى 48 منتخباً: أهداف أكثر، ومباريات محسومة بفارق كبير تضاعفت نسبتها، ومقاعد عربية قفزت من مقعد واحد إلى خمسة."
 tags: [فيفا]
 sources:
@@ -13,6 +12,8 @@ sources:
   - أرشيف RSSSF (نتائج نسخ 2017 و2019 و2023 و2025) | | بيانات
   - نص من فريق تحرير لاماسو | | ناقل
 no_image: true
+getty: |
+  <a id='TqdcoOLnTDVOtxs0CpKq3w' class='gie-single' href='https://www.gettyimages.com/detail/2307121448' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'TqdcoOLnTDVOtxs0CpKq3w',sig:'OsVPLGazGmY_L5todBTSaRFNWx9OfQoI_GuQaxFvaLg=',w:'594px',h:'405px',items:'2307121448',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-30-u17-group-stage-96000-fans-268-goals.md
   - 2026-11-24-opinion-u17-world-cup-new-era.md
