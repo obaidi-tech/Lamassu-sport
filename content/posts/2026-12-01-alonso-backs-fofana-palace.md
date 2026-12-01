@@ -12,7 +12,7 @@ sources:
   - ذا سكور (ترتيب كريستال بالاس) | https://www.thescore.com/epl/event/98390 | موقع
 no_image: true
 getty: |
-  <a id='mwkA8y6PQwJASfQx8HE9_Q' class='gie-single' href='https://www.gettyimages.com/detail/2307174737' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'mwkA8y6PQwJASfQx8HE9_Q',sig:'rd92rpxuIvElllcyAwnyPUG7k-WWfpOhvnlUZOWbI_Q=',w:'594px',h:'396px',items:'2307174737',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='SVdWV9P-SX9tN_XlPMCfpw' class='gie-single' href='https://www.gettyimages.com/detail/2294370799' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'SVdWV9P-SX9tN_XlPMCfpw',sig:'O39SWL0Gc_lH0uIl1oYAxamfGGbOMZLvuxtQQF_AVVQ=',w:'594px',h:'396px',items:'2294370799',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-30-chelsea-backing-alonso-difficult-run.md
 ---
