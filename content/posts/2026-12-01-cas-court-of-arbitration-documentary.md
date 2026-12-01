@@ -227,6 +227,8 @@ source: مدونة التحكيم الرياضي 2025
 
 والجلسة العلنية حدث نادر: الأولى عام 1999 في قضية السبّاحة الإيرلندية ميشيل سميث دي بروين، والثانية بعد عشرين عاماً، في نوفمبر 2019، في قضية السبّاح الصيني سون يانغ، وبُثت مباشرة.
 
+<a id='OPWp8K04SOpe83S7VphLkw' class='gie-single' href='https://www.gettyimages.com/detail/1182442755' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'OPWp8K04SOpe83S7VphLkw',sig:'Bi42TifjXHvY82iwWMV9wpGGe9qG7suuu9C2XieVNtM=',w:'594px',h:'396px',items:'1182442755',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## المحكمة بالأرقام
 
 سجّلت المحكمة 76 إجراءً فقط في عقدها الأول كله (1984 إلى 1994). واليوم تسجّل نحو 900 إجراء سنوياً، أي قرابة 75 شهرياً.
