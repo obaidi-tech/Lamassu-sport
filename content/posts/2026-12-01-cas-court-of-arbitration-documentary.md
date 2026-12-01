@@ -1,5 +1,5 @@
 ---
-title: "محكمة التحكيم الرياضي: القاضي الذي لا يملك شرطة"
+title: "محكمة بلا حدود.. كيف تحكم CAS عالم الرياضة؟"
 category: orgs
 label: تقرير مرجعي
 date: 2026-12-01 21:00
@@ -18,6 +18,7 @@ sources:
   - ذا سبورتس إكزامينر (عدد القضايا 2019-2024) | https://www.thesportsexaminer.com/sports-law-court-of-arbitration-for-sport-gets-only-a-third-of-its-funding-from-ioc-but-fifa-contributes-too-about-13-of-cases-concern-doping/ | موقع
   - هسبريس (نسبة الإلغاء أمام القضاء السويسري) | https://en.hespress.com/149873-just-3-success-rate-moroccos-legal-challenge-to-cas-faces-long-odds.html | صحيفة
   - ذا ناشيونال (قرار نهائي أفريقيا) | https://www.thenationalnews.com/sport/football/2026/11/25/senegal-vs-morocco-afcon-verdict-cas-ruling-explained-and-what-happens-next/ | صحيفة
+  - المجلس الدولي للتحكيم الرياضي (افتتاح المقر الجديد 2022) | https://www.tas-cas.org/fileadmin/user_upload/ICAS_Media_Release_-_Inauguration_new_CAS_headquarters.pdf | رسمي
   - نص من فريق تحرير لاماسو | | ناقل
 no_image: true
 related:
@@ -35,7 +36,7 @@ related:
 | البند | المعلومة |
 |---|---|
 | الاسم | محكمة التحكيم الرياضي (CAS بالإنجليزية، TAS بالفرنسية) |
-| المقر | لوزان، سويسرا، ومكتبان في سيدني ونيويورك |
+| المقر | قصر بوليو (Palais de Beaulieu) في لوزان منذ 2022، ومكتبان في سيدني ونيويورك |
 | التأسيس | 30 يونيو 1984 |
 | الجهة المشرفة | المجلس الدولي للتحكيم الرياضي (ICAS)، 22 عضواً |
 | المحكّمون والوسطاء | أكثر من 500، من نحو 100 دولة |
@@ -61,6 +62,7 @@ related:
 | 2006 | أول غرفة مؤقتة في كأس العالم لكرة القدم |
 | 2016 | غرفة المنشطات في أولمبياد ريو، ثم دائرة دائمة منذ 2019 |
 | 1 يوليو 2025 | دخول آخر تعديلات مدونة التحكيم حيز التنفيذ |
+| 2022 | الانتقال إلى مقر تملكه المحكمة لأول مرة في قصر بوليو بلوزان |
 | سبتمبر 2025 | تنحي الرئيس جون كوتس لأسباب صحية، ومايكل لينارد رئيساً بالإنابة |
 
 ### القضية التي صنعت استقلال المحكمة
