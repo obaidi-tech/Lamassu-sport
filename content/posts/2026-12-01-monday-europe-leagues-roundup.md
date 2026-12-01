@@ -13,7 +13,7 @@ sources:
   - لايف تي في (كالياري وميلان، إسبانيول وخيتافي) | https://livetv.sx/enx/eventinfo/681442774_kalari_milan/ | موقع
 related:
   - 2026-11-30-sunday-europe-leagues-roundup.md
-  - 2026-11-30-roma-thrash-monza-soule-brace.md
+  - 2026-11-29-roma-thrash-monza-soule-brace.md
 no_image: true
 ---
 
