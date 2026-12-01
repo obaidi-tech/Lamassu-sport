@@ -129,6 +129,8 @@ source: مدونة التحكيم الرياضي 2025
 
 <a id='-jyw9pXiSJdmNIe6zZqy_w' class='gie-single' href='https://www.gettyimages.com/detail/578249112' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'-jyw9pXiSJdmNIe6zZqy_w',sig:'RaacvCsgc4gr1khH1tebVp8y1IPd08ujtJYC8KcLP0w=',w:'594px',h:'396px',items:'578249112',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
+تعليق: ماريا كوتشينا (ألعاب القوى، الوثب العالي) في بطولة روسية يوم أيّدت المحكمة حرمان ألعاب القوى الروسية من أولمبياد ريو، 21 يوليو 2016
+
 أما حدودها فثلاثة. **الأولى** أنها لا تملك صلاحية جنائية، فلا تسجن ولا تحقق في الجرائم العامة. **والثانية** أنها لا تراجع القرارات الفنية للحكّام داخل الملعب، كاحتساب ركلة جزاء أو هدف، إلا بدليل على سوء نية أو تعسف أو فساد، وهذا هو مبدأ «قرارات الملعب» الذي حسم نهائي أفريقيا. **والثالثة** أنها لا تشرّع، لكن أحكامها كثيراً ما تدفع الاتحادات إلى تعديل لوائحها.
 
 وفي المقابل، تملك هيئة الاستئناف سلطة واسعة: تراجع الوقائع والقانون من جديد كاملاً (المادة R57)، ويجوز لها أن تُصدر حكماً يحل محل القرار المطعون فيه، أو تلغيه وتعيد القضية إلى الجهة التي أصدرته.
@@ -145,6 +147,8 @@ source: مدونة التحكيم الرياضي 2025
 فلا يستطيع مشجع، مثلاً، الطعن في نتيجة مباراة لأنه غير مقتنع بقرار الحكم.
 
 <a id='e0PNQWE3R0p_P0uH5ddhgg' class='gie-single' href='https://www.gettyimages.com/detail/595017666' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'e0PNQWE3R0p_P0uH5ddhgg',sig:'3DhkR54zk3o4FvxMDxIvaru1ksms5eJKfo_L9PUTB1E=',w:'594px',h:'396px',items:'595017666',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: جوزيف بلاتر (الرئيس السابق للفيفا) لدى وصوله إلى المحكمة لنظر استئنافه، لوزان، 25 أغسطس 2016
 
 ### هل يحتاج الرياضي إلى محامٍ سويسري؟
 
@@ -175,6 +179,8 @@ source: مدونة التحكيم الرياضي 2025
 
 <a id='tq2_mJdMQhtXEVjJ9VUvcQ' class='gie-single' href='https://www.gettyimages.com/detail/2166294573' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'tq2_mJdMQhtXEVjJ9VUvcQ',sig:'5AigkFZmiS_gH4y26VV9LiyM8SANwE6Q6SPhB2ov464=',w:'594px',h:'448px',items:'2166294573',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
+تعليق: آنا ماريا باربوسو (الجمباز) بالميدالية البرونزية الأولمبية التي انتقلت إليها بعد حكم المحكمة، بوخارست، 16 أغسطس 2024
+
 ## كم تكلّف العدالة الرياضية؟
 
 | البند | التفاصيل |
@@ -197,6 +203,8 @@ source: مدونة التحكيم الرياضي 2025
 ولا يوجد جهاز عالمي يتابع تنفيذ كل حكم، ولا إحصاء منشور يقيس نسبة الأحكام المنفّذة طوعاً.
 
 <a id='pOaOymFBRghA6fF6Ebr_Yw' class='gie-single' href='https://www.gettyimages.com/detail/1247139235' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pOaOymFBRghA6fF6Ebr_Yw',sig:'yVjHj6X07OmOtzXkls4-UcNazvWT5Dbf8bFbhIiOpm0=',w:'594px',h:'396px',items:'1247139235',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: كاميلا فالييفا (التزلج الفني على الجليد) في عرض بموسكو، 14 فبراير 2023
 
 ## هل أحكامها نهائية فعلاً؟
 
@@ -236,6 +244,8 @@ source: مدونة التحكيم الرياضي 2025
 
 <a id='OPWp8K04SOpe83S7VphLkw' class='gie-single' href='https://www.gettyimages.com/detail/1182442755' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'OPWp8K04SOpe83S7VphLkw',sig:'Bi42TifjXHvY82iwWMV9wpGGe9qG7suuu9C2XieVNtM=',w:'594px',h:'396px',items:'1182442755',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
+تعليق: سون يانغ (السباحة) مع محاميه قبيل جلسته العلنية أمام المحكمة، مونترو، 15 نوفمبر 2019
+
 ## المحكمة بالأرقام
 
 سجّلت المحكمة 76 إجراءً فقط في عقدها الأول كله (1984 إلى 1994). واليوم تسجّل نحو 900 إجراء سنوياً، أي قرابة 75 شهرياً.
@@ -274,6 +284,8 @@ source: المجلس الدولي للتحكيم الرياضي
 
 <a id='K0xpHnyCSIB79e6mJjS3rg' class='gie-single' href='https://www.gettyimages.com/detail/453326696' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'K0xpHnyCSIB79e6mJjS3rg',sig:'GmI_9M57hNaYeVtZRx2OBzUykzp_7lnKfp0j62vNUXw=',w:'594px',h:'407px',items:'453326696',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
+تعليق: لويس سواريز (كرة القدم) لدى وصوله إلى المحكمة لنظر استئنافه، لوزان، 8 أغسطس 2014
+
 | سنة الحكم | القضية | ما قررته المحكمة وأثره |
 |---|---|---|
 | 1992 | إلمار غوندل (فروسية) | تخفيف إيقافه، ثم طعنه في استقلالها قاد إلى إصلاح 1994 |
@@ -297,6 +309,8 @@ source: المجلس الدولي للتحكيم الرياضي
 | 2026 | نهائي كأس الأمم الأفريقية 2025 | إعادة اللقب للسنغال وفق مبدأ «قرارات الملعب» |
 
 <a id='XmYEfA8KSopZ6RReUIPvtQ' class='gie-single' href='https://www.gettyimages.com/detail/526027254' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'XmYEfA8KSopZ6RReUIPvtQ',sig:'2cWu3m2D3YyG2YFOEup8dO1Rd97uP2k605kOGddbyyo=',w:'594px',h:'395px',items:'526027254',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: ميشيل بلاتيني (الرئيس السابق للاتحاد الأوروبي لكرة القدم) لدى مغادرته المحكمة بعد جلسة استئنافه، لوزان، 29 أبريل 2016
 
 ## أدوار تتجاوز الفصل في النزاعات
 
