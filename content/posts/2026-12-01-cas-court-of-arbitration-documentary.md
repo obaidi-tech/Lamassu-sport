@@ -22,7 +22,7 @@ sources:
   - نص من فريق تحرير لاماسو | | ناقل
 no_image: true
 getty: |
-  <a id='cT7v2_kzRapKXPh2DWRMmg' class='gie-single' href='https://www.gettyimages.com/detail/1983880932' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'cT7v2_kzRapKXPh2DWRMmg',sig:'40_jqNGlzxg9x8vkJrBeSS6C_B4qj9ZKl5KMzjbONLg=',w:'594px',h:'396px',items:'1983880932',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='CUTSRZF1QYV3XaS20oJhNw' class='gie-single' href='https://www.gettyimages.com/detail/1241564303' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'CUTSRZF1QYV3XaS20oJhNw',sig:'WKRyihQHXI3hDYEVzvL7ZdXL7gFj9KEWvRht85bBM9A=',w:'594px',h:'396px',items:'1241564303',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-24-cas-restores-senegal-afcon-title.md
   - 2026-11-23-cas-senegal-afcon-appeal-ruling.md
@@ -34,6 +34,8 @@ related:
 القضية تلخص المفارقة التي تقوم عليها هذه المؤسسة: محكمة ليست حكومية، ولا تتبع الأمم المتحدة، ولا تملك شرطة ولا جهازاً تنفيذياً، ومع ذلك تعيد توزيع الألقاب والميداليات، وتلغي إيقافات، وتغيّر مصير أندية واتحادات. هذا الملف يشرح كيف وُلدت، ومن يحكم فيها، وأين تنتهي سلطتها.
 
 ## بطاقة تعريف
+
+<a id='cT7v2_kzRapKXPh2DWRMmg' class='gie-single' href='https://www.gettyimages.com/detail/1983880932' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'cT7v2_kzRapKXPh2DWRMmg',sig:'40_jqNGlzxg9x8vkJrBeSS6C_B4qj9ZKl5KMzjbONLg=',w:'594px',h:'396px',items:'1983880932',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 | البند | المعلومة |
 |---|---|
