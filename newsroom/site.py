@@ -47,6 +47,9 @@ COVER_W, COVER_Q = 1200, 75   # published copies of article photos (the stored o
 CARD_DAYS = 30            # newer articles get their own card image; older ones share a category image
 
 
+from .charts import bar_chart  # noqa: E402
+
+
 def _table(block: str) -> Markup:
     """'| a | b |' lines → an accessible HTML table; first row is the heading, '|---|' rows are skipped.
     Columns whose cells are numbers are aligned for easy comparison."""
@@ -153,6 +156,7 @@ class Builder:
         self.env.filters["links"] = _inline_links
         self.env.filters["domain"] = _domain
         self.env.filters["table"] = _table
+        self.env.filters["chart"] = bar_chart
         self.env.filters["tojson_ar"] = lambda o: Markup(json.dumps(o, ensure_ascii=False).replace("</", "<\\/"))
         self.now = datetime.now(timezone.utc)
         self.links = load_links(os.path.join(ROOT, "config", "links.yaml"))

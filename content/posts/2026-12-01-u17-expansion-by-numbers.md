@@ -13,7 +13,7 @@ sources:
   - نص من فريق تحرير لاماسو | | ناقل
 no_image: true
 getty: |
-  <a id='TqdcoOLnTDVOtxs0CpKq3w' class='gie-single' href='https://www.gettyimages.com/detail/2307121448' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'TqdcoOLnTDVOtxs0CpKq3w',sig:'OsVPLGazGmY_L5todBTSaRFNWx9OfQoI_GuQaxFvaLg=',w:'594px',h:'405px',items:'2307121448',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='LZkkwUkCT2VjG8gcgVcZMw' class='gie-single' href='https://www.gettyimages.com/detail/2307544294' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'LZkkwUkCT2VjG8gcgVcZMw',sig:'Ml8lQG_2I1qQ-EKfHfiLf8ErjPf6tTWY20UTLu4ZdvM=',w:'594px',h:'396px',items:'2307544294',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-30-u17-group-stage-96000-fans-268-goals.md
   - 2026-11-24-opinion-u17-world-cup-new-era.md
@@ -38,13 +38,19 @@ related:
 
 ## الفوارق الكبيرة: من 3 مباريات إلى 11
 
-| النسخة | المباريات المحسومة بفارق 5 أهداف أو أكثر | النسبة |
-|---|---|---|
-| 2017 | 3 من 36 | 8.3% |
-| 2019 | 3 من 36 | 8.3% |
-| 2023 | 3 من 36 | 8.3% |
-| 2025 | 13 من 72 | 18.1% |
-| **2026** | **11 من 72** | **15.3%** |
+::: chart
+title: مباريات الفارق الكبير تضاعفت مع 48 منتخباً
+subtitle: نسبة مباريات دور المجموعات المحسومة بفارق 5 أهداف أو أكثر
+unit: %
+highlight: 2025, 2026
+note: الرمادي: نسخ 24 منتخباً · الذهبي: نسخ 48 منتخباً
+source: حسابات لاماسو من نتائج الفيفا لكل نسخة (دور المجموعات فقط)
+- 2017 | 8.3 | 3 مباريات من 36
+- 2019 | 8.3 | 3 مباريات من 36
+- 2023 | 8.3 | 3 مباريات من 36
+- 2025 | 18.1 | 13 مباراة من 72
+- 2026 | 15.3 | 11 مباراة من 72
+:::
 
 في كل نسخة من نسخ الـ24 منتخباً، حُسمت 3 مباريات فقط من 36 بفارق خمسة أهداف أو أكثر، أي 8.3%. وبعد التوسيع ارتفعت النسبة إلى 18.1% في 2025 (13 مباراة)، ثم إلى 15.3% في 2026 (11 مباراة)، وأكبرها فوز إسبانيا على فيجي 15-0.
 

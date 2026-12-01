@@ -596,3 +596,12 @@ a.meter:hover{color:var(--ink);text-decoration:none}
 .react__n:empty{display:none}
 .react__n{font-weight:700}
 .react + .share{margin-top:12px}
+/* bar charts drawn from '::: chart' blocks in posts (newsroom/charts.py) */
+.chart{margin:0 0 1.4em;padding:14px 12px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.chart svg{display:block;width:100%;height:auto;direction:ltr;font-family:var(--head)}
+.chart__bar{fill:var(--off)}
+.chart__bar--hi{fill:var(--amber)}
+.chart__axis{stroke:var(--ink-2);stroke-width:1}
+.chart__title,.chart__ink{fill:var(--ink)}
+.chart__muted{fill:var(--ink-2)}
+.chart figcaption{margin-top:6px;font-size:.8rem;color:var(--ink-2)}

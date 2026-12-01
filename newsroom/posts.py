@@ -82,11 +82,15 @@ FRONT = re.compile(r"^﻿?---\s*\n(.*?)\n---\s*\n(.*)$", re.S)
 def _blocks(text: str) -> list:
     """Paragraphs separated by blank lines. '## ' / '### ' lines become subheadings;
     lines starting with '- ' become a bullet list (consecutive list lines merge into one list);
-    lines starting with '|' become a table (first row = headings; a |---| row is ignored)."""
+    lines starting with '|' become a table (first row = headings; a |---| row is ignored);
+    a paragraph opening with '::: chart' becomes a bar chart (see newsroom/charts.py)."""
     out = []
     for chunk in re.split(r"\n\s*\n", text.strip()):
         lines = [line.strip() for line in chunk.splitlines() if line.strip()]
         if not lines:
+            continue
+        if lines[0] == "::: chart":                         # a chart: '::: chart' + 'key: value' / '- a | b | c' lines
+            out.append("!chart\n" + "\n".join(l for l in lines[1:] if l != ":::"))
             continue
         if all(l.startswith("|") for l in lines):           # a table: | col | col | rows
             out.append("\n".join(lines))
