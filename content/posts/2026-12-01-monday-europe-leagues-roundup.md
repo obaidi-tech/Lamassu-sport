@@ -15,6 +15,8 @@ related:
   - 2026-11-30-sunday-europe-leagues-roundup.md
   - 2026-11-29-roma-thrash-monza-soule-brace.md
 no_image: true
+getty: |
+  <a id='2uYN1jKVQJRzwnLeaknP4g' class='gie-single' href='https://www.gettyimages.com/detail/2307565516' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'2uYN1jKVQJRzwnLeaknP4g',sig:'91rMJyH8RMcfZwDlCcFqi1R1X3WKIRWJ90G6ryA5OqE=',w:'594px',h:'396px',items:'2307565516',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 اختُتمت مساء الاثنين الجولة الثالثة عشرة من الدوري الإيطالي بمباراتين، فيما أُقيمت مباراة واحدة في الدوري الإسباني.
