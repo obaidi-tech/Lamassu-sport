@@ -13,6 +13,8 @@ sources:
   - الرابطة الوطنية لرياضة الجامعات (بطولة الفردي 2026) | https://www.ncaa.com/news/tennis-women/article/2026-11-09/2026-di-womens-tennis-singles-and-doubles-championships-selections | رسمي
   - رابطة محترفات التنس (ملف ميمي شو) | https://www.wtatennis.com/players/331725/mimi-xu | رسمي
 no_image: true
+getty: |
+  <a id='jYcNwxipRI9XM-0uUdv05Q' class='gie-single' href='https://www.gettyimages.com/detail/2222932078' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'jYcNwxipRI9XM-0uUdv05Q',sig:'8cv7QfD3lfUD73M_SRKNC8lXMgKRNY7JRvnktvtJk4k=',w:'594px',h:'433px',items:'2222932078',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
