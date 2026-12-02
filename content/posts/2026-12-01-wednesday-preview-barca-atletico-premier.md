@@ -11,12 +11,16 @@ sources:
   - سكاي سبورتس (مباريات الأربعاء) | https://www.skysports.com/football-scores-fixtures/2026-12-02 | موقع
   - نادي برشلونة (موعد المباراة المؤجلة) | https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play | رسمي
   - فوتبول ويب بيجز (الدوري الإسباني) | https://www.footballwebpages.co.uk/spanish-la-liga/fixtures-results/december | موقع
+  - الاتحاد الألماني لكرة القدم (مواعيد ثمن نهائي الكأس) | https://www.dfb.de/news/drei-achtelfinalspiele-live-im-free-tv | رسمي
+  - الدوري الألماني (مواعيد ثمن نهائي الكأس) | https://www.bundesliga.com/de/bundesliga/news/dfb-pokal-achtelfinale-2026-27-ansetzungen-bayern-dortmund-39874 | رسمي
 no_image: true
 getty: |
   <a id='ObZJvy5GRQ1GX5IOxpXOYQ' class='gie-single' href='https://www.gettyimages.com/detail/2304174131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ObZJvy5GRQ1GX5IOxpXOYQ',sig:'5FEl2_h1kbR9C3uYqXvzfh9JrIPRMArTD-tCyOBrSoI=',w:'594px',h:'396px',items:'2304174131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-01-alonso-backs-fofana-palace.md
   - 2026-12-01-monday-europe-leagues-roundup.md
+updates:
+  - "2026-12-02 09:50 | أُضيفت مباريات ثمن نهائي كأس ألمانيا."
 ---
 
 يحمل الأربعاء 2 ديسمبر ليلة كروية مزدحمة: قمة بين المتصدر والوصيف في الدوري الإسباني، وثماني مباريات في الدوري الإنجليزي، وثمن نهائي كأس إيطاليا.
@@ -44,6 +48,17 @@ related:
 | نيوكاسل - مانشستر يونايتد | 23:15 | 20:15 | 12 - 19 |
 
 أبرز المواجهات رحلة المتصدر أرسنال إلى برنتفورد صاحب المركز السادس، بينما يستقبل الوصيف مانشستر سيتي ليدز يونايتد. وفي قاع الترتيب، يحل مانشستر يونايتد، صاحب المركز التاسع عشر، ضيفاً على نيوكاسل، ويزور كريستال بالاس المتذيل تشيلسي الذي خسر ثلاث مباريات متتالية، في وقت أكد فيه مدربه تشابي ألونسو دعمه للمدافع ويسلي فوفانا. كما يلتقي بورنموث الخامس وبرايتون الثالث.
+
+## كأس ألمانيا: ختام ثمن النهائي
+
+| المباراة | مكة المكرمة | غرينتش |
+|---|---|---|
+| باير ليفركوزن - لايبزيغ | 20:00 | 17:00 |
+| كايزرسلاوترن - فرايبورغ | 20:00 | 17:00 |
+| آينتراخت فرانكفورت - بوروسيا دورتموند | 22:45 | 19:45 |
+| بوخوم - أوغسبورغ | 22:45 | 19:45 |
+
+تعيد مواجهة فرانكفورت ودورتموند نهائي الكأس عام 2017.
 
 ## كأس إيطاليا
 
