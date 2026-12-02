@@ -13,6 +13,8 @@ sources:
   - فلاش سكور (القائمة النهائية) | https://www.flashscoreusa.com/news/soccer-world-championship-hakimi-and-mane-lead-final-shortlist-for-african-player-of-the-year-award/86w4zLXP/ | موقع
   - أفريكا توب سبورتس (أول مدافع منذ 1973) | https://en.africatopsports.com/caf-awards-2026-from-abedi-pele-to-achraf-hakimi-a-rich-legacy-to-uphold/ | موقع
 no_image: true
+getty: |
+  <a id='MPKMigM4R0h5H-4zGiqt4g' class='gie-single' href='https://www.gettyimages.com/detail/2279690105' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'MPKMigM4R0h5H-4zGiqt4g',sig:'tm5nfn0A6YXwQnluWeZYQWJuaAYFcFVfsQFvTaIL-G4=',w:'594px',h:'396px',items:'2279690105',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-10-caf-awards-2026-new-date-lagos.md
   - 2026-11-09-fifpro-world-11-hakimi-kane.md
