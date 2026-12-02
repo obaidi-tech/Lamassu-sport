@@ -14,6 +14,8 @@ sources:
   - أفريك فوت (تقديم المباراة) | https://www.afrik-foot.com/en-ng/manchester-city-vs-leeds-united-1-12-26 | موقع
   - هو سكورد (تقديم إحصائي) | https://www.whoscored.com/matches/1983852/preview/england-premier-league-2026-2027-manchester-city-leeds | موقع
 no_image: true
+getty: |
+  <a id='GfK6DSTHRoVl9px73AezWw' class='gie-single' href='https://www.gettyimages.com/detail/2304940878' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'GfK6DSTHRoVl9px73AezWw',sig:'IBzViraIrL9tCaLyOEqtrUbvYfa8hUwwKAYW0QJcdow=',w:'594px',h:'396px',items:'2304940878',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-01-wednesday-preview-barca-atletico-premier.md
 ---
