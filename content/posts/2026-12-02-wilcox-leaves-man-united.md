@@ -13,6 +13,8 @@ sources:
   - سكاي سبورتس (البحث عن بديل) | https://www.skysports.com/football/news/13619080/man-utd-director-of-football-search-jordi-cruyff-paul-mitchell-and-michael-emenalo-among-names-considered-to-replace-jason-wilcox | موقع
   - بايت واير نيوز عن الغارديان (موقف راتكليف) | https://bytewire.news/manchester-united-sacks-director-of-football-jason-wilcox/ | موقع
 no_image: true
+getty: |
+  <a id='pUxdM-BfQtVgO1I0S3yxww' class='gie-single' href='https://www.gettyimages.com/detail/2261976049' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pUxdM-BfQtVgO1I0S3yxww',sig:'IZlQSruXOgFLxkZvFnUv3DWqwt5h2QlcoBJmxZKsknA=',w:'594px',h:'396px',items:'2261976049',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-24-man-united-open-heart-surgery-report.md
   - 2026-11-13-man-utd-appoint-pochettino.md
