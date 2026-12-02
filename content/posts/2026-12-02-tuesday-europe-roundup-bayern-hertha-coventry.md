@@ -14,6 +14,8 @@ sources:
   - إي إس بي إن (كوفنتري وإبسويتش) | https://www.espn.com/soccer/match/_/gameId/401879221 | موقع
   - فافيل (كوفنتري وإبسويتش والترتيب) | https://www.vavel.com/en/football/2026/12/01/premier-league/1281711-coventry-2-0-ipswich-brandon-thomas-asante-match-winner.html | موقع
 no_image: true
+getty: |
+  <a id='qCbMnKxoRlxlFlb4sKXqdA' class='gie-single' href='https://www.gettyimages.com/detail/2307738025' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'qCbMnKxoRlxlFlb4sKXqdA',sig:'MdNRGiuY_5OPfRHoEhmDgB2R2rea2TdO6FPc8qeCU50=',w:'594px',h:'392px',items:'2307738025',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-01-tuesday-preview-egypt-algeria-u17.md
   - 2026-12-01-wednesday-preview-barca-atletico-premier.md
