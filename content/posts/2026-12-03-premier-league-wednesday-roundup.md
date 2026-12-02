@@ -18,6 +18,8 @@ sources:
   - فافيل (أستون فيلا وإيفرتون) | https://www.vavel.com/en/football/2026/12/02/1281761-aston-villa-vs-everton-live-latest-score-goals-and-premier-league-updates.html | موقع
   - فوتبول 360 (ترتيب القاع) | https://football360.com.au/premier-league-table-manchester-united-chelsea-palace-comeback-barcola-winner/ | موقع
 no_image: true
+getty: |
+  <a id='eTxIME0fSaxqAk0sO24QzA' class='gie-single' href='https://www.gettyimages.com/detail/2304158495' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'eTxIME0fSaxqAk0sO24QzA',sig:'bruJOHlxQtLVH5yjGllWI3ESc1iRfx4rixg5E3ij0fE=',w:'594px',h:'396px',items:'2304158495',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-02-arsenal-53-days-in-london.md
   - 2026-12-02-trafford-donnarumma-city-leeds.md
