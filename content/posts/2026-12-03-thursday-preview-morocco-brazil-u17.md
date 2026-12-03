@@ -14,6 +14,8 @@ sources:
   - ذا فيشي (مواعيد الخميس) | https://thefishy.co.uk/nextweeksfixtures | موقع
   - الاتحاد الأوروبي لكرة اليد (بطولة السيدات) | https://ehfeuro.eurohandball.com/women/?id=12160 | رسمي
 no_image: true
+getty: |
+  <a id='LZkkwUkCT2VjG8gcgVcZMw' class='gie-single' href='https://www.gettyimages.com/detail/2307544294' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'LZkkwUkCT2VjG8gcgVcZMw',sig:'Ml8lQG_2I1qQ-EKfHfiLf8ErjPf6tTWY20UTLu4ZdvM=',w:'594px',h:'396px',items:'2307544294',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-01-u17-r32-day2-japan-serbia-mali-senegal.md
   - 2026-11-30-u17-r32-day1-morocco-saudi-belgium.md
