@@ -23,6 +23,8 @@ no_image: true
 getty: |
   <a id='BJ5QNzjzRPZMwMCa4q6ERg' class='gie-single' href='https://www.gettyimages.com/detail/2307373126' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BJ5QNzjzRPZMwMCa4q6ERg',sig:'MCUi0-meN9MyArx7Ok_xCTANNwyzot14WP78mt62oi8=',w:'594px',h:'396px',items:'2307373126',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags: [تشريح المؤسسات الرياضية, مانشستر يونايتد, رأس المال الرياضي]
+updates:
+  - "2026-12-03 15:55 | أُضيفت صور أرشيفية من تاريخ النادي."
 related:
   - 2026-11-24-man-united-open-heart-surgery-report.md
   - 2026-12-03-pochettino-worst-start-105-years.md
@@ -32,6 +34,10 @@ related:
 قبل عام واحد فقط، كان السؤال عن مانشستر يونايتد: متى يعود إلى المنافسة على اللقب؟ اليوم تغيّر السؤال جذرياً: هل يبقى في الدوري الممتاز أصلاً؟
 
 بعد سنوات من الإنفاق الضخم وتبديل المدربين وإعادة تشكيل الإدارات، يجد أحد أشهر الأندية في العالم نفسه في المركز التاسع عشر، وأمام أزمة تتجاوز النتائج إلى صميم النموذج الإداري والاقتصادي الذي يحكمه. ويتسلم الأرجنتيني ماوريسيو بوكيتينو مهمة لم يعرفها معظم أسلافه: إنقاذ الموسم أولاً، قبل الحديث عن إعادة البناء.
+
+<a id='fQaRKECaS1pxRRMgYfsWhQ' class='gie-single' href='https://www.gettyimages.com/detail/103367176' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fQaRKECaS1pxRRMgYfsWhQ',sig:'mPQsZRBQH6KgkzbI3XIgFumYHTJVofvIWBYHuH1vdvM=',w:'594px',h:'383px',items:'103367176',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: الصورة الرسمية لفريق مانشستر يونايتد في موسم 2010-2011، ويتوسطها السير أليكس فيرغسون، في ملعب أولد ترافورد، 13 أغسطس 2010.
 
 يكمل هذا التقرير ما بدأه تقرير لاماسو «جراحة لم تكتمل.. ماذا حدث لمانشستر يونايتد؟»، لكنه ينظر إلى الأمام: ما احتمالات الهبوط فعلاً؟ وما السيناريوهات الرياضية والمالية؟ وهل تملك الإدارة الحالية القدرة على وقف الانحدار؟
 
@@ -204,6 +210,10 @@ source: الحاسوب العملاق لأوبتا (10 آلاف محاكاة)
 
 تتوزع مهام ويلكوكس مؤقتاً داخل الإدارة، والخطر أن يصبح الجميع مشاركين في القرار دون أن يكون أحد مسؤولاً عنه.
 
+<a id='TiRZ4V2CQ4dafWH9aG1r2g' class='gie-single' href='https://www.gettyimages.com/detail/98118509' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'TiRZ4V2CQ4dafWH9aG1r2g',sig:'j1EpnYXY2W6B1SJ9HCSpWsKbtH17WyA-20BnL4RR1kg=',w:'594px',h:'474px',items:'98118509',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: واين روني والسير أليكس فيرغسون في تدريب الفريق قبل مواجهة بايرن ميونخ في ربع نهائي دوري أبطال أوروبا، ميونخ، 29 مارس 2010.
+
 ### مسار التراكمات
 
 - **2013 — نهاية حقبة فيرغسون:** بداية بحث طويل عن نموذج بديل.
@@ -312,6 +322,14 @@ source: التقرير السنوي لمانشستر يونايتد · رابط�
 | أستون فيلا | 2016 | هبط بـ 17 نقطة وغاب ثلاثة مواسم |
 | هامبورغ (ألمانيا) | 2018 | أول هبوط في تاريخه، ولم يعد إلا في 2025 |
 | شالكه (ألمانيا) | 2021 | صعد ثم هبط مجدداً في 2023 |
+
+<a id='M1f_7ChlTRBGoiWpP8bLlw' class='gie-single' href='https://www.gettyimages.com/detail/493934765' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'M1f_7ChlTRBGoiWpP8bLlw',sig:'HaRXUokPyXTzgnb-HNvNva9sIw2PEVaLStvbrogCr_s=',w:'594px',h:'405px',items:'493934765',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: بوبي تشارلتون في آخر مباراة له مع مانشستر يونايتد، أمام تشيلسي في ملعب ستامفورد بريدج، 28 أبريل 1973، قبل موسم واحد من الهبوط.
+
+<a id='NMz1F2svQNpvHo2_O2HPDQ' class='gie-single' href='https://www.gettyimages.com/detail/2304938053' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'NMz1F2svQNpvHo2_O2HPDQ',sig:'NY-8YD9dYE5C3baXmXZKPSOSlcIrC1fPEwFv2MDcl8A=',w:'594px',h:'396px',items:'2304938053',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: لاعب كوينز بارك رينجرز جيري فرانسيس يلعب الكرة برأسه في ملعب أولد ترافورد، 1 سبتمبر 1973، في موسم انتهى بهبوط يونايتد.
 
 الدرس المشترك: الهبوط نادراً ما يأتي فجأة. قبله غالباً سنوات من التعاقدات غير المترابطة، ورواتب مرتفعة، وقيادة متغيرة. وحالة هامبورغ وشالكه تقول إن الاسم الكبير والمدرجات الممتلئة لا تضمن عودة سريعة.
 
