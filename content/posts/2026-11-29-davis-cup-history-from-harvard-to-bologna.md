@@ -58,7 +58,7 @@ related:
 
 <a id='tnxXO8JdS-xj1qXcwWu_VQ' class='gie-single' href='https://www.gettyimages.com/detail/2242127214' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'tnxXO8JdS-xj1qXcwWu_VQ',sig:'rxfJh30271Xddw1Ryys1t5i0DvV_xdrz0gc__YBKVgQ=',w:'594px',h:'397px',items:'2242127214',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
-وبلغ الأمر أحياناً إقامة المواجهات في ملاعب كرة القدم لاستيعاب الجماهير، كما في مواجهة النمسا والولايات المتحدة على ملعب براتر في فيينا في سبتمبر 1990.
+وبلغ الأمر أحياناً إقامة المواجهات في ملاعب كرة القدم لاستيعاب الجماهير، كما في مواجهة النمسا والولايات المتحدة في ملعب براتر في فيينا في سبتمبر 1990.
 
 <a id='6YwZESK9TEpa2sRqr_ncIQ' class='gie-single' href='https://www.gettyimages.com/detail/2176122577' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'6YwZESK9TEpa2sRqr_ncIQ',sig:'sndDhbOSjVnLBnmA-s-G3Mt_hpzTOKxc0tmEl_A13ik=',w:'594px',h:'396px',items:'2176122577',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
