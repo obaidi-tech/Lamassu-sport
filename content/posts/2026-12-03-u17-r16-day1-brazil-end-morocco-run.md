@@ -19,6 +19,10 @@ sources:
   - فافيل (إسبانيا وأيرلندا) | https://www.vavel.com/en/football/2026/12/03/1281964-spain-u17-vs-ireland-u17-live-latest-score-goals-and-fifa-u-17-world-cup-updates.html | موقع
   - فلاش سكور (موعد ربع النهائي) | https://www.flashscore.com/football/world/world-cup-u17/ | بيانات
 no_image: true
+getty: |
+  <a id='6ovdxudMQGpWQMNjnjmtfg' class='gie-single' href='https://www.gettyimages.com/detail/2308100959' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'6ovdxudMQGpWQMNjnjmtfg',sig:'2hWQ6X_kvcmhYXzb-MNXxyA1nA4cyK9PrHCj2kqZpXY=',w:'594px',h:'396px',items:'2308100959',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+updates:
+  - "2026-12-03 23:10 | أُضيفت صورة للمنتخب البرازيلي."
 related:
   - 2026-12-03-thursday-preview-morocco-brazil-u17.md
   - 2026-12-01-u17-r32-day2-japan-serbia-mali-senegal.md
