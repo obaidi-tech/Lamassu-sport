@@ -46,6 +46,8 @@ related:
 
 في المقابل، عاد مانشستر سيتي إلى الانتصارات في الدوري بفوزه على ليدز 2-0، بهدفي إنزو فرنانديز وإرلينغ هالاند، الذي أصبح ثاني أفضل هداف في تاريخ النادي. وحافظ جانلويجي دوناروما على نظافة شباكه في مواجهة حارس ليدز جيمس ترافورد. وبعد أن كان أرسنال يتقدم بست نقاط قبل الجولة، تقلص الفارق بين الفريقين إلى أربع.
 
+<a id='9JIzaytlSAhhKPu88-cHMQ' class='gie-single' href='https://www.gettyimages.com/detail/2307353663' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'9JIzaytlSAhhKPu88-cHMQ',sig:'1J20ugBT9yXMxPASbzluiBfg2aL0Yz9KERf1S40oswE=',w:'594px',h:'375px',items:'2307353663',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## يونايتد يبقى في منطقة الهبوط
 
 سجّل هارفي بارنز هدفي نيوكاسل في الدقيقتين 30 و85، وقلّص لوك شو الفارق برأسية في الدقيقة 88، لكن مانشستر يونايتد خسر مجدداً وبقي في المركز التاسع عشر بثماني نقاط، في ليلة إعلان رحيل مديره الرياضي جيسون ويلكوكس. وكان كريستال بالاس قريباً من تجاوز يونايتد في الترتيب، قبل أن يقلب تشيلسي تأخره إلى فوز في الوقت بدل الضائع.
