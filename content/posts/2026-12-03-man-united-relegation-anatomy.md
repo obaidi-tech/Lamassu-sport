@@ -21,10 +21,10 @@ sources:
   - ويكيبيديا (مدفوعات المظلة والتضامن) | https://en.wikipedia.org/wiki/Premier_League_parachute_and_solidarity_payments | موقع
 no_image: true
 getty: |
-  <a id='BJ5QNzjzRPZMwMCa4q6ERg' class='gie-single' href='https://www.gettyimages.com/detail/2307373126' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BJ5QNzjzRPZMwMCa4q6ERg',sig:'MCUi0-meN9MyArx7Ok_xCTANNwyzot14WP78mt62oi8=',w:'594px',h:'396px',items:'2307373126',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='fQaRKECaS1pxRRMgYfsWhQ' class='gie-single' href='https://www.gettyimages.com/detail/103367176' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fQaRKECaS1pxRRMgYfsWhQ',sig:'mPQsZRBQH6KgkzbI3XIgFumYHTJVofvIWBYHuH1vdvM=',w:'594px',h:'383px',items:'103367176',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags: [تشريح المؤسسات الرياضية, مانشستر يونايتد, رأس المال الرياضي]
 updates:
-  - "2026-12-03 15:55 | أُضيفت صور أرشيفية من تاريخ النادي."
+  - "2026-12-03 15:55 | أُضيفت صور أرشيفية من تاريخ النادي، وصارت صورة الفريق في موسم 2010-2011 الصورة الرئيسية."
 related:
   - 2026-11-24-man-united-open-heart-surgery-report.md
   - 2026-12-03-pochettino-worst-start-105-years.md
@@ -34,10 +34,6 @@ related:
 قبل عام واحد فقط، كان السؤال عن مانشستر يونايتد: متى يعود إلى المنافسة على اللقب؟ اليوم تغيّر السؤال جذرياً: هل يبقى في الدوري الممتاز أصلاً؟
 
 بعد سنوات من الإنفاق الضخم وتبديل المدربين وإعادة تشكيل الإدارات، يجد أحد أشهر الأندية في العالم نفسه في المركز التاسع عشر، وأمام أزمة تتجاوز النتائج إلى صميم النموذج الإداري والاقتصادي الذي يحكمه. ويتسلم الأرجنتيني ماوريسيو بوكيتينو مهمة لم يعرفها معظم أسلافه: إنقاذ الموسم أولاً، قبل الحديث عن إعادة البناء.
-
-<a id='fQaRKECaS1pxRRMgYfsWhQ' class='gie-single' href='https://www.gettyimages.com/detail/103367176' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fQaRKECaS1pxRRMgYfsWhQ',sig:'mPQsZRBQH6KgkzbI3XIgFumYHTJVofvIWBYHuH1vdvM=',w:'594px',h:'383px',items:'103367176',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
-
-تعليق: الصورة الرسمية لفريق مانشستر يونايتد في موسم 2010-2011، ويتوسطها السير أليكس فيرغسون، في ملعب أولد ترافورد، 13 أغسطس 2010.
 
 يكمل هذا التقرير ما بدأه تقرير لاماسو «جراحة لم تكتمل.. ماذا حدث لمانشستر يونايتد؟»، لكنه ينظر إلى الأمام: ما احتمالات الهبوط فعلاً؟ وما السيناريوهات الرياضية والمالية؟ وهل تملك الإدارة الحالية القدرة على وقف الانحدار؟
 
@@ -130,6 +126,10 @@ source: الحاسوب العملاق لأوبتا (10 آلاف محاكاة)
 
 - **أسوأ سيناريو واقعي:** هبوط إلى دوري الدرجة الأولى (تشامبيونشيب)، وخسارة معظم عوائد البث، وإعادة هيكلة الرواتب، وبيع لاعبين تحت الضغط المالي، مع أثر يمتد إلى الرعاة ومشروع الملعب الجديد.
 - **أفضل سيناريو واقعي:** عودة المصابين، ونتائج إيجابية في ديسمبر، وتعاقدات دقيقة في يناير، ثم مركز آمن في منتصف الجدول. أما المراكز الأوروبية فلم تعد أولوية تخطيطية.
+
+<a id='BJ5QNzjzRPZMwMCa4q6ERg' class='gie-single' href='https://www.gettyimages.com/detail/2307373126' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BJ5QNzjzRPZMwMCa4q6ERg',sig:'MCUi0-meN9MyArx7Ok_xCTANNwyzot14WP78mt62oi8=',w:'594px',h:'396px',items:'2307373126',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: ماوريسيو بوكيتينو، مدرب مانشستر يونايتد.
 
 ## 3. بوكيتينو.. فلسفة أكبر من الأدوات
 
