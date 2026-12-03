@@ -12,8 +12,6 @@ sources:
   - شبورتشاو (توزيع الأصوات وكوتبوس) | https://www.sportschau.de/fussball/profiklubs-bekennen-sich-mehrheitlich-zu-501,profiklubs-mehrheitlich-fuer-50plus1-100.html | موقع
   - كيكر (كواليس التصويت) | https://www.kicker.de/501-debatte-mehrheit-fuer-liga-vorschlag-zwei-klubs-dagegen-1277509/artikel | صحيفة
   - دي بي إيه عبر آد هوك نيوز (مهلة مايو 2027) | https://www.ad-hoc-news.de/politik/50-1-regel-bundesliga-plant-loesung-bis-mai-2027/70609957 | وكالة
-  - بيلد عبر بيلاود (نتيجة التصويت وتوزيع الأصوات) | https://www.beloud.com/news/150591595 | صحيفة
-  - هيد توبيكس (30 من 35 ومهلة 2027) | https://de.headtopics.com/news/bundesliga-bestatigt-50-plus-1-regel-bei-abstimmung-der-90417143 | موقع
   - شبورتشاو (طبيعة التصويت) | https://www.sportschau.de/fussball/50plus-soll-grundvoraussetzung-in-der-bundesliga-werden,50-plus-1-abstimmung-bundesliga-praesidium-100.html | موقع
   - دي بي إيه عبر أونفيستا (خلفية الاجتماع) | https://www.onvista.de/news/2026/12-03-bundesliga-sucht-loesung-aus-dilemma-bei-50-1-regel-0-10-26585276 | وكالة
 no_image: true
