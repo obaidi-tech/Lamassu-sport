@@ -14,6 +14,8 @@ sources:
   - أنسا (كومو وكريمونيزي) | https://www.ansa.it/sito/notizie/sport/calcio/2026/12/02/coppa-italia-como-battuto-2-0-la-cremonese-ai-quarti_be5c5d84-a99c-4602-b132-a9001b58b672.html | وكالة
   - أجي (هدفا كريمونيزي) | https://www.agi.it/sport/news/2026-12-02/coppa-italia-cremonese-como-gol-40283314/ | وكالة
 no_image: true
+getty: |
+  <a id='MclFoS7zQSxRdoMN1y64Xw' class='gie-single' href='https://www.gettyimages.com/detail/2306704253' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'MclFoS7zQSxRdoMN1y64Xw',sig:'x_o_hMTqp1nLzp64077FAheaPclvNl2YRs943OM2nUA=',w:'594px',h:'438px',items:'2306704253',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-03-barcelona-beat-atletico-yamal.md
   - 2026-12-02-real-madrid-thrash-sociedad.md
