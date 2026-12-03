@@ -14,6 +14,8 @@ sources:
   - إيه أو إل (هزيمتا ليفربول وبرنتفورد) | https://www.aol.co.uk/articles/mauricio-pochettino-makes-worst-start-081437000.html | موقع
   - فري ماليزيا توداي (أول هدف في عهده) | https://www.freemalaysiatoday.com/category/sports/2026/12/03/pochettino-suffers-worst-start-by-man-utd-manager-in-105-years | موقع
 no_image: true
+getty: |
+  <a id='ByRIuYR5RTV5qDLJVCV6AA' class='gie-single' href='https://www.gettyimages.com/detail/2307373403' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ByRIuYR5RTV5qDLJVCV6AA',sig:'a1HWY4l_8eLp9ocARTzrRNj9ez8bccJ7g5R2MqWpDgQ=',w:'594px',h:'396px',items:'2307373403',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-03-premier-league-wednesday-roundup.md
   - 2026-12-02-wilcox-leaves-man-united.md
