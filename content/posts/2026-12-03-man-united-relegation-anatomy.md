@@ -19,6 +19,7 @@ sources:
   - غول (بند الإلزام بالبيع) | https://www.goal.com/en/lists/why-sir-jim-ratcliffe-man-utd-ownership-under-glazers-vulnerable-clause-emerges/bltcf84d26101ed9af9 | موقع
   - بي بي سي فيريفاي (كلفة نموذج غليزر) | https://www.bbc.co.uk/sport/football/articles/cd9lwdegxvxo | صحيفة
   - ويكيبيديا (مدفوعات المظلة والتضامن) | https://en.wikipedia.org/wiki/Premier_League_parachute_and_solidarity_payments | موقع
+lead: true
 no_image: true
 getty: |
   <a id='fQaRKECaS1pxRRMgYfsWhQ' class='gie-single' href='https://www.gettyimages.com/detail/103367176' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fQaRKECaS1pxRRMgYfsWhQ',sig:'mPQsZRBQH6KgkzbI3XIgFumYHTJVofvIWBYHuH1vdvM=',w:'594px',h:'383px',items:'103367176',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
