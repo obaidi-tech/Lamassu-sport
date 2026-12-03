@@ -11,6 +11,8 @@ sources:
   - بزنس داي (أول لقب عالمي في الأحواض القصيرة) | https://www.businessday.co.za/sport/2026-12-02-coetze-sets-100m-backstroke-world-record-in-beijing/ | موقع
   - عرب نيوز (تفاصيل السباق) | https://www.arabnews.com/sport/coetze-shatters-world-record-as-first-man-to-go-under-48-seconds-in-100m-backstroke-3014934 | موقع
 no_image: true
+getty: |
+  <a id='vszAR0r2RHBhzOUq-hPVjg' class='gie-single' href='https://www.gettyimages.com/detail/2307671588' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'vszAR0r2RHBhzOUq-hPVjg',sig:'5ap6FreE8nq8bOQt1oxVLSbpLsyOMOq09nE3Yvff5IU=',w:'594px',h:'396px',items:'2307671588',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
