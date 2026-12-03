@@ -12,6 +12,8 @@ sources:
   - شبورتشاو (موعد الاجتماع) | https://www.sportschau.de/audio/501-soll-grundvoraussetzung-in-der-bundesliga-werden,audio-sportschau-50-plus-1-grundvoraussetzung-100.html | موقع
   - شبورتشاو (حل بحلول صيف 2027) | https://www.sportschau.de/fussball/bundesliga/501-montag-erste-beratungen-zwischen-klubs,50-plus-1-klubs-kompromiss-100.html | موقع
 no_image: true
+getty: |
+  <a id='ADt87EIBRo53J8Yv-LIW7g' class='gie-single' href='https://www.gettyimages.com/detail/907629068' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ADt87EIBRo53J8Yv-LIW7g',sig:'XEdCa1OLfwPHEZ-672onyvrAod0I2qQDy2QM2U8HIjY=',w:'594px',h:'396px',items:'907629068',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
