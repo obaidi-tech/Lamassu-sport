@@ -38,6 +38,8 @@ related:
 - **مباراة الأهداف التسعة:** انتهى الوقت الأصلي بين ليفركوزن ولايبزيغ 3-3، قبل أن يحسم لايبزيغ التأهل في الوقت الإضافي.
 - **فرايبورغ وأوغسبورغ:** تجاوز فرايبورغ مضيفه كايزرسلاوترن من الدرجة الثانية، وقلب أوغسبورغ تأخره أمام بوخوم من الدرجة الثانية أيضاً.
 
+<a id='7E2ZjnX8SZRLe3oMJqwV-g' class='gie-single' href='https://www.gettyimages.com/detail/2307902950' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'7E2ZjnX8SZRLe3oMJqwV-g',sig:'N4H6wbT698FYPnHCnX6avkCOk7SHu2zFv5KhbmNmuVQ=',w:'594px',h:'377px',items:'2307902950',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 وتنضم الفرق الأربعة المتأهلة إلى بايرن ميونخ وكيل وشتوتغارت، الذين تأهلوا الثلاثاء، في ربع النهائي المقرر في فبراير.
 
 ## كأس إيطاليا: كريمونيزي يُقصي كومو
