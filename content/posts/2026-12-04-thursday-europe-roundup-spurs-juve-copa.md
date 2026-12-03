@@ -5,7 +5,6 @@ label: حصاد
 date: 2026-12-04 01:22
 excerpt: "حصاد ليلة الخميس الأوروبية: فولهام يفرض التعادل 1-1 على توتنهام في لندن، ويوفنتوس يتأهل إلى ربع نهائي كأس إيطاليا بالفوز على ساسولو 2-1، وريال أبيلا يُقصي خيتافي من كأس ملك إسبانيا."
 tags: []
-follows: 2026-12-03-thursday-preview-morocco-brazil-u17.md
 sources:
   - إي إس بي إن (توتنهام وفولهام) | https://www.espn.com/soccer/report/_/gameId/401878749 | موقع
   - سبورتس دنيا (هدفا المباراة) | https://www.sportsdunia.com/football-ratings/tottenham-vs-fulham-player-ratings-epl-4th-december-2026 | موقع
