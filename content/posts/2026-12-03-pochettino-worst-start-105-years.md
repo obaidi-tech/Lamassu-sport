@@ -43,6 +43,8 @@ related:
 
 وتشير الأرقام التي أوردتها بي بي سي سبورت إلى أن 66% من الفرق التي لم تحقق أكثر من فوز واحد في أول 13 مباراة من موسم الدوري الممتاز هبطت في النهاية. وفوز يونايتد الوحيد هذا الموسم جاء أمام إبسويتش في أغسطس.
 
+<a id='BJ5QNzjzRPZMwMCa4q6ERg' class='gie-single' href='https://www.gettyimages.com/detail/2307373126' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'BJ5QNzjzRPZMwMCa4q6ERg',sig:'MCUi0-meN9MyArx7Ok_xCTANNwyzot14WP78mt62oi8=',w:'594px',h:'396px',items:'2307373126',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## «هذا هو الواقع»
 
 حين سُئل بوكيتينو عن غياب تأثير المدرب الجديد، قال: «هذا هو الواقع. وصلنا وخسرنا ثلاث مباريات في أسبوعين»، مضيفاً أن تغيّر الوضع «مسألة وقت».
