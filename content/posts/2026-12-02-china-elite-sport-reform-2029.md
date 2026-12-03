@@ -12,6 +12,8 @@ sources:
   - الشرق الأوسط (الرياضات الجماعية الثلاث) | https://english.aawsat.com/sports/5348080-china-vows-end-%E2%80%98gold-medal-supremacy%E2%80%99-elite-sports-reform-plan | موقع
   - آركي سبورت (عنوان الوثيقة) | https://www.archysport.com/2026/12/china-state-general-sports-directs-football-basketball-volleyball-reform/ | موقع
 no_image: true
+getty: |
+  <a id='dv1WXGmuRPdnhNg76y-OMg' class='gie-single' href='https://www.gettyimages.com/detail/2307007094' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'dv1WXGmuRPdnhNg76y-OMg',sig:'kqkrw9DyX_6KkKUTKWYV1Ca_m0mE--FNNechDbQdD0k=',w:'594px',h:'396px',items:'2307007094',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
