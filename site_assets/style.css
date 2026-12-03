@@ -605,3 +605,16 @@ a.meter:hover{color:var(--ink);text-decoration:none}
 .chart__title,.chart__ink{fill:var(--ink)}
 .chart__muted{fill:var(--ink-2)}
 .chart figcaption{margin-top:6px;font-size:.8rem;color:var(--ink-2)}
+.chart__s1{fill:#B5474B}.chart__s2{fill:#5B82A6}.chart__s3{fill:#C49A4A}.chart__s4{fill:#5E9E7E}.chart__s5{fill:#8A6BB0}.chart__s6{fill:#7C8796}
+.chart__grid{stroke:var(--line);stroke-width:1}
+.chart__ref{stroke:#B5474B;stroke-width:1.5;stroke-dasharray:5 4}
+.chart__line{fill:none;stroke:var(--amber);stroke-width:3;stroke-linejoin:round}
+.chart__area{fill:var(--amber);opacity:.12}
+.chart__dot{fill:var(--card);stroke:var(--amber);stroke-width:3}
+.chart__dot--hi{fill:var(--amber)}
+.chart__head{margin:0 0 10px;font-family:var(--head);font-weight:700;font-size:1rem;color:var(--ink)}
+.chart__tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}
+.chart__tile{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border-radius:6px;background:color-mix(in srgb,var(--off) 25%,transparent)}
+.chart__tile-label{font-size:.82rem;color:var(--ink-2)}
+.chart__tile-value{text-align:right;font-family:var(--head);font-size:1.35rem;font-weight:800;color:var(--ink)}
+.chart__tile-sub{font-size:.75rem;color:var(--ink-2)}
