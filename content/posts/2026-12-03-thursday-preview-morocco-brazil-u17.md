@@ -4,6 +4,7 @@ category: top5
 label: تقديم
 date: 2026-12-03 09:55
 excerpt: "دليل مباريات الخميس 3 ديسمبر: المغرب يواجه البرازيل في افتتاح دور الـ16 لمونديال تحت 17 سنة، وتوتنهام يستضيف فولهام في الدوري الإنجليزي، ويوفنتوس أمام ساسولو في كأس إيطاليا، وانطلاق بطولة أوروبا لكرة اليد للسيدات."
+story_id: u17-world-cup-2026
 tags: []
 sources:
   - الفيفا (جدول دور الـ16) | https://www.fifa.com/en/tournaments/mens/u17worldcup/qatar-2026/articles/score-fixtures-match-schedule | رسمي
