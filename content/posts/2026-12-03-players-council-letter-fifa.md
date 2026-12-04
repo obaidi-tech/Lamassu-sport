@@ -12,6 +12,8 @@ sources:
   - 20 مينوتن | https://www.20min.ch/story/mehrere-weltmeister-dabei-42-fussballstars-kritisieren-fifa-fuehrung-mit-offenem-brief-103678506 | صحيفة
   - وكالة الصحافة الفرنسية عبر ياهو سبورتس | https://sports.yahoo.com/soccer/articles/drogba-flamini-zil-football-stars-131700324.html | وكالة
 no_image: true
+getty: |
+  <a id='X4eqqjG2TrNP_gXrGAh46Q' class='gie-single' href='https://www.gettyimages.com/detail/1186874216' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'X4eqqjG2TrNP_gXrGAh46Q',sig:'7B0qO7bA9SbB_yfTKOfeei028XFovUSQFK63rtpoLYM=',w:'594px',h:'406px',items:'1186874216',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-22-fifa-election-confederations-analysis.md
   - 2026-11-16-diallo-fifa-presidency-uefa.md
