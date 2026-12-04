@@ -12,6 +12,8 @@ sources:
   - أبسولوت فوسبال (تفعيل عقوبة سابقة موقوفة) | https://www.absolutfussball.com/deutschland/vfb-stuttgart/vfb-stuttgart-uefa-sperrt-fans-fuer-das-spiel-in-eindhoven-aus-94620619.html | موقع
   - وان فوتبول (المراقبة منذ مباراة بازل) | https://onefootball.com/de/news/fan-verbot-in-der-cl-uefa-bestraft-buli-klub-hart-43888044 | موقع
 no_image: true
+getty: |
+  <a id='r7X6VqpXTn94-u9iYpTfhg' class='gie-single' href='https://www.gettyimages.com/detail/2293770885' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'r7X6VqpXTn94-u9iYpTfhg',sig:'iA0Km3GJuF8mElmVUYqkGjJum0-XG7FkL1zJKDdgYY4=',w:'594px',h:'396px',items:'2293770885',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 فرض الاتحاد الأوروبي لكرة القدم (يويفا) عقوبة على شتوتغارت الألماني بسبب سلوك جماهيره خلال الخسارة أمام إنتر ميلان 0-2 في ميلانو الأسبوع الماضي، حين أشعل مشجعوه ألعاباً نارية في المدرجات.
