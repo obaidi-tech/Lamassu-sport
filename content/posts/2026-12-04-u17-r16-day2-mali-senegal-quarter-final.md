@@ -15,6 +15,10 @@ sources:
   - فوت أفريكا (مالي وفنزويلا وموعد ربع النهائي) | https://foot-africa.com/en/news/u17-world-cup-mali-beat-venezuela-2-0-to-reach-the-quarter-finals-1439909 | موقع
   - الفيفا (صفحة البطولة) | https://www.fifa.com/en/tournaments/mens/u17worldcup | رسمي
 no_image: true
+getty: |
+  <a id='Ebe9CsbYTSBMJWRgajE8kw' class='gie-single' href='https://www.gettyimages.com/detail/2308256081' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Ebe9CsbYTSBMJWRgajE8kw',sig:'WvDm0V51wnItKKb3JKh8_fRhAFIpGrX14VIB3zPi6Gs=',w:'594px',h:'423px',items:'2308256081',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+updates:
+  - "2026-12-04 21:28 | أُضيفت صورة من المباراة."
 related:
   - 2026-12-04-friday-preview-mali-senegal-u17-bayern.md
 ---
