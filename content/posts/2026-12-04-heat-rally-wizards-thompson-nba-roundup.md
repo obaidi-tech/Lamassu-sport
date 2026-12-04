@@ -6,6 +6,8 @@ date: 2026-12-04 08:01
 excerpt: "حصاد ليلة الخميس في الدوري الأمريكي لكرة السلة: ميامي هيت يمحو تأخراً بفارق 16 نقطة ويفوز على واشنطن ويزاردز، وكلاي تومسون يصعد إلى المركز الثالث في تاريخ الثلاثيات، وكليفلاند ينهي سلسلة خسائره أمام شيكاغو."
 tags: []
 sources:
+  - سبورتس إليستريتد (بليزرز وجاز) | https://www.si.com/nba/trailblazers/onsi/winners-and-losers-from-the-blazers-comeback-win-vs-the-jazz | موقع
+  - ليجن ريبورت (بليزرز وجاز) | https://legionreport.com/jazz-vs-trail-blazers-recap-december-3-2026/ | موقع
   - سبورت رادار (النتائج) | | بيانات
   - أسوشيتد برس عبر ياهو سبورتس (هيت وويزاردز) | https://sports.yahoo.com/nba/articles/giannis-powers-heat-rally-125-035649094.html | وكالة
   - أسوشيتد برس عبر ياهو سبورتس (كافالييرز وبولز) | https://sports.yahoo.com/nba/articles/allen-mitchell-score-22-cavaliers-035430279.html | وكالة
@@ -19,6 +21,8 @@ sources:
 no_image: true
 getty: |
   <a id='P_y5t2AiSSFcz2HiaNe_6w' class='gie-single' href='https://www.gettyimages.com/detail/2298755256' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'P_y5t2AiSSFcz2HiaNe_6w',sig:'oLX4nuPa_8AqjkfbIDXqRqaS2sNjALBamHdXjB8ReYw=',w:'594px',h:'396px',items:'2298755256',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+updates:
+  - "2026-12-04 08:49 | أُضيفت نتيجة بورتلاند ويوتا 118-109 بعد انتهائها."
 related:
   - 2026-12-03-doncic-45-lakers-nba-roundup.md
 ---
@@ -31,8 +35,8 @@ related:
 |---|---|
 | ميامي هيت - واشنطن ويزاردز | 125-121 |
 | شيكاغو بولز - كليفلاند كافالييرز | 104-116 |
+| بورتلاند ترايل بليزرز - يوتا جاز | 118-109 |
 
-وكانت مباراة بورتلاند ترايل بليزرز ويوتا جاز لا تزال جارية في ربعها الأخير عند نشر الحصاد.
 
 ## هيت يعود بقيادة أنتيتوكونمبو
 
@@ -43,6 +47,10 @@ related:
 ## كافالييرز ينهي سلسلة الخسائر
 
 أنهى كليفلاند كافالييرز سلسلة من أربع هزائم متتالية بالفوز على شيكاغو بولز 116-104. وسجل كل من جاريت ألين ودونوفان ميتشل 22 نقطة، وأضاف ألين 12 متابعة، فيما بلغ جيمس هاردن 9001 تمريرة حاسمة في مسيرته بعد 19 نقطة و9 تمريرات.
+
+## بليزرز يعود أمام جاز
+
+عاد بورتلاند ترايل بليزرز من تأخر بفارق 18 نقطة ليفوز على يوتا جاز 118-109، بفضل 40 نقطة في الربع الثاني. وقاد ديني أفدييا الفريق بـ27 نقطة و10 تمريرات حاسمة و8 متابعات، وأضاف البديل سكوت هندرسون 26 نقطة. ولدى جاز، سجل الوافد الجديد داريان بيترسون 22 نقطة.
 
 ## من الليلة السابقة: هايلاند يحسم عودة تاريخية
 
