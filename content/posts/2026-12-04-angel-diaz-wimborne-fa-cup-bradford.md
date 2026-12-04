@@ -13,6 +13,8 @@ sources:
   - إن كانشا (مسيرته في كولو كولو) | https://www.encancha.cl/futbol-chileno/colo-colo/2026/06/23/colo-colo-deja-ir-gratis-a-una-de-sus-joyas-lo-querian-en-brasil-y-ahora-da-el-salto-a-europa/ | موقع
   - تي 13 التشيلية | https://www.t13.cl/noticia/deportes13/19-anos-formo-colo-colo-acaba-clasificar-fa-cup-inglaterra-chileno-angel-diaz-19-10-202 | قناة
 no_image: true
+getty: |
+  <a id='U-TANtvaR51kh8Tv4NpziQ' class='gie-single' href='https://www.gettyimages.com/detail/2303772412' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'U-TANtvaR51kh8Tv4NpziQ',sig:'IfOOpRalPQfhMOBtec7TZc_4xJVdQWb3axAsOlpHtgA=',w:'594px',h:'374px',items:'2303772412',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 لم يكن جمهور ويمبورن تاون، النادي الإنجليزي المتواضع في الدرجة السابعة، يعرف كيف وصل إليه لاعب تشيلي في التاسعة عشرة سبق أن تدرّب مع المنتخب الأول لبلاده. لكن أنخيل دياز صار خلال أشهر قليلة أحد أبطال أنجح مسيرة في كأس الاتحاد الإنجليزي بتاريخ النادي الممتد 148 عاماً.
