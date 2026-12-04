@@ -1,5 +1,6 @@
 ---
 title: "يونايتد.. تاريخ كبير لا يمنح حصانة من الهبوط"
+in_files: true
 category: orgs
 label: تقرير خاص
 date: 2026-12-03 15:40

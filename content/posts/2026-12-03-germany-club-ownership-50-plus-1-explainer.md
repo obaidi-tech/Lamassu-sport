@@ -1,5 +1,6 @@
 ---
 title: "ألمانيا.. ملكية الأندية وحدود سلطة رأس المال"
+in_files: true
 category: orgs
 label: تقرير خاص
 date: 2026-12-03 21:05
