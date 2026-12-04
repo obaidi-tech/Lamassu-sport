@@ -17,6 +17,8 @@ sources:
   - سيرو أسيرو (أروسا وسيلتا) | https://www.ceroacero.es/noticias/el-arosa-elimina-al-celta-y-protagoniza-la-sorpresa-de-la-copa-del-rey/1277066 | موقع
   - سبورت رادار (النتائج والترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='VpabFo48SFN84bbrEJBRtw' class='gie-single' href='https://www.gettyimages.com/detail/2308133486' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'VpabFo48SFN84bbrEJBRtw',sig:'T98HGKDnT4BQY6KKCzuFIstkjlcbeIhxBG0Q3U5nB7s=',w:'594px',h:'373px',items:'2308133486',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-03-thursday-preview-morocco-brazil-u17.md
   - 2026-12-03-man-united-relegation-anatomy.md
