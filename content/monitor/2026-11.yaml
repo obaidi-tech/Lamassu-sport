@@ -3352,3 +3352,13 @@ entries:
     archive_checked: true
     post: 2026-12-03-man-united-relegation-anatomy.md
     note: "سطر تحديث: المركز 18 برصيد 11 نقطة والفارق عن 17 نقطة واحدة. وسطر تحديث في خبر التأخير يحيل إلى النتيجة."
+  - id: M-2026-12-05-18
+    date: 2026-12-05 22:16
+    title: "صورة مانشستر يونايتد لخبر الفوز على كوفنتري"
+    source: المالك (تضمين غيتي 2307758978)
+    status: تحديث
+    follows: 2026-12-05-man-utd-3-1-coventry-cunha.md
+    verified: true
+    archive_checked: true
+    post: 2026-12-05-man-utd-3-1-coventry-cunha.md
+    note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي."

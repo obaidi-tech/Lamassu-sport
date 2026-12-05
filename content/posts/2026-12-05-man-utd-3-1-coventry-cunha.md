@@ -12,6 +12,8 @@ sources:
   - فوتبول.كوم | https://www.football.com/gh/news/165446 | موقع
   - سبورت رادار (الترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='dGAGx0zuQ7tn7q_lniS63g' class='gie-single' href='https://www.gettyimages.com/detail/2307758978' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'dGAGx0zuQ7tn7q_lniS63g',sig:'uWT1epjXxo-ZMHxQM14st3y0_KeaRQ6Jh_LSOSw4Mys=',w:'594px',h:'396px',items:'2307758978',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-man-utd-coventry-delayed-fan-protest.md
   - 2026-12-03-man-united-relegation-anatomy.md
