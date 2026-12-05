@@ -12,6 +12,8 @@ sources:
   - أفريكا سوكر (موعد برشلونة وسيلتا) | https://africasoccer.com/?p=659250 | موقع
   - سبورت رادار (المواعيد والترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='ta9n3Lt0RgNpF4FFpnWFUA' class='gie-single' href='https://www.gettyimages.com/detail/2150152652' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ta9n3Lt0RgNpF4FFpnWFUA',sig:'URBt_RT7xA0rzTcj7u5T4Y3ofZKCSP3ZdvxxL2dx9bo=',w:'594px',h:'427px',items:'2150152652',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-04-premier-league-matchweek-14-preview.md
   - 2026-12-03-man-united-relegation-anatomy.md
