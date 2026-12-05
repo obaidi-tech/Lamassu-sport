@@ -11,7 +11,7 @@ sources:
   - إي إس بي إن | https://www.espn.com/soccer/story/_/id/50683595/real-madrid-federico-valverde-new-deal-2031 | موقع
   - غول | https://www.goal.com/en-in/news/fede-valverde-real-madrid-contract-extension-2031/blt18037c9fad992f0a | موقع
 getty: |
-  <a id='RJmzGYpQQPtcaJl6eBE1yQ' class='gie-single' href='https://www.gettyimages.com/detail/2306712501' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'RJmzGYpQQPtcaJl6eBE1yQ',sig:'4MkqCcIA13RqWko9PLUVIvEmO63H72ajicmLYwr0RRQ=',w:'594px',h:'396px',items:'2306712501',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='7r20IdZwSypanNz6rS6Upw' class='gie-single' href='https://www.gettyimages.com/detail/2307713861' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'7r20IdZwSypanNz6rS6Upw',sig:'QAYUs26dhZ4YVCZJ_O3WOIZNPe9xIswJJnTXuQsHmII=',w:'594px',h:'396px',items:'2307713861',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-13-real-madrid-tiers-guler-vinicius.md
 ---
