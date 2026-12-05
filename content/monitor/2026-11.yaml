@@ -3362,3 +3362,13 @@ entries:
     archive_checked: true
     post: 2026-12-05-man-utd-3-1-coventry-cunha.md
     note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي."
+  - id: M-2026-12-05-19
+    date: 2026-12-05 22:17
+    title: "صورة تشيلسي لخبر نتائج العصر"
+    source: المالك (تضمين غيتي 2308378449)
+    status: تحديث
+    follows: 2026-12-05-saturday-afternoon-results-chelsea-liverpool.md
+    verified: true
+    archive_checked: true
+    post: 2026-12-05-saturday-afternoon-results-chelsea-liverpool.md
+    note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي. رابط سوفاسكور المرفق لم يُستخدم."

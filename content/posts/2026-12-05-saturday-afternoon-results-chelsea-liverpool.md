@@ -13,6 +13,8 @@ sources:
   - تي أونلاين (الدوري الألماني) | https://t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59390/spielbeginn-freiburg-hoffenheim-bundesliga-heute-live-ticker.html | موقع
   - سبورت رادار (النتائج والترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='XaaYi0GvRGVXYdn_fYlJAQ' class='gie-single' href='https://www.gettyimages.com/detail/2308378449' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'XaaYi0GvRGVXYdn_fYlJAQ',sig:'Qh5Ey_aLUl1b0xnYJjlexyRAhaCdZcLRovZjJYiRoCM=',w:'594px',h:'398px',items:'2308378449',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-04-premier-league-matchweek-14-preview.md
   - 2026-12-05-saturday-preview-utd-coventry-abu-dhabi.md
