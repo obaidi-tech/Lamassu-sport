@@ -4,6 +4,7 @@ category: top5
 label: تقرير
 date: 2026-12-05 21:46
 excerpt: "فاز مانشستر يونايتد على كوفنتري سيتي 3-1 في أولد ترافورد، في مباراة تأخر انطلاقها 95 دقيقة بسبب احتجاج الجماهير، محققاً أول فوز له في الدوري منذ أغسطس، وصعد إلى المركز الثامن عشر بفارق نقطة عن منطقة الأمان."
+lead: true
 tags: [الدوري الإنجليزي]
 sources:
   - إن بي سي سبورتس | https://www.nbcsports.com/soccer/live/manchester-united-vs-coventry-live-updates-score-goals-highlights-stats-2026-december-5 | قناة

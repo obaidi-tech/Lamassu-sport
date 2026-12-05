@@ -3,6 +3,7 @@ title: "أوسوليفان وترامب وسيلبي إلى دور الـ16 في
 category: other_sports
 date: 2026-12-01 21:50
 excerpt: "بطولة المملكة المتحدة للسنوكر: حامل اللقب مارك سيلبي ورونّي أوسوليفان وجاد ترامب وبطل العالم وو ييزي يعبرون الدور الأول في يورك، ومواجهة مرتقبة بين أوسوليفان ونيل روبرتسون في دور الـ16."
+story_id: uk-championship-snooker-2026
 tags: []
 sources:
   - تي إن تي سبورتس (النتائج والمواجهات) | https://www.tntsports.co.uk/snooker/uk-championship/2026/scores-schedule-results-prize-money-format-york-barbican-ronnie-osullivan-judd-trump-kyren-wilson-john-higgins-mark-williams_sto23359230/story.shtml | موقع
