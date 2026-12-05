@@ -16,10 +16,12 @@ no_image: true
 getty: |
   <a id='fiA_HjZQRrxXwONayZIJYQ' class='gie-single' href='https://www.gettyimages.com/detail/2216976843' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fiA_HjZQRrxXwONayZIJYQ',sig:'ks4Cl5Xrimi5YNIrJyOANfZu3_QPU6My-YoFe3y99U0=',w:'594px',h:'396px',items:'2216976843',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 updates:
+  - "2026-12-05 21:46 | انطلقت المباراة متأخرة 95 دقيقة، وانتهت بفوز يونايتد 3-1."
   - "2026-12-05 18:49 | غادرت حافلات الفريق كارينغتون ووصلت إلى أولد ترافورد، والانطلاق الساعة 19:35 بتوقيت مكة (16:35 غرينتش) بحسب سكاي سبورتس."
   - "2026-12-05 18:11 | لم يُعلن موعد جديد للانطلاق؛ حُذفت الإشارة إلى موعد 18:40 الذي ورد في مصدر بيانات واحد. وأُضيفت صورة لجماهير النادي."
   - "2026-12-05 17:53 | خبر عاجل يُحدَّث عند تأكيد موعد الانطلاق الجديد."
 related:
+  - 2026-12-05-man-utd-3-1-coventry-cunha.md
   - 2026-12-03-man-united-relegation-anatomy.md
   - 2026-12-05-saturday-preview-utd-coventry-abu-dhabi.md
 ---

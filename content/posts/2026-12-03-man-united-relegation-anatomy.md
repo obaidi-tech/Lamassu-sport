@@ -26,6 +26,7 @@ getty: |
   <a id='fQaRKECaS1pxRRMgYfsWhQ' class='gie-single' href='https://www.gettyimages.com/detail/103367176' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fQaRKECaS1pxRRMgYfsWhQ',sig:'mPQsZRBQH6KgkzbI3XIgFumYHTJVofvIWBYHuH1vdvM=',w:'594px',h:'383px',items:'103367176',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags: [تشريح المؤسسات الرياضية, مانشستر يونايتد, رأس المال الرياضي]
 updates:
+  - "2026-12-05 21:46 | فاز يونايتد على كوفنتري 3-1 وصعد إلى المركز الثامن عشر برصيد 11 نقطة، وتقلّص الفارق عن المركز السابع عشر إلى نقطة واحدة. الأرقام في متن التقرير تعكس الوضع حتى 3 ديسمبر."
   - "2026-12-04 01:21 | حُدّث جدول القاع بعد تعادل فولهام مع توتنهام 1-1، وصار الفارق عن المركز السابع عشر أربع نقاط."
   - "2026-12-03 23:45 | طُوّرت الرسوم البيانية: حلقة للإيرادات ومنحنى لاحتمال الهبوط مع بطاقات أرقام."
   - "2026-12-03 15:55 | أُضيفت صور أرشيفية من تاريخ النادي، وصارت صورة الفريق في موسم 2010-2011 الصورة الرئيسية."
