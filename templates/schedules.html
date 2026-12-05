@@ -4,6 +4,18 @@
 {% block main %}
 <div class="page-head"><h1>الجداول والمباريات</h1>
   <p>روابط مباشرة إلى الترتيب ومواعيد المباريات ونتائجها، من المواقع الرسمية لكل مسابقة. تُفتح في نافذة جديدة.{% if has_events %} ولمواعيد البطولات والأحداث الكبرى: <a href="{{ root }}events.html">أحداث قادمة</a>.{% endif %}</p></div>
+{% if standings %}
+<section class="section standings" aria-labelledby="st-h">
+  <div class="section-head"><h2 id="st-h">جداول الترتيب المباشرة</h2></div>
+  <div class="standings__grid">{% for t in standings %}
+    <figure class="standings__item">
+      {% if t.name %}<figcaption><b>{{ t.name }}</b></figcaption>{% endif %}
+      <iframe src="{{ t.src }}" title="جدول ترتيب {{ t.name }}" height="{{ t.height }}" loading="lazy" scrolling="no" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      <a class="standings__credit" href="https://www.sofascore.com/" target="_blank" rel="noopener noreferrer">البيانات من Sofascore</a>
+    </figure>{% endfor %}
+  </div>
+</section>
+{% endif %}
 {% for g in links.groups %}
 <section class="section sched" aria-labelledby="g{{ loop.index }}">
   <div class="section-head"><h2 id="g{{ loop.index }}">{{ g.title }}</h2></div>

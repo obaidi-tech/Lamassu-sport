@@ -618,3 +618,9 @@ a.meter:hover{color:var(--ink);text-decoration:none}
 .chart__tile-label{font-size:.82rem;color:var(--ink-2)}
 .chart__tile-value{text-align:right;font-family:var(--head);font-size:1.35rem;font-weight:800;color:var(--ink)}
 .chart__tile-sub{font-size:.75rem;color:var(--ink-2)}
+/* «جداول الترتيب المباشرة» (Sofascore standings widget) on the schedules page */
+.standings__grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:18px}
+.standings__item{margin:0;background:var(--card,#fff);border:1px solid var(--line,#e3e6e4);border-radius:8px;padding:10px}
+.standings__item figcaption{margin:0 0 8px;font-size:1.02rem}
+.standings__item iframe{display:block;width:100%;max-width:100%;border:0}
+.standings__credit{display:inline-block;margin-top:6px;font-size:.8rem;color:var(--ink-2)}

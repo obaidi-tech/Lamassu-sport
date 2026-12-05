@@ -14,6 +14,7 @@ from markupsafe import Markup
 
 from .events import upcoming
 from .live import load_live
+from .standings import load_standings
 from . import opps as _opps
 from . import tags as _tags
 from .cards import covered_label, make_brand_card, make_card, make_social_card, news_label, sources_label
@@ -501,7 +502,7 @@ class Builder:
         contributions = [a for a in articles if a.get("contributor")]
         if self.site["contribute"]:          # the page goes live once the Google Form link is set
             self._render("contribute.html", "contribute.html", 0, contributions=contributions, **common)
-        self._render("schedules.html", "schedules.html", 0, **common)
+        self._render("schedules.html", "schedules.html", 0, standings=load_standings(os.path.join(ROOT, "content", "standings.yaml")), **common)
 
         # latest news: chronological, grouped by day (most recent 120 items)
         latest, groups = articles[:120], []
