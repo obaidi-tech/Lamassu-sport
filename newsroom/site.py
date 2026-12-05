@@ -448,7 +448,7 @@ class Builder:
                      today_count=len(today), today_sources=sum(a["n_sources"] for a in today),
                      last_update=max((a["published_at"] for a in news + ([lead] if lead else [])), default=""),
                      edition_day=self.day_label(self.now), coming=coming[:6], **common,
-                     live=load_live(os.path.join(ROOT, "content", "live.yaml"), self.now.astimezone(ZoneInfo("Asia/Riyadh")).date()),
+                     live=load_live(os.path.join(ROOT, "content", "live.yaml"), self.now.astimezone(ZoneInfo("Asia/Riyadh")).date(), self.now),
                      # the lead story's own photo fills the banner; the rotating photos are the fallback
                      lead_hero=None if (lead or {}).get("getty") else self._lead_hero(lead),
                      hero=[] if ((lead or {}).get("getty") or self._lead_hero(lead)) else self._hero(hero))

@@ -64,16 +64,36 @@
 {% endif %}
 
 {% if live %}
-<section class="live" aria-labelledby="live-h">
+<section class="live" id="live" aria-labelledby="live-h">
   <div class="section-head"><h2 id="live-h"><span class="live__dot" aria-hidden="true"></span>مباريات مباشرة</h2></div>
   <div class="live__grid">{% for m in live %}
-    <figure class="live__item">
-      <iframe src="{{ m.src }}" title="{{ m.title or 'نتيجة مباشرة' }}" loading="lazy" scrolling="no" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    <figure class="live__item" data-ends="{{ m.ends_ms }}"{% if not m.shown %} hidden{% endif %}>
+      <iframe {% if m.shown %}src{% else %}data-src{% endif %}="{{ m.src }}" title="{{ m.title or 'نتيجة مباشرة' }}" loading="lazy" scrolling="no" frameborder="0" referrerpolicy="strict-origin-when-cross-origin"></iframe>
       <figcaption>{% if m.title %}<b>{{ m.title }}</b>{% endif %}{% if m.when %}<span class="live__when">{{ m.when | day }} · {{ '%02d:%02d' % (m.when.hour, m.when.minute) }} بتوقيت مكة المكرمة</span>{% endif %}
         <a href="{{ m.page }}" target="_blank" rel="noopener noreferrer">البيانات من Sofascore</a></figcaption>
     </figure>{% endfor %}
   </div>
 </section>
+<script>
+/* the strip manages itself between builds: a card leaves ~2½ hours after kick-off and the next one shows */
+(function () {
+  var box = document.getElementById("live"); if (!box) return;
+  var cards = [].slice.call(box.querySelectorAll(".live__item"));
+  function tick() {
+    var now = Date.now(), shown = 0;
+    cards.forEach(function (c) {
+      var ends = +c.getAttribute("data-ends") || 0, keep = (!ends || ends > now) && shown < 4;
+      if (keep) {
+        shown++; c.hidden = false;
+        var f = c.querySelector("iframe");
+        if (f && !f.getAttribute("src") && f.getAttribute("data-src")) f.setAttribute("src", f.getAttribute("data-src"));
+      } else c.hidden = true;
+    });
+    box.hidden = shown === 0;
+  }
+  tick(); setInterval(tick, 60000);
+})();
+</script>
 {% endif %}
 
 {% if files %}
