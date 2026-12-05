@@ -3229,3 +3229,13 @@ entries:
     archive_checked: true
     post: 2026-12-05-saturday-preview-utd-coventry-abu-dhabi.md
     note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي."
+  - id: M-2026-12-05-05
+    date: 2026-12-05 11:37
+    title: "صورة بايرن ميونخ لحصاد أوروبا ليلة الجمعة"
+    source: المالك (تضمين غيتي 2308304311)
+    status: تحديث
+    follows: 2026-12-05-friday-europe-roundup-bayern-bologna-psg.md
+    verified: true
+    archive_checked: true
+    post: 2026-12-05-friday-europe-roundup-bayern-bologna-psg.md
+    note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي."

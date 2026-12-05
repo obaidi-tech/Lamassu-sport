@@ -14,6 +14,8 @@ sources:
   - ويست فرانس (تولوز وباريس) | https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-toulouse-paris-sg-torres-fait-mal-au-tfc-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-45e86fd8-931c-4569-b340-e00397131c63 | صحيفة
   - فوت 01 (تولوز وباريس) | https://www.foot01.com/ligue1/le-psg-gagne-a-toulouse-et-senvole-au-classement | موقع
 no_image: true
+getty: |
+  <a id='hm6hrJ5gRL1SwgyPRTvJZA' class='gie-single' href='https://www.gettyimages.com/detail/2308304311' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'hm6hrJ5gRL1SwgyPRTvJZA',sig:'yvTgRsUURF9w2jFTqFpxzlzv8gdYMWgC_4IwxIIhUnk=',w:'594px',h:'389px',items:'2308304311',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-04-friday-preview-mali-senegal-u17-bayern.md
 ---
