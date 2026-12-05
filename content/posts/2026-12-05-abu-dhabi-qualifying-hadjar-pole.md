@@ -11,6 +11,8 @@ sources:
   - ريس فانز | https://www.racefans.net/2026/12/05/hadjar-claims-first-pole-position-for-abu-dhabi-grand-prix/ | موقع
   - موتورسبورت ويك | https://www.motorsportweek.com/2026/12/05/f1-2026-abu-dhabi-grand-prix-qualifying-results/ | موقع
 no_image: true
+getty: |
+  <a id='6_Ze2ntQSghJZfnf4UoHjg' class='gie-single' href='https://www.gettyimages.com/detail/2265205518' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'6_Ze2ntQSghJZfnf4UoHjg',sig:'9RVCFqsfJJgQzrxzduDzwtZlueRTFTaQN8G5AAbYY4U=',w:'594px',h:'417px',items:'2265205518',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-abu-dhabi-fp3-norris-fastest.md
   - 2026-12-01-abu-dhabi-gp-preview-third-place-fight.md

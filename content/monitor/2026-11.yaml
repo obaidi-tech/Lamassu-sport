@@ -3314,3 +3314,13 @@ entries:
     archive_checked: true
     post: 2026-12-05-man-utd-coventry-delayed-fan-protest.md
     note: "مغادرة الحافلات مؤكدة من سكاي وياهو. موعد 16:35 غرينتش أعلنته سكاي «رسمياً» فنُسب إليها (ياهو ذكرت سابقاً 17:00 متوقعاً). شريط المباريات عُدّل إلى 19:35."
+  - id: M-2026-12-05-14
+    date: 2026-12-05 19:06
+    title: "صورة إسحاق حجار لخبر التأهيلي"
+    source: المالك (تضمين غيتي 2265205518)
+    status: تحديث
+    follows: 2026-12-05-abu-dhabi-qualifying-hadjar-pole.md
+    verified: true
+    archive_checked: true
+    post: 2026-12-05-abu-dhabi-qualifying-hadjar-pole.md
+    note: "صورة رئيسية أرسلها المالك عبر تضمين غيتي الرسمي."
