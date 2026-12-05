@@ -5,3 +5,6 @@ tables:
   - name: الدوري الإنجليزي
     sofascore: https://widgets.sofascore.com/embed/tournament/1/season/96668/standings?widgetTitle=Premier+League&showCompetitionLogo=true&widgetTheme=light
     height: 1123
+  - name: الدوري الإيطالي
+    sofascore: https://widgets.sofascore.com/embed/tournament/33/season/95836/standings?widgetTitle=Serie+A&showCompetitionLogo=true&widgetTheme=light
+    height: 1123
