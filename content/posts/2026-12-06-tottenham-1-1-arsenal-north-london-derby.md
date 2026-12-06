@@ -13,7 +13,7 @@ sources:
   - بلس | https://www.pulse.ng/story/tottenham-vs-arsenal-gabriel-rescues-gunners-but-artetas-men-now-5-games-without-a-win-2026120618294570719 | موقع
 no_image: true
 getty: |
-  <a id='LI_ctZBIT_5DqjSBtn0awg' class='gie-single' href='https://www.gettyimages.com/detail/2307511346' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'LI_ctZBIT_5DqjSBtn0awg',sig:'8rm9xuGh6z7GKQBaa2M37-mlc4DOJz7V4HwzC7exHvk=',w:'594px',h:'396px',items:'2307511346',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='E4RT_1U4SohvY_Yq8vhTaw' class='gie-single' href='https://www.gettyimages.com/detail/2307981607' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'E4RT_1U4SohvY_Yq8vhTaw',sig:'BjBGjwk_nkoOUEq4h2SFpl-AH8KISqWGNdjg4iMzZ0M=',w:'594px',h:'396px',items:'2307981607',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-06-sunday-preview-abu-dhabi-north-london-euro-draw.md
   - 2026-12-04-premier-league-matchweek-14-preview.md
