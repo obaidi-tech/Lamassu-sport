@@ -14,6 +14,8 @@ sources:
   - كووورة (الترتيب) | https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85/%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A9/%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84-%D8%A7%D9%93%D8%B3%D9%8A%D8%A7-%D8%A7%D9%84%D9%86%D8%AE%D8%A8%D8%A9/%D8%AC%D8%AF%D9%88%D9%84/1fedahp0rws09tj451onten8r | موقع
   - إرم نيوز (الترتيب) | https://www.eremnews.com/sports/4bovykl | موقع
 no_image: true
+getty: |
+  <a id='aIxPGqyFSKZtmWsqpBHhNQ' class='gie-single' href='https://www.gettyimages.com/detail/2294931356' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'aIxPGqyFSKZtmWsqpBHhNQ',sig:'TGmrOGiA9wIfh0Roql_c-SH9sUj4rT9lzlni8rOtW6k=',w:'594px',h:'396px',items:'2294931356',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-25-acl-elite-md5-roundup.md
 ---
