@@ -26,6 +26,8 @@ sources:
   - فوتيو (الدوري الفرنسي) | https://news.footeo.com/2026/12/05/lille-auxerre-1-1-29-tirs-deux-barres-et-un-seul-but-le-losc-cale-encore-19468 | موقع
   - أويست فرانس (ستراسبورغ ولوريان) | https://www.ouest-france.fr/sport/football/ligue-1/direct/direct-strasbourg-fc-lorient-suivez-le-match-de-la-13e-journee-de-ligue-1-en-live-edcee0b6-ba98-4446-a564-da3f4b617add | صحيفة
 no_image: true
+getty: |
+  <a id='KXOVLJADTyxpf2eRsc5hpA' class='gie-single' href='https://www.gettyimages.com/detail/2308448093' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'KXOVLJADTyxpf2eRsc5hpA',sig:'4aqPhMYAMrPf191GpswV-wRIly2knhPi6Qi3lFRr0IM=',w:'594px',h:'396px',items:'2308448093',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-saturday-afternoon-results-chelsea-liverpool.md
   - 2026-12-05-man-utd-3-1-coventry-cunha.md
