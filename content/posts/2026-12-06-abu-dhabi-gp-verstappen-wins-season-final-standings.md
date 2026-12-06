@@ -13,6 +13,8 @@ sources:
   - جي بي بلوغ (ترتيب الصانعين) | https://www.gpblog.com/en/news/f1-standings-mclaren-beat-red-bull-to-p3-after-last-lap-drama | موقع
   - جي بي كينغدوم (نقاط السائقين) | https://gpkingdom.it/en/194660/the-f1-standings-after-abu-dhabi-discover-3rd-place-in-the-drivers-and-constructors-championships/ | موقع
 no_image: true
+getty: |
+  <a id='cFwwL8anRSBChEefpjA77A' class='gie-single' href='https://www.gettyimages.com/detail/2308536984' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'cFwwL8anRSBChEefpjA77A',sig:'uWEAviTCw31Q1XR2J9YNrP1-qP6wUm2FcXt8UjsctUI=',w:'594px',h:'396px',items:'2308536984',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-abu-dhabi-qualifying-hadjar-pole.md
   - 2026-12-06-sunday-preview-abu-dhabi-north-london-euro-draw.md

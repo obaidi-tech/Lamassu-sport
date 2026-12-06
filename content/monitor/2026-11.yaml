@@ -3506,3 +3506,13 @@ entries:
     archive_checked: true
     post: 2026-12-06-saturday-night-europe-roundup-city-inter-barca.md
     note: "أضيفت صورة غيتي 2308441666 (هالاند) من المالك داخل نص الحصاد تحت فقرة الدوري الإنجليزي، مع تعليق."
+  - id: M-2026-12-06-12
+    date: 2026-12-06 22:39
+    title: "صورة فرستابن لخبر ختام أبوظبي"
+    source: المالك (غيتي 2308536984)
+    status: تحديث
+    follows: 2026-12-06-abu-dhabi-gp-verstappen-wins-season-final-standings.md
+    verified: true
+    archive_checked: true
+    post: 2026-12-06-abu-dhabi-gp-verstappen-wins-season-final-standings.md
+    note: "أضيفت صورة غيتي 2308536984 (فرستابن) من المالك إلى خبر سباق أبوظبي."
