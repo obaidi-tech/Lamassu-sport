@@ -50,6 +50,10 @@ related:
 
 وفي فيلا بارك، تقدم بالاس 3-0 حتى الدقيقة 78 بهدفين لماتيتا وهدف لبينو، قبل أن يسجل فيلا ثلاثة أهداف في 16 دقيقة، آخرها للبديل مباي في الدقيقة الخامسة من الوقت بدل الضائع، ليبقى بالاس في المركز الأخير. أما برايتون فبقي رابعاً بعد تعادل سلبي في نوتنغهام هو الرابع له توالياً دون فوز أو هدف.
 
+<a id='iTvQtY16S7hT8fO5_WQoYA' class='gie-single' href='https://www.gettyimages.com/detail/2308441666' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'iTvQtY16S7hT8fO5_WQoYA',sig:'QDTiROgWZOk3aRNd0GSVJfMjZ28g-G2s2khKBIIpkJw=',w:'594px',h:'393px',items:'2308441666',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: إرلينغ هالاند خلال مباراة برينتفورد ومانشستر سيتي.
+
 ## الدوري الإسباني
 
 | المباراة | النتيجة | الأهداف |
