@@ -15,6 +15,8 @@ sources:
   - تي إن تي سبورتس | https://www.tntsports.co.uk/football/euro/2028/uefa-euro-2028-draw-live-england-france-germany-and-spain-part-of-qualifying-groups-draw_lci50032167/liveevent.shtml | قناة
   - الاتحاد الأوروبي (نظام القرعة) | https://www.uefa.com/euro2028/news/02ab-222391e639b1-eada623fd7a9-1000--uefa-euro-2028-qualifying-group-stage-draw-all-you-need-to/ | رسمي
 no_image: true
+getty: |
+  <a id='pUBdZ6YySchPE9GFX4t6tA' class='gie-single' href='https://www.gettyimages.com/detail/2307998644' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pUBdZ6YySchPE9GFX4t6tA',sig:'f0Di59qefA6y4Ks7QhQbBuo1sCiJx6q2gH8CLAE3txM=',w:'594px',h:'366px',items:'2307998644',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-euro-2028-qualifying-draw-belfast.md
   - 2026-12-06-sunday-preview-abu-dhabi-north-london-euro-draw.md
