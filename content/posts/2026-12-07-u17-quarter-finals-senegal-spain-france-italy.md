@@ -42,6 +42,10 @@ related:
 
 ## فرنسا وإيطاليا
 
+<a id='prLxfdbdR313SYgOk03DRw' class='gie-single' href='https://www.gettyimages.com/detail/2308699119' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'prLxfdbdR313SYgOk03DRw',sig:'Q6dZMA_z-13aniT0vbOW8NC7YkJ5NQioBEjZhmtvUKA=',w:'594px',h:'370px',items:'2308699119',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: منتخب إيطاليا تحت 17 سنة في ربع النهائي أمام البرازيل بالدوحة.
+
 فازت فرنسا على اليابان 1-0 بهدف متأخر سجله لوفوندو، بحسب الفيفا، فيما تجاوزت إيطاليا البرازيل بركلات الترجيح 3-2 بعد تعادل سلبي، في إعادة لمباراة المركز الثالث في النسخة الماضية التي فازت بها إيطاليا بركلات الترجيح أيضاً. وكان الحارس غالييرا بطل ركلات الترجيح، بحسب الفيفا.
 
 ## نصف النهائي

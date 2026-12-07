@@ -14,7 +14,7 @@ sources:
   - لايف سكور (الاحتجاج وتأخير المباراة) | https://www.livescore.com/en/news/football/premier-league/man-utd-takeover-bombshell-saudi-consortium-consider-2027-bid-footballtransfers/ | موقع
 no_image: true
 getty: |
-  <a id='dGAGx0zuQ7tn7q_lniS63g' class='gie-single' href='https://www.gettyimages.com/detail/2307758978' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'dGAGx0zuQ7tn7q_lniS63g',sig:'uWT1epjXxo-ZMHxQM14st3y0_KeaRQ6Jh_LSOSw4Mys=',w:'594px',h:'396px',items:'2307758978',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='uVouR3oPSVh_NsbgPAvx-Q' class='gie-single' href='https://www.gettyimages.com/detail/2303015649' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'uVouR3oPSVh_NsbgPAvx-Q',sig:'POnuqtX6ohnqZ3CIlGUEOYUBsiFKutvG4gr0ueZboWE=',w:'594px',h:'396px',items:'2303015649',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-05-man-utd-3-1-coventry-cunha.md
 ---
