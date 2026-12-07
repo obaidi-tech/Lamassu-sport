@@ -10,6 +10,8 @@ sources:
   - اللجنة الأولمبية في هونغ كونغ (افتتاح الجمعية العمومية) | https://www.hkolympic.org/ | رسمي
   - إنسايد ذا غيمز (المرشحان والانتخاب) | https://www.insidethegames.biz/articles/berraf-and-blanco-battle-for-anoc-presidency-as-blocs-rally | موقع
 no_image: true
+getty: |
+  <a id='TAlHPEa-QNZWEvoYTs5u3w' class='gie-single' href='https://www.gettyimages.com/detail/869040338' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'TAlHPEa-QNZWEvoYTs5u3w',sig:'80XsxQ-kuYZQeP2fPpQhSCtp5543DKWeQqRvv7V8i1o=',w:'594px',h:'389px',items:'869040338',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 عقد المجلس التنفيذي لاتحاد اللجان الأولمبية الوطنية «أنوك» اجتماعه الخامس والتسعين اليوم الاثنين في هونغ كونغ، برئاسة رئيس الاتحاد الفيجي روبين ميتشل، وبحضور أعضاء المجلس، ومنهم الشيخ جوعان بن حمد آل ثاني، النائب الأول لرئيس الاتحاد ورئيس المجلس الأولمبي الآسيوي.
