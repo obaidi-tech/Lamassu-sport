@@ -7,7 +7,7 @@ excerpt: مهاجم الأهلي السابق وبطل أفريقيا 2001، ت�
 sources:
   - شبكة تواصل الإخبارية | https://twaslnews1.twaslnews.com/
 image: images/ali-maher-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل شخصاً حقيقياً
 image_alt: مدرب من الخلف على خط ملعب ليلي، أمامه لوح تكتيك وكأسان وخريطة أفريقيا مضيئة
 related:

@@ -1,9 +1,9 @@
 # إعدادات الموقع العامة — غيّر الاسم هنا فقط
-site_name: "Lamassu"
+site_name: "LAMASSU"
 site_name_en: ""
 tagline: "قوة في التغطية، ثقة في المصدر"
 tagline_en: "Strength in Coverage, Trust in Sources"   # للحسابات والمشاركة الدولية
-description: "Lamassu: أهم أخبار الرياضة العالمية يومياً، مع مصادرها كاملة. قوة في التغطية، ثقة في المصدر."
+description: "LAMASSU: أهم أخبار الرياضة العالمية يومياً، مع مصادرها كاملة. قوة في التغطية، ثقة في المصدر."
 site_url: "https://lamassusport.com"
 contact_email: ""                                       # بريد التواصل وطلبات التصحيح (يظهر في صفحة "تواصل معنا")
 owner_name: "محمد العبيدي"                              # صاحب الموقع: يُربط اسمه بلينكدإن تحت مقالاته
@@ -84,7 +84,7 @@ section_heroes:
   para:
     images:
       - image: images/para-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل أشخاصاً حقيقيين
         alt: متسابقون على الكراسي المتحركة في سباق ليلي على مضمار ألعاب القوى
         # النسخة الثانية (7 نوفمبر 2026): بلا شعارات ولا علامات تجارية ولا أسماء دول
@@ -100,7 +100,7 @@ section_heroes:
     text: top               # العنوان في أعلى الترويسة حتى لا يغطي الكرة (top = أعلى، framed = إطار)
     images:
       - image: images/football-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي
         alt: كرة قدم بلونين أبيض وكحلي مع خطوط ذهبية على عشب ملعب مضاء ليلاً، ولاعبون يركضون في الخلفية
       # السابقة (7 نوفمبر 2026): Unsplash photo-1777715330440-025d52e54435 (T)، جمهور في ملعب ويمبلي
@@ -108,7 +108,7 @@ section_heroes:
     sub: الاتحادات الدولية والقارية، والمنتخبات، والبطولات الكبرى
     images:
       - image: images/orgs-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي
         alt: قاعة اجتماعات بأعلام دول من قارات مختلفة أمام كرة أرضية
   other_sports:
@@ -123,7 +123,7 @@ section_heroes:
     text: whole             # تُعرض الصورة كاملة بنسبتها (لا قص)، ورأس اللاعب في أعلاها يبقى ظاهراً
     images:
       - image: images/nba-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل شخصاً حقيقياً
         alt: لاعب كرة سلة بقميص أسود يقفز بالكرة نحو السلة في صالة ممتلئة بالجمهور
       # السابقة (7 نوفمبر 2026): Commons «Partido NBA -i---i- (32286995525).jpg»
@@ -131,14 +131,14 @@ section_heroes:
     sub: تاريخ الرياضة وفنونها وقصصها
     images:
       - image: images/culture-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي، وليست عملاً فنياً تاريخياً
         alt: مشهد توضيحي لتاريخ كرة القدم من الصين القديمة إلى مونديال قطر
   awareness:
     sub: قراءات تحليلية ودراسات في الرياضة وإدارتها وإعلامها
     images:
       - image: images/awareness-banner-ai.jpg
-        credit: Lamassu
+        credit: LAMASSU
         note: صورة توضيحية مولّدة بالذكاء الاصطناعي
         alt: كتب ومصباح على هيئة دماغ ولوحة خطط بجانب ملعب كرة قدم عند الغروب
   opinion:

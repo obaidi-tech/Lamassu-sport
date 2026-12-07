@@ -9,7 +9,7 @@ sources:
   - ديفيد كاسيلو، Sport in Society (2019) | https://doi.org/10.1080/17430437.2019.1634692
 references: true
 image: images/athlete-privacy-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل شخصاً حقيقياً
 image_alt: لاعب يغطي وجهه بيده ومنشفة على كتفه، وأمامه ميزان يقابل بين البث المباشر وحماية الخصوصية، وخلفه كاميرا وميكروفون في ملعب
 related:

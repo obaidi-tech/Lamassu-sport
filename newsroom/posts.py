@@ -374,7 +374,7 @@ def load_hero(posts_dir: str, entries, log=print) -> list:
             if not path.startswith(os.path.normpath(posts_dir)) or not os.path.isfile(path):
                 log(f"  ⚠ صورة الترويسة {e['image']} غير موجودة")
                 continue
-            credit = {"artist": str(e.get("credit") or "Lamassu"), "page": "", "license": "", "license_url": "",
+            credit = {"artist": str(e.get("credit") or "LAMASSU"), "page": "", "license": "", "license_url": "",
                       "source": "", "note": str(e.get("note") or "")}
         elif e.get("commons"):                     # free-licence check and credit come from Wikimedia itself
             path, credit = commons.resolve(str(e["commons"]), log=log)

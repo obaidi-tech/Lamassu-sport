@@ -9,7 +9,7 @@ sources:
   - ديفيد كاسيلو، Sport in Society (2019) | https://doi.org/10.1080/17430437.2019.1634692
 references: true
 image: images/athlete-privacy-protocol-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل شخصاً حقيقياً
 image_alt: لوح بروتوكول عليه درع حماية وقائمة تحقق، وبجانبه كاميرا بث وميكروفون وبطاقة اعتماد إعلامي ومطرقة قاضٍ، وفي الخلفية لاعب يدخل غرفة الملابس تحت علامة منع التصوير
 related:

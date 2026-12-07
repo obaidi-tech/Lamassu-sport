@@ -8,7 +8,7 @@ sources:
   - الجزيرة نت
   - مانشستر إيفنينغ نيوز
 image: images/transfer-tunnel-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل اللاعب
 image_alt: لاعب ناشئ يمشي من نفق الملعب نحو أرضيته
 getty: |

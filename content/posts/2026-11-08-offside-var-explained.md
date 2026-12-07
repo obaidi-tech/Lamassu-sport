@@ -8,7 +8,7 @@ sources:
   - مجلس الاتحاد الدولي لكرة القدم (إيفاب)، تعديلات قانون اللعبة 2026-2027 | https://theifab.com/law-changes/latest/ | جهة رسمية
   - الاتحاد الإنجليزي لكرة القدم، شرح تعديلات القانون | https://www.thefa.com/football-rules-governance/lawsandrules/laws/football-11-11/law-changes-explained | جهة رسمية
 image: images/offside-var-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل شخصاً حقيقياً
 image_alt: حكم مساعد يرفع رايته، وغرفة حكم الفيديو تعرض خطوط التسلل على الشاشات، ورسم يوضح الفرق بين موقف التسلل وعدمه
 ---

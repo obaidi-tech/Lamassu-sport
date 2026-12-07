@@ -12,7 +12,7 @@ sources:
   - وكالة أندينا البيروفية (أطفال باسم هالاند) | https://andina.pe/agencia/noticia-hundreds-of-peruvian-newborns-named-after-norways-striker-haaland-1083141.aspx | وكالة
   - نص من فريق تحرير لاماسو | | ناقل
 image: images/entertainment-capitalism-fan-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل أشخاصاً حقيقيين
 image_alt: مشجع يلف عنقه بوشاح عليه رمز شريطي ويحمل هاتفاً يعرض رسماً بيانياً، في ملعب مزدحم ليلاً تحيط به شاشات لمؤشرات مالية ورموز عملات وأفق مدينة حديثة
 related:

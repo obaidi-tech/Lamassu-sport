@@ -21,7 +21,7 @@ sources:
   - جنريشن آيرون (مايك ماتارازو) | https://generationiron.com/r-p-mike-matarazzo-1965-2014/ | موقع
 no_image: true
 image: images/bodybuilding-heart-risk-ai.jpg
-image_credit: Lamassu
+image_credit: LAMASSU
 image_note: صورة توضيحية مولّدة بالذكاء الاصطناعي، ولا تمثّل أي لاعب
 image_alt: كأس لبطولة كمال أجسام ونموذج قلب وسماعة طبية ومحقنة ووجبة رياضية، وفي الخلفية رياضي جالس منهك في صالة تدريب
 related:
