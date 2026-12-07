@@ -18,7 +18,7 @@ sources:
   - دونغتشيودي (النتائج) | https://m.dongqiudi.com/en/qa/u17-world-cup | موقع
 no_image: true
 getty: |
-  <a id='6ovdxudMQGpWQMNjnjmtfg' class='gie-single' href='https://www.gettyimages.com/detail/2308100959' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'6ovdxudMQGpWQMNjnjmtfg',sig:'2hWQ6X_kvcmhYXzb-MNXxyA1nA4cyK9PrHCj2kqZpXY=',w:'594px',h:'396px',items:'2308100959',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='prLxfdbdR313SYgOk03DRw' class='gie-single' href='https://www.gettyimages.com/detail/2308699119' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'prLxfdbdR313SYgOk03DRw',sig:'Q6dZMA_z-13aniT0vbOW8NC7YkJ5NQioBEjZhmtvUKA=',w:'594px',h:'370px',items:'2308699119',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-monday-preview-u17-quarter-finals-sevilla.md
   - 2026-12-04-u17-r16-day2-mali-senegal-quarter-final.md
