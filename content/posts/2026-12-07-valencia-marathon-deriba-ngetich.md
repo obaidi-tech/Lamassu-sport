@@ -30,6 +30,10 @@ getty: |
 
 حلّ السوداني ياسين عبدالله ثانياً في سباق الرجال بزمن 2:03:30، متأخراً 19 ثانية عن البطل، وجاء الإثيوبي نيبريت ميلاك ثالثاً بزمن 2:03:40.
 
+<a id='Yie247WIQP1vXLrT2cbLig' class='gie-single' href='https://www.gettyimages.com/detail/2284911267' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Yie247WIQP1vXLrT2cbLig',sig:'2i3EmJJq5v85wtStAy1gZp9CJDPc9VKhRO-k06jUNnU=',w:'594px',h:'396px',items:'2284911267',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: الكينية أغنيس جيبيت نغيتش، بطلة سباق السيدات في ماراثون فالنسيا.
+
 ## نغيتش تقترب من الرقم القياسي ثم يعاندها الطقس
 
 ركضت نغيتش، صاحبة الرقم القياسي العالمي في سباق 10 كيلومترات على الطرق، بوتيرة تقترب من الرقم القياسي العالمي للماراثون حتى الكيلومتر 25، بحسب منظمي السباق، قبل أن تؤثر الأحوال الجوية في أدائها في الأمتار الأخيرة. ولم يُسجَّل في هذه النسخة رقم قياسي للسباق.
