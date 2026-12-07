@@ -13,6 +13,8 @@ sources:
   - أكتواليداد فالنسيا (الجوائز وياغو روخو) | https://actualidadvalencia.com/maraton-valencia-deriba-ngetich-premios/ | صحيفة
   - رانينغ فالنسيا (النتائج) | https://runningvalencia.com/actualidad/maraton-valencia-2026-resultados/ | موقع
 no_image: true
+getty: |
+  <a id='YX6Gv2rpTn9h1WjKUnbq1g' class='gie-single' href='https://www.gettyimages.com/detail/827772600' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'YX6Gv2rpTn9h1WjKUnbq1g',sig:'wDjVfSTnP1LtRucjomY6dyeM2GzjazFt2XmL5QxgyiU=',w:'594px',h:'396px',items:'827772600',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 ملاحظة: أُقيم السباق يوم الأحد 6 ديسمبر، ونُشر الخبر متأخراً يوم الاثنين.
