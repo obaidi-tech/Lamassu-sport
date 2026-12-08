@@ -13,6 +13,8 @@ sources:
   - تيتشينو أونلاين (فينيسيا وساسولو) | https://www.tio.ch/sport/altri-sport/1966306/la-fiorentina-torna-al-successo | موقع
   - تورينو غراناتا (فينيسيا وساسولو) | https://www.torinogranata.it/avversarie/serie-a-fiorentina-rimonta-cagliari-venezia-colpo-salvezza-sassuolo-189508 | موقع
 no_image: true
+getty: |
+  <a id='YNQLuSZrSrVfNFdaehTjBg' class='gie-single' href='https://www.gettyimages.com/detail/2308727131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'YNQLuSZrSrVfNFdaehTjBg',sig:'jpxsQ-nKx5Jv2KYTcT3041-oJqbJHTbJTONc1coAhxc=',w:'594px',h:'396px',items:'2308727131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-monday-preview-u17-quarter-finals-sevilla.md
   - 2026-12-07-sunday-europe-roundup-sunderland-betis.md
