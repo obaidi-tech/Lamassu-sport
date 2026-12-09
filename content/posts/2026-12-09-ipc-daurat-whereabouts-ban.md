@@ -9,6 +9,8 @@ sources:
   - اللجنة البارالمبية الدولية (بيان القرار، عبر ملف الرصد) | | رسمي
   - جامعة كاليفورنيا ريفرسايد (معسكر المنتخب الفرنسي) | https://insideucr.ucr.edu/stories/2026/06/30/french-paralympic-team-train-ucr | موقع
 no_image: true
+getty: |
+  <a id='ygLw3x4qQFhfmvtwU5iTkQ' class='gie-single' href='https://www.gettyimages.com/detail/2238791770' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ygLw3x4qQFhfmvtwU5iTkQ',sig:'_YfnnCVKtoIdXCvqMeiybQRBCWx6jMuGLZ7sTaoPPkc=',w:'594px',h:'396px',items:'2238791770',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 أعلنت اللجنة البارالمبية الدولية، اليوم الأربعاء، إيقاف لاعب ألعاب القوى البارالمبية الفرنسي تيبو دورا لمدة عامين، لمخالفته قواعد تحديد أماكن وجود الرياضيين ضمن منظومة مكافحة المنشطات.
