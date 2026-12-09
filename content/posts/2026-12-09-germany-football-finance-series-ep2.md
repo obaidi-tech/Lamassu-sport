@@ -50,6 +50,10 @@ related:
 
 لكن ارتفاع الإيرادات لا يعني بالضرورة كفاءة اقتصادية أعلى، وتحقيق المنظومة أرباحاً لا يعني أن أنديتها كلها مستقرة مالياً بالقدر نفسه.
 
+<a id='s8ZgqLLFT1FOoBDysqmScA' class='gie-single' href='https://www.gettyimages.com/detail/2298962860' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'s8ZgqLLFT1FOoBDysqmScA',sig:'E3_t6mESQn8W5UOUKOyBAUnQHa5h8pYGP4zC2ezVBew=',w:'594px',h:'396px',items:'2298962860',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: من أجواء الدوري الألماني.
+
 ## كيف تطورت الإيرادات؟
 
 | الموسم | إجمالي الإيرادات | النمو السنوي | حصة الدرجة الثانية |
