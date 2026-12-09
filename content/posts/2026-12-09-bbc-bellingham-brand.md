@@ -3,8 +3,8 @@ title: "علامة بيلينغهام.. هل يصبح بيكهام الجديد�
 category: opinion
 author: إليزابيث كونواي
 outlet: بي بي سي سبورت
-original_url:
-original_title: "How big could the Bellingham brand become?"
+original_url: https://www.bbc.com/sport/football/articles/cqgm32d90y48o
+original_title: "How Bellingham is building a brand beyond the game"
 date: 2026-12-09 21:46
 excerpt: "قراءة في بناء جود بيلينغهام علامة تجارية قد تعيش بعد اعتزاله: شراكات تمتد من أحذية الكرة إلى دور الأزياء، وشخصية جاذبة لكل الأعمار، ومقارنة متزايدة ببيكهام، مع تحذير من الإفراط في الظهور."
 tags: [ريال مدريد]
