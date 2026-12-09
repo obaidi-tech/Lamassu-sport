@@ -10,6 +10,8 @@ sources:
   - بي إن سبورتس | https://www.beinsports.com/en-us/soccer/premier-league/articles/former-spurs-and-man-utd-midfielder-eriksen-retires-2026-12-09 | موقع
   - ياهو سبورتس | https://sports.yahoo.com/soccer/articles/christian-eriksen-announces-retirement-professional-122100654.html | موقع
 no_image: true
+getty: |
+  <a id='ROGbHtV3SJV0w1RzJemKHA' class='gie-single' href='https://www.gettyimages.com/detail/2280361402' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ROGbHtV3SJV0w1RzJemKHA',sig:'iQk0PLL1oQHvK_Re-QsP7s9GGIZjF1wRj_a28fdUbto=',w:'594px',h:'396px',items:'2280361402',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 أعلن الدنماركي كريستيان إريكسن، اليوم الأربعاء، اعتزاله كرة القدم الاحترافية في سن 34، في مقطع مصور نشره على حسابه في إنستغرام، منهياً مسيرة امتدت 16 عاماً بين الأندية والمنتخب.
