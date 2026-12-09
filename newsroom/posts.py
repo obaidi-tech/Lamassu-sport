@@ -149,6 +149,10 @@ def _lenient_meta(text: str) -> dict:
 LEAD_HOURS = 12
 
 
+_VENUE_ON = re.compile(r"(\S+\s+\S+)\s+على\s+(ملعب|الملعب|استاد|ستاد|صالة|ملاعب)")
+_VENUE_VERB = re.compile(r"(?:راهن|رهان|اعتمد|يعتمد|تعتمد|اعتماد|عوّل|يعوّل|تعوّل|حصل|يحصل|تحصل|استحوذ|سيطر|يسيطر|تسيطر|ركّز|يركز|تركز|إقبال|يقبل|الضغط|تضغط|يضغط|اطلع|اطّلع|يطّلع|تطّلع|تعرف|يتعرف|التعرف|يشرف|تشرف|أشرف|الإشراف)")
+
+
 def _lead_hours(v) -> int:
     """`lead:` front matter → hours the piece holds the home page lead (0 = not pinned)."""
     if v is True or str(v).strip().lower() in ("true", "yes", "نعم"):
@@ -231,6 +235,11 @@ def load_posts(posts_dir: str, tz: str, site_name: str, log=print, commons=None)
                 log(f"  ⚠ {name}: لا يوجد عنوان (title)، فلم يُنشر")
             continue
         body = _blocks(m.group(2))
+        # owner's rule (17 Nov, restated 9 Dec): a venue takes «في» not «على»: «في ملعب»، «في استاد»، «في صالة».
+        # «على» stays where the verb governs it (يراهن على، يعتمد على). Racing circuits («على حلبة») are fine.
+        for vm in _VENUE_ON.finditer(" ".join([str(meta.get("title") or ""), str(meta.get("excerpt") or ""), m.group(2)])):
+            if not _VENUE_VERB.search(vm.group(1) or ""):
+                log(f"  ⚠ {name}: «على {vm.group(2)}» ← اكتب «في {vm.group(2)}» (قاعدة المالك)")
         figures = []
         for i, b in enumerate(body):                     # ![تعليق](commons:File:… ) or ![تعليق](commons:search:كلمات)
             if "gie.widgets.load" in b:                  # a Getty Images embed code pasted on its own line
