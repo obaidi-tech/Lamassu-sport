@@ -53,7 +53,7 @@ related:
 
 <a id='s8ZgqLLFT1FOoBDysqmScA' class='gie-single' href='https://www.gettyimages.com/detail/2298962860' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'s8ZgqLLFT1FOoBDysqmScA',sig:'E3_t6mESQn8W5UOUKOyBAUnQHa5h8pYGP4zC2ezVBew=',w:'594px',h:'396px',items:'2298962860',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
-تعليق: من أجواء الدوري الألماني.
+تعليق: جماهير ألمانيا تؤازر منتخبها قبل مباراته أمام جورجيا في تصفيات بطولة أوروبا تحت 21 سنة، في بيليفيلد يوم 6 أكتوبر 2026.
 
 ## كيف تطورت الإيرادات؟
 
