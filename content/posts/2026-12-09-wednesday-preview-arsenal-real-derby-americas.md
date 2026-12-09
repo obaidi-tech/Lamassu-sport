@@ -14,6 +14,8 @@ sources:
   - مصراوي (نتيجتا النصر والأهلي) | https://www.masrawy.com/sports/sports-arab-international/details/2026/12/9/3091221/ | موقع
   - الإمارات 24 عن الأناضول (رصيد النصر) | https://emirates24.net/saudi/0812/148334/ | موقع
 no_image: true
+getty: |
+  <a id='cvYl-lTBSxBItv-XveqoOA' class='gie-single' href='https://www.gettyimages.com/detail/2308303584' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'cvYl-lTBSxBItv-XveqoOA',sig:'h-VD8rBnCf9M7TVaErCzFSnxesjaIQPNmctMa2uEazU=',w:'594px',h:'397px',items:'2308303584',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-09-ucl-md6-tuesday-roundup-slavia-bayern-barca.md
   - 2026-12-07-intercontinental-cup-tickets-public-sale.md
@@ -40,6 +42,8 @@ related:
 ## قمة لندن
 
 يستقبل أرسنال، السابع برصيد 11 نقطة دون خسارة، ريال مدريد الذي حقق العلامة الكاملة في مبارياته الخمس الأولى برصيد 15 نقطة، وتراجع إلى المركز الثاني بعد فوز برشلونة على مانشستر سيتي أمس. ويستضيف دورتموند، الحادي عشر بعشر نقاط، إنتر الثالث عشر بتسع نقاط، فيما يسعى ليفربول، الخامس بـ12 نقطة، إلى تعزيز موقعه أمام بورتو.
+
+<a id='wgW9t2VnQQ5uwyFdDY2rFg' class='gie-single' href='https://www.gettyimages.com/detail/2308303425' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'wgW9t2VnQQ5uwyFdDY2rFg',sig:'P47Ve5ZPkjyDwsHCZZwGvMBPTVibZzHUSIfjDvwGI98=',w:'594px',h:'327px',items:'2308303425',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
 ## كأس القارات للأندية
 
