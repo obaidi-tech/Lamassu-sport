@@ -133,7 +133,8 @@
   {% elif a.sources %}
   <details class="sources sources--fold" id="sources">
     <summary><h2>المصادر</h2></summary>{#- owner, 24 Nov 2026: label "المصادر" without count -#}
-    <p class="sources__note">يبيّن مؤشر التغطية عدد الجهات التي تناولت الحدث ({{ a.n_sources | sources }}): مؤشر انتشار، لا دليل صحة.{% if not own_news %} صيغ النص من الوقائع الواردة فيها.{% endif %}</p>
+    {% if a.study %}<p class="sources__note">عدد المراجع والمصادر التي استندت إليها الدراسة: {{ a.sources | length }}.</p>
+    {% else %}<p class="sources__note">يبيّن مؤشر التغطية عدد الجهات التي تناولت الحدث ({{ a.n_sources | sources }}): مؤشر انتشار، لا دليل صحة.{% if not own_news %} صيغ النص من الوقائع الواردة فيها.{% endif %}</p>{% endif %}
     <ul>{% for s in a.sources %}<li>{% if s.link %}<a href="{{ s.link }}" rel="nofollow noopener" target="_blank">{{ s.publisher }}</a>{% else %}<span>{{ s.publisher }}</span>{% endif %}
       {% if s.kind_ar %}<span class="badge src-kind src-kind--{{ s.kind }}">{{ s.kind_ar }}</span>{% elif s.kind == 'official' %}<span class="badge">جهة رسمية</span>{% elif s.kind == 'agency' %}<span class="badge">وكالة</span>{% endif %}
       {% if s.title %}<span class="src-title" dir="auto">{{ s.title }}</span>{% endif %}

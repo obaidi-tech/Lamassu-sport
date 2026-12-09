@@ -21,6 +21,8 @@ File format (edit it straight in GitHub's web editor):
       - "2026-11-05 14:11 | تصحيح: …"  (quote it if it has ": "); the newest sets «آخر تحديث». List: tools/editor_log.py
     featured: true                (optional, for news) put it in the lead spot on the home page
     in_files: true                (optional) show it in the «ملفات لاماسو» band instead of the top runners
+    study: true                   (optional) our own study or series episode: the sources note counts the
+                                  references it rests on instead of showing a coverage indicator
     references: true              (optional) an original guide or study reading, not news: the sources are
                                   shown as «المراجع» without the coverage meter
     story_id: f1-2026-brazil      (optional) the same id on every post of one developing story
@@ -335,7 +337,8 @@ def load_posts(posts_dir: str, tz: str, site_name: str, log=print, commons=None)
             "lead_pin": _lead_hours(meta.get("lead")),
             "file_pin": bool(meta.get("in_files")),   # owner: show in «ملفات لاماسو», not the top runners
             "score": (20 if meta.get("featured") else 3 + 2 * len(srcs)) if is_news else 0,
-            "n_sources": 0 if (external or meta.get("roundup") or meta.get("references")) else len(srcs),
+            "n_sources": 0 if (external or meta.get("roundup") or meta.get("references") or meta.get("study")) else len(srcs),
+            "study": bool(meta.get("study")),   # our own study/series episode: sources are what it rests on, not coverage
             "references": bool(meta.get("references")),
             "sources": srcs,
             "author": str(meta.get("author") or ("" if is_news else site_name)),
