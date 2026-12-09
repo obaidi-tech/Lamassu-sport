@@ -12,6 +12,8 @@ sources:
   - نيو ستريتس تايمز عن الفرنسية (بيان النادي) | https://www.nst.com.my/amp/sports/football/2026/12/1593918/man-city-appeal-ruling-set-2027-premier-league-releases-full | صحيفة
   - أسوشيتد برس عبر بليتشر ريبورت | https://bleacherreport.com/articles/25541967-premier-league-releases-full-ruling-man-city-case-implicates-key-individuals | وكالة
 no_image: true
+getty: |
+  <a id='hEd33obSTsVv_8XgGYk_Pw' class='gie-single' href='https://www.gettyimages.com/detail/2302308659' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'hEd33obSTsVv_8XgGYk_Pw',sig:'oTIBxAdgF8481JQaKVKPcg273LRYbpCigXyGRRmGoQw=',w:'594px',h:'334px',items:'2302308659',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-man-city-appeal-decision-new-year-full-judgment.md
 ---
