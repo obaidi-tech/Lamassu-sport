@@ -22,6 +22,8 @@ sources:
   - رويترز عبر ذا ستار (وقف البحث عن مستثمر 2024) | https://www.thestar.com.my/sport/football/2024/02/22/soccer-german-bundesliga-drops-foreign-investor-search-after-protests---dfl | وكالة
   - إي إس بي إن (قيمة الصفقة الملغاة) | https://global.espn.com/football/story/_/id/39569286/german-league-abandons-private-equity-deal-fan-protests | موقع
 no_image: true
+getty: |
+  <a id='9KuzWEHiQ1VOjEtwfHj0Ag' class='gie-single' href='https://www.gettyimages.com/detail/2307380682' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'9KuzWEHiQ1VOjEtwfHj0Ag',sig:'YF5_CgS7pRDTYs7JFRxIM-An9qe0xCWTsBwbvOIwXlc=',w:'594px',h:'396px',items:'2307380682',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-03-germany-club-ownership-50-plus-1-explainer.md
 ---
