@@ -9,6 +9,8 @@ sources:
   - ديف ديسكورس (رويترز) | https://www.devdiscourse.com/article/international/4018940-soccer-low-pay-poor-support-expose-gulf-in-womens-football-fifpro-says | وكالة
   - كيوسك نيوز عن قناة نيوز آسيا (رويترز) | https://kiosknews.app/article/d531d40bdbf42e53 | موقع
 no_image: true
+getty: |
+  <a id='qobk25GeTFRhgB0c3J16Og' class='gie-single' href='https://www.gettyimages.com/detail/2271390023' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'qobk25GeTFRhgB0c3J16Og',sig:'jZtCrlAJlVAeY6eZbIcl35zbIh_nvzgGvBytoe7kztY=',w:'594px',h:'568px',items:'2271390023',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 حذّرت رابطة لاعبي كرة القدم المحترفين (فيفبرو) من أن التفاوت الكبير في الإمكانات بين منتخبات السيدات يهدد التوازن التنافسي قبل كأس العالم 2027 في البرازيل.
