@@ -1,6 +1,6 @@
 ---
 title: "ألمانيا.. كيف تُدار مليارات كرة القدم؟"
-in_files: true
+lead: true
 category: orgs
 label: تقرير خاص
 date: 2026-12-09 20:47
