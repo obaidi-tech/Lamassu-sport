@@ -49,6 +49,7 @@ File format (edit it straight in GitHub's web editor):
     (or ![التعليق](commons:search:كلمات البحث) to take the best wide, recent free picture on Commons;
      commons:search-old:كلمات also accepts historic pictures, for history and culture pieces).
     (A Getty embed code pasted on its own line inside the text shows that photo there, in Getty's viewer.)
+    (![التعليق](images/our-photo.jpg) on its own line shows one of our own photos there, credited with image_credit.)
     getty: |                      (optional; Getty Images' official embed code, pasted as is. The photo is shown at the top
       <a id='…' class='gie-single' …   of the article in Getty's own viewer, with its credit. Editorial use only.
                                    The home page, cards and sharing image keep using our free photo.)
@@ -241,6 +242,17 @@ def load_posts(posts_dir: str, tz: str, site_name: str, log=print, commons=None)
                     body[i] = f"!fig:{len(figures) - 1}"
                 else:
                     log(f"  ⚠ {name}: كود تضمين غيتي غير صالح، فحُذف")
+                    body[i] = ""
+                continue
+            lm = re.fullmatch(r"!\[([^\]]*)\]\((images/[\w\-.]+\.(?:jpe?g|png|webp))\)", b.strip())  # our own photo
+            if lm:
+                lp = os.path.normpath(os.path.join(posts_dir, lm.group(2)))
+                if lp.startswith(os.path.normpath(posts_dir)) and os.path.isfile(lp):
+                    figures.append({"src": lp, "credit": str(meta.get("image_credit") or ""),
+                                    "caption": lm.group(1).strip()})
+                    body[i] = f"!fig:{len(figures) - 1}"
+                else:
+                    log(f"  ⚠ {name}: الصورة {lm.group(2)} غير موجودة، فحُذفت من المتن")
                     body[i] = ""
                 continue
             fm = re.fullmatch(r"!\[([^\]]*)\]\(commons:(.+)\)", b.strip())   # the name may itself contain ( )
