@@ -13,7 +13,7 @@ sources:
   - فافيل (بايرن وسلافيا) | https://www.vavel.com/en/football/2026/12/08/1282724-bayern-munich-vs-slavia-prague-live-latest-score-goals-and-champions-league-updates.html | موقع
 no_image: true
 getty: |
-  <a id='W9pxl47eTSVPY4XRurIteg' class='gie-single' href='https://www.gettyimages.com/detail/2308667094' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'W9pxl47eTSVPY4XRurIteg',sig:'3V716438ue1rj9qkCT0C-9uaxfJZvcZGzd501E08yLk=',w:'594px',h:'396px',items:'2308667094',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='v20Orvy6R9lCjl2BP7SJgA' class='gie-single' href='https://www.gettyimages.com/detail/2308362354' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'v20Orvy6R9lCjl2BP7SJgA',sig:'vwbCH-g1_NhaSfbIJcdTvO9ikWGH9C4JcLF0bTFG7IQ=',w:'594px',h:'396px',items:'2308362354',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-ucl-md6-tuesday-preview-barca-city.md
 ---
@@ -36,9 +36,15 @@ related:
 
 حقق سلافيا براغ، صاحب المركز قبل الأخير بنقطة واحدة، فوزاً مدوياً على بايرن ميونيخ 5-3 في ملعب أليانز أرينا، بعدما تقدم 3-1 في الشوط الأول. وسجل ديفيد يوراشيك هدفين في الدقيقتين 19 و45+1، وأضاف أوسكار كوبياك هدفين في الدقيقتين 40 و64، ومبارك سليمان هدفاً في الدقيقة 78. وسجل لبايرن هيروكي إيتو في الدقيقة 5، ولينارت كارل في الدقيقة 49، ومايكل أوليسه في الدقيقة 76.
 
+<a id='_iGruGovT5d6hXr2nqeA1g' class='gie-single' href='https://www.gettyimages.com/detail/2308890643' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_iGruGovT5d6hXr2nqeA1g',sig:'ImOXPhDvEsy7BIujDBgWe6KH41a3yqIc1Ho7by0Gpeg=',w:'594px',h:'402px',items:'2308890643',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
 ## برشلونة يحسم قمة الليلة
 
 تغلب برشلونة على مانشستر سيتي 2-1 في ملعب سبوتيفاي كامب نو. وتقدم الفريق الكتالوني برأسية فيرمين لوبيز في الدقيقة 34، قبل أن يعادل إيرلينغ هالاند برأسية في الدقيقة 73، ثم خطف رافينيا هدف الفوز بعد خمس دقائق.
+
+<a id='lfRPhsMZQEtd5f8nc9x0kw' class='gie-single' href='https://www.gettyimages.com/detail/2308362276' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'lfRPhsMZQEtd5f8nc9x0kw',sig:'3y6OVYBkPu-LV5viGxvElPW5FnHmD5M0SsdVL1FriJc=',w:'594px',h:'396px',items:'2308362276',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: البرازيلي رافينيا، صاحب هدف فوز برشلونة على مانشستر سيتي.
 
 ## تعادل باريس ويونايتد
 
