@@ -12,6 +12,8 @@ sources:
   - كلارو سبورتس (الملخص) | https://www.clarosports.com/futbol/palmeiras-vs-toluca-en-vivo-la-copa-intercontinental-2026-resultado-y-goles-del-derbi-de-las-americas-en-directo/ | موقع
   - أونانيمو ديبورتس (المواجهة المقبلة) | https://unanimodeportes.com/deportes/futbol/copa-intercontinental/palmeiras-toluca-derbi-26/ | موقع
 no_image: true
+getty: |
+  <a id='NdcGW5BbRcd9jcavXq6Fnw' class='gie-single' href='https://www.gettyimages.com/detail/2309055803' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'NdcGW5BbRcd9jcavXq6Fnw',sig:'KHQ-_Vfq9r0K22zVbq0QqK18b5FNey7VUUgSx17qv90=',w:'594px',h:'400px',items:'2309055803',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-intercontinental-cup-tickets-public-sale.md
   - 2026-12-01-intercontinental-cup-qatar-tickets-fixtures.md
