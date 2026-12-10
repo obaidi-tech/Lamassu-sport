@@ -14,6 +14,8 @@ sources:
   - لافونير (دورتموند وبورتو) | https://www.lavenir.net/sports/football/2026/12/09/champions-league-choc-entre-arsenal-et-le-real-madrid-lukaku-se-deplace-en-autriche-multilive-a-21h-FO7B7BSRLBDCVMSSX4KKRQNFMA/ | صحيفة أو موقع
   - لا راثون (ملخص الجولة) | https://www.razon.com.mx/deportes/2026/12/09/resumen-de-todos-los-partidos-de-hoy-miercoles-9-de-diciembre-de-la-champions-league/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='QTjYEAbhTUx9sNp2caJFog' class='gie-single' href='https://www.gettyimages.com/detail/2309061333' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'QTjYEAbhTUx9sNp2caJFog',sig:'EIMLtbr4LPwn_YaHXpPOqtKrr7k59I7J3zSbJIz9kOA=',w:'594px',h:'396px',items:'2309061333',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-09-wednesday-preview-arsenal-real-derby-americas.md
   - 2026-12-09-ucl-md6-tuesday-roundup-slavia-bayern-barca.md
