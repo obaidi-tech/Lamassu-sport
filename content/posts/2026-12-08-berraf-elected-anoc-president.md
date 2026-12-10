@@ -14,6 +14,7 @@ no_image: true
 getty: |
   <a id='F0dMdJDJQFRnSf5frFaTgA' class='gie-single' href='https://www.gettyimages.com/detail/1181618493' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'F0dMdJDJQFRnSf5frFaTgA',sig:'wf2FViVvnLVd41b1itL1fPnbb8fu6ussieFE-F084L0=',w:'594px',h:'407px',items:'1181618493',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
+  - 2026-12-10-anoc-general-assembly-closes-hong-kong.md
   - 2026-12-07-anoc-executive-council-hong-kong-election.md
 ---
 
