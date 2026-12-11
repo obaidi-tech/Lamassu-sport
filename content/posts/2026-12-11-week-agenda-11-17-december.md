@@ -17,6 +17,8 @@ sources:
   - ويكيبيديا (الجولة الأخيرة من دوري أبطال أوروبا للسيدات) | https://en.wikipedia.org/wiki/2026%E2%80%9327_UEFA_Women's_Champions_League_league_phase | موقع
   - نيكست فايت (يو إف سي 335) | https://next-fight.com/en/event/ufc-335 | موقع
 no_image: true
+getty: |
+  <a id='FJd1GPQXQuJyHymLVAyGPw' class='gie-single' href='https://www.gettyimages.com/detail/2265149415' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'FJd1GPQXQuJyHymLVAyGPw',sig:'4aXkAWaee_TKlUXSeDjccMljdhiUaUiUp_YaSBy8Bkw=',w:'594px',h:'469px',items:'2265149415',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-qatar-week-of-finals-u17-qatar-cup-intercontinental.md
   - 2026-12-11-friday-preview-hamburg-schalke-nba-cup-final.md
