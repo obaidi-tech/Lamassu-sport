@@ -18,7 +18,7 @@ sources:
   - نيكست فايت (يو إف سي 335) | https://next-fight.com/en/event/ufc-335 | موقع
 no_image: true
 getty: |
-  <a id='FJd1GPQXQuJyHymLVAyGPw' class='gie-single' href='https://www.gettyimages.com/detail/2265149415' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'FJd1GPQXQuJyHymLVAyGPw',sig:'4aXkAWaee_TKlUXSeDjccMljdhiUaUiUp_YaSBy8Bkw=',w:'594px',h:'469px',items:'2265149415',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='rJ4SG8urR79I_ZJJ4VMFrw' class='gie-single' href='https://www.gettyimages.com/detail/2273093000' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'rJ4SG8urR79I_ZJJ4VMFrw',sig:'JmAZFyCcWn4F5fC_9ObStBDKETmhQoKYmFVgN0bixiQ=',w:'594px',h:'396px',items:'2273093000',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-07-qatar-week-of-finals-u17-qatar-cup-intercontinental.md
   - 2026-12-11-friday-preview-hamburg-schalke-nba-cup-final.md
