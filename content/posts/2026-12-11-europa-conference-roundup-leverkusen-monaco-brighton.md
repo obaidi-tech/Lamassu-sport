@@ -18,6 +18,8 @@ sources:
   - غول (سانت تروند - أياكس) | https://www.goal.com/en/news/diop-denies-brighton-victory-in-three-minutes-as-bazdar-s-brace-sinks-ajax-in-belgium/blt0580fe23b68924bc | صحيفة أو موقع
   - بي إن سبورتس (سانت تروند - أياكس) | https://www.beinsports.com/en-us/soccer/uefa-conference-league/sint-truiden-vs-ajax-2026-12-10#OverView | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='Ha6A87gURSRm8rVlAOQ1fw' class='gie-single' href='https://www.gettyimages.com/detail/2309247861' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Ha6A87gURSRm8rVlAOQ1fw',sig:'btvqllD1gm3gp9ZUOLIsXZ0s-Q89JQsIcDjWKru1xFo=',w:'594px',h:'389px',items:'2309247861',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-10-thursday-preview-u17-semis-europa-conference.md
   - 2026-12-10-ucl-md6-wednesday-roundup-real-arsenal-porto.md
