@@ -11,6 +11,8 @@ sources:
   - أسوشيتد برس عبر إيه بي سي نيوز (برنامج تاشيما) | https://abcnews.com/Sports/wireStory/quiet-reformer-takes-infantino-tashima-stays-fifa-presidential-138322698 | وكالة
   - ذا ناشونال (موقف الاتحاد الآسيوي ومقترح الاستثمار الخاص) | https://www.thenationalnews.com/sport/football/2026/10/23/asian-football-chief-backs-gianni-infantinos-fifa-presidency-bid/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='joKFU9PKTj5dakD7yK84-Q' class='gie-single' href='https://www.gettyimages.com/detail/1148960372' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'joKFU9PKTj5dakD7yK84-Q',sig:'nRbwW3hLlGVFJcqAGzG1YSQ6RYZyu79WqZYIC5b1MFw=',w:'594px',h:'424px',items:'1148960372',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-25-tashima-one-term-pledge.md
   - 2026-11-22-fifa-election-confederations-analysis.md
