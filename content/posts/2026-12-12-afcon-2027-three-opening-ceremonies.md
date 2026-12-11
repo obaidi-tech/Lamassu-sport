@@ -10,6 +10,8 @@ sources:
   - سيتيزن ديجيتال (المدن المضيفة) | https://citizen.digital/article/afcon-2027-kenya-tanzania-and-uganda-to-each-host-an-opening-ceremony-n395486 | صحيفة أو موقع
   - بان أفريكا فوتبول | https://panafricafootball.com/article/afcon-2027-opening-ceremonies | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='ComgrHwZSR1JyM6BjqCOMA' class='gie-single' href='https://www.gettyimages.com/detail/2296664762' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ComgrHwZSR1JyM6BjqCOMA',sig:'ZhuYdlsPqGvFRBvzQY6nF8fCfrQGZ-7yIj7T4FbEXA4=',w:'594px',h:'396px',items:'2296664762',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 أعلن الاتحاد الأفريقي لكرة القدم «كاف» الجمعة أن كأس الأمم الأفريقية 2027 ستُفتتح بثلاثة احتفالات منفصلة، واحد في كل من كينيا وتنزانيا وأوغندا، في سابقة هي الأولى في تاريخ البطولة التي تقام من 19 يونيو إلى 17 يوليو 2027 تحت شعار «باموجا»، أي «معاً» بالسواحيلية.
