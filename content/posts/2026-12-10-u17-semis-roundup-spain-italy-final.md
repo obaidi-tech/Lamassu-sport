@@ -34,6 +34,10 @@ related:
 
 واحتكم الفريقان إلى ركلات الترجيح، فسجل الإسبان ركلاتهم الأربع، وتصدى الحارس الإسباني لركلتين سنغاليتين، لتحسم إسبانيا التأهل 4-2 وتبلغ النهائي الخامس في تاريخها في البطولة، بحثاً عن لقبها الأول.
 
+<a id='1tFA4tOpTF1t6TyQVKfp3A' class='gie-single' href='https://www.gettyimages.com/detail/2308711413' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'1tFA4tOpTF1t6TyQVKfp3A',sig:'7jNR1neoavx7E8GkEiUB2781Jl960kBVdatexk9KWQA=',w:'594px',h:'384px',items:'2308711413',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: لاعبو إسبانيا يحتفلون خلال ركلات الترجيح أمام الأرجنتين في ربع النهائي، الدوحة، 7 ديسمبر 2026.
+
 ## إيطاليا تكتب التاريخ
 
 في المباراة الثانية، افتتح فيديريكو كروتشي التسجيل لإيطاليا في الدقيقة 24، وأضاف ياكوبو لاندي الهدفين الثاني والثالث في الدقيقتين 61 و80، لتبلغ إيطاليا بقيادة المدرب دانييلي فرانشيسكيني نهائي البطولة للمرة الأولى في تاريخها.
