@@ -56,6 +56,10 @@ related:
 
 في ملعب أميكس، تقدم برايتون بهدفي إبراهيم عثمان (6) وياسين العياري (54)، لكن البديل إيدان ديوب قلب المشهد بهدفين في دقيقتين (73 و75)، ليخطف موناكو نقطة التعادل.
 
+<a id='rQcx-W7mRc1dHz48QRqhbg' class='gie-single' href='https://www.gettyimages.com/detail/2309243360' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'rQcx-W7mRc1dHz48QRqhbg',sig:'gnX6ngsiwx02k3RVIkoUGukMo9j-xTZm5dDT2KphUNs=',w:'594px',h:'395px',items:'2309243360',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: لاعبو موناكو في الصورة الجماعية قبل مواجهة برايتون في دوري المؤتمر، برايتون، 10 ديسمبر 2026.
+
 وفي بلجيكا، أسقط سانت تروند ضيفه أياكس بهدفين سجلهما سامد باجدار في الدقيقتين 52 و82.
 
 وتُختتم مرحلة الدوري في دوري المؤتمر بالجولة السادسة يوم 17 ديسمبر.
