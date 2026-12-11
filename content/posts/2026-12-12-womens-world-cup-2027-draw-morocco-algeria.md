@@ -32,10 +32,6 @@ getty: |
 | السابعة | اليابان، المكسيك، هولندا، الجزائر |
 | الثامنة | الولايات المتحدة، الفلبين، أيرلندا، السويد |
 
-<a id='erckFdwkSmxokgE-fwe29w' class='gie-slideshow' href='https://www.gettyimages.com/detail/2309383349' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'erckFdwkSmxokgE-fwe29w',sig:'VVw-nwW4LhRNAjkEbn-VFhN4PZZZxtSBOBGkgXkihyM=',w:'594px',h:'396px',items:'2309383349,2309383164',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
-
-تعليق: كأس البطولة على المسرح خلال حفل القرعة في متحف الفن الحديث بريو دي جانيرو، 11 ديسمبر 2026.
-
 ## البرازيل تبحث عن لقبها الأول
 
 تسعى البرازيل إلى أول لقب لها في البطولة، ووقعت في مجموعة تضم نيوزيلندا وكوريا الشمالية والفائز من مواجهة النمسا والسلفادور الفاصلة. وقال مدربها آرثر إلياس، بحسب رويترز، إن المجموعة «ليست الأصعب نظرياً»، وإن هدف فريقه التأهل في الصدارة لأن مرحلة خروج المغلوب «أصبحت صعبة للغاية».
