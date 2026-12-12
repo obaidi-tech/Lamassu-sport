@@ -12,6 +12,8 @@ sources:
   - ديلي نيوز إيجيبت (التعادل بعد 90 دقيقة) | https://africa.dailynewsegypt.com/sundowns-palmeiras/ | صحيفة أو موقع
   - سوكر ماغ (سجل الأندية الأفريقية) | https://www.soccermag.com/local/sundowns-road-to-doha-and-a-shot-at-psg/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='bdfejFEjTHNDukI7XXfgWw' class='gie-single' href='https://www.gettyimages.com/detail/2309544054' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'bdfejFEjTHNDukI7XXfgWw',sig:'7Y6EE7c6UBoWMvJsykqi7tTV1gLZ_9AmOls-jk4Nbv4=',w:'594px',h:'396px',items:'2309544054',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-12-saturday-preview-city-chelsea-challenger-cup.md
 ---
