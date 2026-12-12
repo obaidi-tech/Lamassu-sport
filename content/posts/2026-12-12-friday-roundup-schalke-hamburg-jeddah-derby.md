@@ -16,6 +16,8 @@ sources:
   - الشرق رياضة (ديربي جدة) | https://sports.asharq.com/football/125645/%D8%B4%D8%A7%D9%87%D8%AF-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D9%8A%D9%81%D8%B1%D8%B6-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D8%AF%D9%8A%D8%B1%D8%A8%D9%8A-%D8%AC%D8%AF%D8%A9/ | صحيفة أو موقع
   - صحيفة سلاتي (ديربي جدة) | https://slaati.com/2026/12/11/p2885813.html | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='xvHVONElTsBbLTBXKMZpsQ' class='gie-single' href='https://www.gettyimages.com/detail/2309403888' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'xvHVONElTsBbLTBXKMZpsQ',sig:'kudYJkCHN7WTmCvrJIrHJAtdi0qWVcdWkHGuQk8YeBM=',w:'594px',h:'403px',items:'2309403888',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-11-friday-preview-hamburg-schalke-nba-cup-final.md
   - 2026-12-11-week-agenda-11-17-december.md
