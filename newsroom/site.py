@@ -198,6 +198,47 @@ class Builder:
             return "قبل ساعة" if h == 1 else ("قبل ساعتين" if h == 2 else f"قبل {h} ساعات" if h <= 10 else f"قبل {h} ساعة")
         return self.day_label(iso)
 
+    def _write_articles_index(self, articles):
+        """public/articles-index.json: one light record per own post (no body), newest first."""
+        from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
+
+        def clean(link):
+            if not link or not link.startswith("http"):
+                return ""
+            p = urlsplit(link)
+            q = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True) if not k.lower().startswith("utm_")]
+            return urlunsplit((p.scheme, p.netloc, p.path, urlencode(q), p.fragment))
+
+        base = str(self.site.get("site_url") or "").rstrip("/")
+        recs = []
+        for a in articles:
+            if not a.get("own"):
+                continue
+            tags = [t["name"] if isinstance(t, dict) else str(t) for t in a.get("tags") or []]
+            kw = []
+            for k in tags + [a.get("label") or "", self.cats.get(a["category"], {}).get("name_ar", ""), a.get("story_id") or ""]:
+                if k and k not in kw:
+                    kw.append(k)
+            recs.append({
+                "id": a["id"],
+                "title": a["title"],
+                "published": a["published_at"],
+                "updated": a.get("updated_at") or None,
+                "url": f"{base}/article/{a['id']}.html",
+                "category": a["category"],
+                "label": a.get("label") or "",
+                "story_id": a.get("story_id") or "",
+                "follows": a.get("follows") or "",
+                "file": a.get("file") or "",
+                "keywords": kw,
+                "sources": [{"name": s.get("publisher", ""), "url": clean(s.get("link") or "")}
+                            for s in a.get("sources") or [] if s.get("publisher") or s.get("link")],
+            })
+        out = {"site": self.site.get("site_name", ""), "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+               "count": len(recs), "articles": recs}
+        with open(os.path.join(self.out, "articles-index.json"), "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, separators=(",", ":"))
+
     def _render(self, tpl, path, depth, **ctx):
         full = os.path.join(self.out, path)
         os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -526,6 +567,9 @@ class Builder:
                                              + [_domain(x.get("link")) for x in a.get("sources", [])]))})
         with open(os.path.join(self.out, "search-index.json"), "w", encoding="utf-8") as f:
             json.dump(idx, f, ensure_ascii=False, separators=(",", ":"))
+        # archive matching (owner, 12 Dec 2026): a light public index of every own post, so monitoring
+        # rounds can tell a new story from a development, an internal update or a duplicate.
+        self._write_articles_index(articles)
         self._render("search.html", "search.html", 0, cat_names={k: v["name_ar"] for k, v in self.cats.items()}, **common)
         if coming:
             months = []
