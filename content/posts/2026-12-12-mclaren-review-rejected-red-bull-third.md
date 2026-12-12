@@ -11,6 +11,8 @@ sources:
   - تي إس إن | https://www.tsn.ca/motorsports/formula-1/article/mclaren-fail-norris-appeal-red-bull-remain-third-in-constructors-n1-50759351/ | صحيفة أو موقع
   - غراندي بريميو | https://grandepremio.com/en/f1/mclaren-loses-battle-over-norris-penalty-as-red-bull-secures-third-in-f1-championship/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='A3olenfpQRF9J4Zj0vMpHA' class='gie-single' href='https://www.gettyimages.com/detail/2308239258' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'A3olenfpQRF9J4Zj0vMpHA',sig:'DurTmRr7-nmLaEjOLnAHBbl7y2tafopUJKEXO4VVrTM=',w:'594px',h:'396px',items:'2308239258',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-06-abu-dhabi-gp-verstappen-wins-season-final-standings.md
   - 2026-12-01-abu-dhabi-gp-preview-third-place-fight.md
