@@ -10,6 +10,8 @@ sources:
   - ذيس إز أنفيلد | https://www.thisisanfield.com/2026/12/liverpool-0-0-leeds-match-report-premier-league-2/ | صحيفة أو موقع
   - فافيل | https://www.vavel.com/en-us/soccer/2026/12/12/1283258-liverpool-vs-leeds-united-live-score-premier-league.html | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='t5HQvuGYRGx5WmVtDmAhkg' class='gie-single' href='https://www.gettyimages.com/detail/2309519491' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'t5HQvuGYRGx5WmVtDmAhkg',sig:'0RiNECqta32kviJ5BOZeM19VZ-JEzYKu63J9QcCPjqQ=',w:'594px',h:'396px',items:'2309519491',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-12-saturday-preview-city-chelsea-challenger-cup.md
 ---
