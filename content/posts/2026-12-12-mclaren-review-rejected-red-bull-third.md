@@ -7,7 +7,6 @@ excerpt: "رفض حكام سباق جائزة أبوظبي الكبرى طلب �
 tags: [الفورمولا 1]
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
-  - رويترز | | وكالة
   - ريسر | https://racer.com/2026/12/12/norris-abu-dhabi-penalty-stands-as-mclaren-petition-dismissed | صحيفة أو موقع
   - تي إس إن | https://www.tsn.ca/motorsports/formula-1/article/mclaren-fail-norris-appeal-red-bull-remain-third-in-constructors-n1-50759351/ | صحيفة أو موقع
   - غراندي بريميو | https://grandepremio.com/en/f1/mclaren-loses-battle-over-norris-penalty-as-red-bull-secures-third-in-f1-championship/ | صحيفة أو موقع
