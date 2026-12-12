@@ -52,6 +52,8 @@ jobs:
           [ -d state ] && git add -A state
           git commit -m "أخبار: $(date -u +%F_%H%M)" || echo "no changes"
           git pull --rebase && git push
+      - name: Archive index check (articles-index.json)
+        run: python tests/test_articles_index.py public
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public

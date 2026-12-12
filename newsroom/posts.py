@@ -205,11 +205,34 @@ def _getty(raw) -> dict:
     return {"id": gid, "sig": sig, "item": items, "w": int(w), "h": int(h)}
 
 
+# Archive rules (owner, 12 Dec 2026) apply to posts dated from this day on, so old posts do not flood the log.
+CHECKS_FROM = datetime(2026, 12, 12)
+# sources that are our own desk's texts: no public link by nature
+OWN_DESK = ("نص من فريق تحرير لاماسو", "عنوان من فريق تحرير لاماسو", "متابعة لاماسو", "لاماسو")
+MULTI_LABELS = {"تقديم", "حصاد", "أجندة", "أبرز ما كُتب"}
+
+
+def load_stories(path: str) -> dict:
+    """config/stories.yaml: extended stories whose posts must carry their story_id. {story_id: [title keywords]}"""
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        data = yaml.safe_load(f) or {}
+    out = {}
+    for s in data.get("stories") or []:
+        sid = str(s.get("id") or "").strip()
+        words = [str(w).strip() for w in s.get("keywords") or [] if str(w).strip()]
+        if sid and words and s.get("active", True):
+            out[sid] = words
+    return out
+
+
 def load_posts(posts_dir: str, tz: str, site_name: str, log=print, commons=None) -> list:
     zone = ZoneInfo(tz)
     out = []
     cache = commons or CommonsCache(posts_dir)
     bank = load_bank(os.path.join(posts_dir, "..", "..", "config", "image_bank.yaml"))
+    stories = load_stories(os.path.join(posts_dir, "..", "..", "config", "stories.yaml"))
     if bank and os.environ.get("CI"):          # on GitHub: fetch every bank photo once, so the editor can review them
         for e in bank:
             cache.resolve(e["commons"], log=lambda *_: None)
@@ -329,6 +352,18 @@ def load_posts(posts_dir: str, tz: str, site_name: str, log=print, commons=None)
             link = str(meta.get("original_url") or "").strip()
             srcs = [{"publisher": outlet, "title": "", "link": link if link.startswith("http") else "", "kind": "manual"}]
         excerpt = str(meta.get("excerpt") or (first[:180].rsplit(" ", 1)[0] + "…" if len(first) > 180 else first))
+        if when >= CHECKS_FROM.replace(tzinfo=when.tzinfo):      # owner's archive rules (12 Dec 2026): warn, never block
+            for s in srcs:
+                if s.get("publisher") and not s.get("link") and not s["publisher"].startswith(OWN_DESK):
+                    log(f"  ⚠ {name}: المصدر «{s['publisher']}» بلا رابط (يُنشر، لكن أضف الرابط إن كان متاحاً للعامة)")
+            # previews, roundups and agendas cover many stories at once: not checked
+            if not str(meta.get("story_id") or "").strip() and str(meta.get("label") or "").strip() not in MULTI_LABELS:
+                hay = str(meta["title"]) + " " + excerpt
+                for sid, words in stories.items():
+                    hit = next((w for w in words if w in hay), None)
+                    if hit:
+                        log(f"  ⚠ {name}: يبدو من قصة ممتدة «{sid}» (ورد «{hit}») ولا يحمل story_id")
+                        break
         bank_alt = ""
         if not cover and is_news and bank and not meta.get("no_image"):   # no picture of its own: the image bank
             e = bank_pick(bank, str(meta["title"]), excerpt, want=str(meta.get("bank") or ""))
