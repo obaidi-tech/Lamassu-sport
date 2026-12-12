@@ -19,6 +19,8 @@ related:
   - 2026-12-12-liverpool-leeds-goalless-draw.md
   - 2026-12-12-saturday-preview-city-chelsea-challenger-cup.md
 no_image: true
+getty: |
+  <a id='lud4pqXYThVLD4UtcfQdiw' class='gie-single' href='https://www.gettyimages.com/detail/2309509262' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'lud4pqXYThVLD4UtcfQdiw',sig:'cNG6i_FKliKdRM-cEMD0IQux126jVuF_KqLTvOnDJtU=',w:'594px',h:'396px',items:'2309509262',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 شهد السبت في الدوريين الإنجليزي والإسباني فوزاً كبيراً لبرشلونة على ملقا 6-0، وتعادلاً مثيراً بين مانشستر سيتي وتشيلسي 3-3، وتعثر ليفربول أمام ليدز من دون أهداف (نشرنا لكل منها خبراً مستقلاً). وهذه بقية النتائج:
