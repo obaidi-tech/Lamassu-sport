@@ -5,7 +5,6 @@ label: أرقام
 date: 2026-12-13 20:43
 excerpt: "بلغ برشلونة مباراته الثانية والخمسين على التوالي في الدوري دون تعادل بعد فوزه على ملقا 6-0، متجاوزاً رقم أستون فيلا القائم منذ 1892 كأطول سلسلة من نوعها في الدوريات الخمسة الكبرى."
 tags: []
-follows: 2026-12-12-malaga-0-6-barcelona.md
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
   - أول فوتبول (قائمة أطول السلاسل وآخر تعادل) | https://m.allfootballapp.com/news/La-Liga/Barca-extends-their-consecutive-matches-without-a-draw-to-51-longest-in-Europe-top-5/6164432 | صحيفة أو موقع
