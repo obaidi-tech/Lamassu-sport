@@ -11,6 +11,8 @@ sources:
   - الاتحاد الدولي لرفع الأثقال (انتخابه الأول 2011) | https://iwf.sport/2011/03/10/mohamed-yousef-al-mana-is-the-new-awf-president/ | رسمي
   - غلف تايمز (الولاية الثالثة) | https://www.gulf-times.com/article/652757/sports/qatars-al-mana-elected-asian-weightlifting-federation-president-for-another-term | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='-_M0PszaRp5rSralLXck8A' class='gie-single' href='https://www.gettyimages.com/detail/2297655071' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'-_M0PszaRp5rSralLXck8A',sig:'kHiu_piop771bMk4MhKon9f625lRDC4cqCfoZB9qxeo=',w:'594px',h:'396px',items:'2297655071',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-10-ali-ammar-world-weightlifting-champion.md
 ---
