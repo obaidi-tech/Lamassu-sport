@@ -12,6 +12,8 @@ sources:
   - سكاي سبورتس | https://skysports.com/darts/news/13623169/beau-greaves-feels-she-is-proving-people-wrong-after-massive-win-over-james-wade-at-world-darts-championship | صحيفة أو موقع
   - ديف سبورت (المعدل وعدد الـ180) | https://dave.sport/news/beau-greaves-beats-james-wade/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='pQ07KKD5Q015CV8LIHk0Pw' class='gie-single' href='https://www.gettyimages.com/detail/2309567191' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pQ07KKD5Q015CV8LIHk0Pw',sig:'ozeKptGd0EpQkWFCZUCJaUJdXNQqVG0neMajroLFq8c=',w:'594px',h:'396px',items:'2309567191',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 دخلت الإنجليزية بو غريفز تاريخ بطولة العالم للسهام، التي ينظمها الاتحاد الاحترافي للسهام (PDC)، بعدما أصبحت ثاني امرأة تفوز بمباراة في البطولة، إثر تغلبها على جيمس ويد، المصنف الثامن، بثلاث مجموعات دون رد في الدور الأول، مساء السبت في قاعة ألكسندرا بالاس بلندن.
