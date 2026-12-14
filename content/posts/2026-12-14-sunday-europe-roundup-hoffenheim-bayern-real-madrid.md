@@ -14,6 +14,8 @@ sources:
   - فافيل (ريال مدريد - أوساسونا) | https://www.vavel.com/en-us/soccer/2026/12/13/1283697-real-madrid-vs-osasuna-live-score-laliga.html | صحيفة أو موقع
   - سبورت رادار (أحداث بقية المباريات) | | بيانات
 no_image: true
+getty: |
+  <a id='1jgmJt_IRNx7TxQ75uGiSQ' class='gie-single' href='https://www.gettyimages.com/detail/2309272213' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'1jgmJt_IRNx7TxQ75uGiSQ',sig:'W1te_kFvXrSCMW4UyEEK-u4EqcnRgArBlXXS6zb4Kg8=',w:'594px',h:'396px',items:'2309272213',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-13-arsenal-4-1-bournemouth-six-point-lead.md
   - 2026-12-13-inter-3-3-torino-lazio-derby.md
