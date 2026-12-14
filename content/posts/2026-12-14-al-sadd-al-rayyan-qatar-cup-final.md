@@ -11,6 +11,8 @@ sources:
   - بي إن سبورتس | https://www.beinsports.com/en-mena/football/articles-video/al-sadd-crowned-qatar-cup-champions-after-beating-al-rayyan-2026-12-14 | صحيفة أو موقع
   - ذا بننسولا | https://thepeninsulaqatar.com/article/14/12/2026/al-sadd-blank-al-rayyan-to-retain-qatar-cup | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='U3vwBdyCQF91M133hbqQ9g' class='gie-single' href='https://www.gettyimages.com/detail/2299576784' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'U3vwBdyCQF91M133hbqQ9g',sig:'dIYlOM4bnA3cjG2JFa5Sgz1kp6CPQQfF5d0HgAl33I8=',w:'594px',h:'398px',items:'2299576784',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 احتفظ السد بلقب كأس قطر لكرة القدم، بعدما فاز على الريان 2-0 في المباراة النهائية التي أقيمت اليوم الاثنين في استاد خليفة الدولي، ليحرز لقبه الأول هذا الموسم.
