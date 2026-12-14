@@ -14,7 +14,7 @@ sources:
   - ترايبال فوتبول (الشباك النظيفة) | https://www.tribalfootball.com/article/rooney-says-even-guardiola-couldn-t-fix-man-utd-it-s-really-difficult-with-those-players-da22f55e-eb4c-4a1d-8317-2df4773a43f0 | صحيفة أو موقع
 no_image: true
 getty: |
-  <a id='2d0aKbzSTtVfAGXsGdRLGQ' class='gie-single' href='https://www.gettyimages.com/detail/2306491794' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'2d0aKbzSTtVfAGXsGdRLGQ',sig:'DQlVD2SGZKQFrdubx61uAFe_T9-nrt-ZLZ8NF-AyqMI=',w:'594px',h:'396px',items:'2306491794',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='m17MbzJdR2ljPMCX-niYvQ' class='gie-single' href='https://www.gettyimages.com/detail/2303360433' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'m17MbzJdR2ljPMCX-niYvQ',sig:'3tWqQxIvnBR3M-rUasDcbRjdYXUd6TA7W2Ja3aKORKQ=',w:'594px',h:'396px',items:'2303360433',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-14-crystal-palace-2-1-man-utd.md
   - 2026-12-12-pochettino-january-window-premier-league-proven.md
