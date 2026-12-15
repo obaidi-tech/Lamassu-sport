@@ -12,6 +12,8 @@ sources:
   - تنس تور توك (بيان البطولة) | https://tennistourtalk.com/139897/novak-djokovic-returns-to-adelaide-international-2027 | صحيفة أو موقع
   - نيوز 24 أستراليا | https://www.news24.com.au/latest/novak-djokovic-confirms-adelaide-international-return-ahead-of-australian-open-campaign/news-story/bc7f244d4a10e0712c9e5322ef7ad20e | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='fG2XEGB9QUl1EjW6-_Qfaw' class='gie-single' href='https://www.gettyimages.com/detail/2303314615' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fG2XEGB9QUl1EjW6-_Qfaw',sig:'5tdXdYvZmGRc_bsZIPDfVNXiEH4GxR5d_yKuRrXOu6c=',w:'594px',h:'396px',items:'2303314615',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-15-cruz-hewitt-australian-open-wildcard.md
 ---
