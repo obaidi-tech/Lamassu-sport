@@ -12,6 +12,8 @@ sources:
   - كوسوفا برس (مقطع إكس) | https://kosovapress.com/article/ferdinand-zbulon-pse-nuk-e-votoi-ronaldon-per-topin-e-arte | صحيفة أو موقع
   - وورلد سوكر توك (قائمة من لم يصوتوا لرونالدو) | https://worldsoccertalk.com/news/cristiano-ronaldo-was-never-in-lionel-messis-top-three-as-ballon-dor-captain-voting-records-emerge-and-they-reveal-10-more-surprising-names/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='2uY8AscFRIN7YnlhFPsjwg' class='gie-single' href='https://www.gettyimages.com/detail/2248894977' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'2uY8AscFRIN7YnlhFPsjwg',sig:'00rpYQA6QgvqitjFpxBbKPhBjFg760WYt9L7nyFDzuU=',w:'594px',h:'396px',items:'2248894977',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 

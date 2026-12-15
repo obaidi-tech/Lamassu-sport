@@ -13,6 +13,8 @@ sources:
   - تنس ووتشر | https://www.tenniswatcher.com/en/news/cruz-hewitt-handed-2027-australian-open-wildcard-as-alexei-popyrin-and-storm-hunter-join-main-draw-contingent | صحيفة أو موقع
   - تنس أب تو ديت (بطاقات لم تُحسم) | https://tennisuptodate.com/tennis-news/australian-open-confirms-five-more-wildcards-as-serena-williams-kyrgios-and-draper-remain-unconfirmed | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='Fh-szbUMS0VzPi3ublhCJw' class='gie-single' href='https://www.gettyimages.com/detail/2309375119' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Fh-szbUMS0VzPi3ublhCJw',sig:'fTciW0fK_sT5VdrThEVl9-Ryw-CXxIKhLMX8fnWorz8=',w:'594px',h:'396px',items:'2309375119',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-14-moise-kouame-australian-open-wildcard.md
 ---
