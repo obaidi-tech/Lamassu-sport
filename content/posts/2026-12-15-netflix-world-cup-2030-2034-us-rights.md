@@ -32,6 +32,10 @@ related:
 
 وتقاسمت «فوكس» و«تيليموندو» حقوق النسخ الثلاث الأخيرة (2018 و2022 و2026). وبحسب بيانات الفيفا، بلغ متوسط مشاهدة المباراة الواحدة في مونديال 2026 نحو 13.5 مليون مشاهد في الولايات المتحدة، بزيادة 166% عن مونديال 2022، وتابع النهائي نحو 63 مليون مشاهد.
 
+<a id='mg8WyXkmShJ1rlz9CwQqvg' class='gie-single' href='https://www.gettyimages.com/detail/1188916156' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'mg8WyXkmShJ1rlz9CwQqvg',sig:'EbvEcjo71CBYobf-YznPQKSWcJLgf1oHcYsBjhJODQQ=',w:'594px',h:'384px',items:'1188916156',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: صورة من غيتي إيميجز.
+
 ## توسع رياضي لنتفليكس
 
 وتأتي الصفقة ضمن توسع نتفليكس في البث الرياضي المباشر، بعدما حصلت في ديسمبر 2024 على حقوق بث نسختي كأس العالم للسيدات 2027 و2031 في الولايات المتحدة، وسبق لها بث مباريات من دوري كرة القدم الأمريكية ونزالات ملاكمة كبرى.
