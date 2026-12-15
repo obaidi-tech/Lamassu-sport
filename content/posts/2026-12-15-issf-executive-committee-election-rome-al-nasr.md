@@ -13,6 +13,8 @@ sources:
   - اليوم السابع | https://www.youm7.com/story/2026/12/15/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D9%82%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%D9%87-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AD%D8%A7%D8%B2%D9%85-%D8%AD%D8%B3%D9%86%D9%8A-%D9%88%D9%85%D8%AD%D9%85%D8%AF-%D9%88%D9%87%D8%AF%D8%A7%D9%86/7656523 | صحيفة أو موقع
   - الشرق (منصب النصر في الاتحادين القطري والآسيوي) | https://al-sharq.com/article/02/11/2026/%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD-%D9%85%D8%A8%D9%87%D8%B1-%D9%84%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%84%D9%84%D8%B1%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D8%AD%D8%A9-2026 | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='MYED0-JhQdlpf80DZOAPYg' class='gie-single' href='https://www.gettyimages.com/detail/72699024' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'MYED0-JhQdlpf80DZOAPYg',sig:'vSwbXUOraE7z8ylCXUt5cgzQU9gVzeo_e_HgmkDL-ps=',w:'594px',h:'346px',items:'72699024',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
