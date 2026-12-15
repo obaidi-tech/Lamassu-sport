@@ -12,6 +12,8 @@ sources:
   - غول (يوفنتوس - مونزا) | https://www.goal.com/en/news/juve-surrender-lead-in-2-1-defeat-to-monza-amid-stadium-boos-champions-league-places-remain-nine-points-away/bltec0f313194cff03b | صحيفة أو موقع
   - سبورت رادار (أحداث بقية المباريات) | | بيانات
 no_image: true
+getty: |
+  <a id='ixnz0VOpTuVy28JAkSNTjw' class='gie-single' href='https://www.gettyimages.com/detail/2309896555' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ixnz0VOpTuVy28JAkSNTjw',sig:'5eEEVIzLrCXnlWJAN9xN_hYpEF9A5WvgSlc6_dw1iV0=',w:'594px',h:'403px',items:'2309896555',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-14-sunday-europe-roundup-hoffenheim-bayern-real-madrid.md
 ---
