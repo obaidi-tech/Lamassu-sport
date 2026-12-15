@@ -13,6 +13,8 @@ sources:
   - بارتيكل | https://particle.news/story/european-football-bodies-adopt-minimum-rest-standards-for-players | صحيفة أو موقع
   - طافس | https://tafs.uz/en/2026/12/15/uefa-and-european-football-organizations-agree-on-minimum-rest-periods-for-players | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='VwIa-X5ARdRCAJzVJZKXWA' class='gie-single' href='https://www.gettyimages.com/detail/2307370434' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'VwIa-X5ARdRCAJzVJZKXWA',sig:'pDPuXD4AjDDi2bSwSVZggRBuI41fnKaGFJsMRguFmP4=',w:'594px',h:'396px',items:'2307370434',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
