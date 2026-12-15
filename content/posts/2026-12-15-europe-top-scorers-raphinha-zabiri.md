@@ -10,6 +10,8 @@ sources:
   - الجزيرة نت (عن فوت ميركاتو) | https://www.aljazeera.net/sport/2026/12/15/%D8%B1%D8%A7%D9%81%D9%8A%D9%86%D9%8A%D8%A7-%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D8%A7%D9%84%D8%B2%D8%A7%D8%A8%D9%8A%D8%B1%D9%8A-%D9%87%D8%AF%D8%A7%D9%81%D9%8A%D9%86-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D8%A7 | صحيفة أو موقع
   - مشاهد 24 | https://machahid24.com/sport/522992.html | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='Ti7wvQMDTyNvHfeXf-BelQ' class='gie-single' href='https://www.gettyimages.com/detail/2309548034' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Ti7wvQMDTyNvHfeXf-BelQ',sig:'IT7YLILPExJcEr_gVDF9lCNcD2GxaaCZARllNjq5eyQ=',w:'594px',h:'396px',items:'2309548034',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-13-barcelona-52-games-without-draw-record.md
 ---
