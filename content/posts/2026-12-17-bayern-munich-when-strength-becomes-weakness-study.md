@@ -22,6 +22,8 @@ sources:
   - شبورتشاو (تحليل الأزمة) | https://www.sportschau.de/regional/br/br-wer-san-mia-der-fc-bayern-ist-tief-in-der-krise-angekommen-102.html | صحيفة أو موقع
   - الاتحاد الأوروبي (ترتيب دوري الأبطال) | https://www.uefa.com/uefachampionsleague/standings/ | رسمي
 no_image: true
+getty: |
+  <a id='KJeJXvmkRJhwYG9CdddODA' class='gie-single' href='https://www.gettyimages.com/detail/1204180588' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'KJeJXvmkRJhwYG9CdddODA',sig:'z4qaUsNt-3xNiepXkcFap4SI9QIT0QMEEQxcpFIA0DQ=',w:'594px',h:'227px',items:'1204180588',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-14-sunday-europe-roundup-hoffenheim-bayern-real-madrid.md
   - 2026-12-09-ucl-md6-tuesday-roundup-slavia-bayern-barca.md
