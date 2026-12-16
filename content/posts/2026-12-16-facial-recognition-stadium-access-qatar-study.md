@@ -58,6 +58,10 @@ related:
 
 وفرت هذه البيئة خبرة في إدارة الهويات الرقمية وصلاحيات الدخول وتكامل الأنظمة ومراقبة تدفق الجماهير على نطاق واسع. غير أن الوثائق المتاحة لا تكفي لإثبات أن نظام ديسمبر 2026 هو نسخة مطورة من البرنامج نفسه الذي استُخدم في 2022، أو أنه يعتمد على قواعد البيانات أو الموردين أنفسهم. ما يمكن إثباته هو امتداد في القدرات والخبرات التشغيلية، وتحول في طبيعة الاستخدام من إدارة الهوية والأمن إلى خدمة مباشرة للمشجع.
 
+<a id='2xALrNzPS7pTXJ7VHc0vGQ' class='gie-single' href='https://www.gettyimages.com/detail/1404711705' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'2xALrNzPS7pTXJ7VHc0vGQ',sig:'JYHnxHV8DZUUTuYkDszDm4eOuv4MooevA48ddymccvY=',w:'594px',h:'396px',items:'1404711705',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: استاد خليفة الدولي في الدوحة.
+
 ## 2. من إدارة الهوية إلى الدخول البيومتري
 
 | المرحلة | المحطة |
