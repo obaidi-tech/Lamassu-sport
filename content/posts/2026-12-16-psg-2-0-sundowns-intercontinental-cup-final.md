@@ -14,7 +14,7 @@ sources:
   - ذا سبورتس كاست | https://thesportscast.net/2026/12/16/who-won-psg-vs-mamelodi-sundowns-2026-intercontinental-cup-final/ | صحيفة أو موقع
 no_image: true
 getty: |
-  <a id='IY07l6yJRghtr5mxLiWNwA' class='gie-single' href='https://www.gettyimages.com/detail/2295780491' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'IY07l6yJRghtr5mxLiWNwA',sig:'AxNuV4XrEj2wbG29heHk_bk6vD0kNk7d8dy9GU8C0js=',w:'594px',h:'396px',items:'2295780491',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='vUs6Od39QAN6zhKKMB0NOw' class='gie-single' href='https://www.gettyimages.com/detail/2310221593' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'vUs6Od39QAN6zhKKMB0NOw',sig:'-wKqia6borJ65q76SGRKv0ydcLQX-wDzVYqH94HacuY=',w:'594px',h:'396px',items:'2310221593',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-15-intercontinental-final-preview-psg-sundowns.md
   - 2026-12-12-sundowns-beat-palmeiras-penalties-challenger-cup.md
