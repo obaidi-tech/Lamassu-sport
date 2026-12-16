@@ -14,7 +14,7 @@ sources:
   - أوكي دياريو (سرقسطة - برشلونة) | https://okdiario.com/deportes/barcelona-avanza-octavos-copa-cabeza-superar-zaragoza-via-rapida-21409583 | صحيفة أو موقع
 no_image: true
 getty: |
-  <a id='umtUmyldTHtOdz31R5I3yw' class='gie-single' href='https://www.gettyimages.com/detail/2309539731' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'umtUmyldTHtOdz31R5I3yw',sig:'ItPsj3V30D4raYeCtPQvb5zyIJbjNP8NoWadc6egaAg=',w:'594px',h:'396px',items:'2309539731',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='HY4YZHBSSy9LZ4nIU20wbw' class='gie-single' href='https://www.gettyimages.com/detail/2310066359' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'HY4YZHBSSy9LZ4nIU20wbw',sig:'fRSeaaj7KGCg6qZizYuuE0YR8HG5oX3f6scy5V1Qpbk=',w:'594px',h:'396px',items:'2310066359',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-15-tuesday-preview-city-bradford-zaragoza-barcelona.md
 ---
