@@ -24,6 +24,8 @@ sources:
   - المعهد الوطني الأمريكي للمعايير والتكنولوجيا (تقييم التعرف على الوجه) | https://pages.nist.gov/frvt/html/frvt_demographics.html | رسمي
   - الوكالة الوطنية للأمن السيبراني في قطر (قانون حماية خصوصية البيانات الشخصية) | https://ncsa.gov.qa/en/pages/personal-data-privacy-personal-data-privacy-protection-law | رسمي
 no_image: true
+getty: |
+  <a id='PkPkX30NTNJ8M_E1nwU0RQ' class='gie-single' href='https://www.gettyimages.com/detail/1341289393' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'PkPkX30NTNJ8M_E1nwU0RQ',sig:'vrNj_TXYPCjtfVP7bcVcJuAKsOW6F3F8EzDjJkCBmKg=',w:'594px',h:'392px',items:'1341289393',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-15-intercontinental-final-preview-psg-sundowns.md
   - 2026-12-12-beyond-mbappe-boot-study.md
