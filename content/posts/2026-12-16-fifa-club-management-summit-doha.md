@@ -10,6 +10,8 @@ sources:
   - الفيفا | https://inside.fifa.com/education-initiatives/news/club-management-summit-doha-infantino-ochoa-gilberto-silva | رسمي
   - مؤسسة دوري نجوم قطر | https://www.qsl.qa | رسمي
 no_image: true
+getty: |
+  <a id='DNpWeePmRl5GgzrIac_x-A' class='gie-single' href='https://www.gettyimages.com/detail/2308802944' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'DNpWeePmRl5GgzrIac_x-A',sig:'EUGgzn_fJmkyoQe9vTpHNkB7eEuWMRSrxVUISspNaOE=',w:'594px',h:'396px',items:'2308802944',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
