@@ -7,6 +7,7 @@ excerpt: "أعلن الدوري الأمريكي لكرة السلة وقطر ل
 tags: []
 sources:
   - نص من فريق تحرير لاماسو (رويترز) | | ناقل
+  - رويترز | https://www.reuters.com/ar/sports/Z2RZGK4GOROVJFM3IPWOPOPG44-2026-12-17/ | وكالة
   - فلاش سكور (رويترز) | https://www.flashscore.com/news/nba-to-hold-preseason-game-in-doha-from-2027/IcOI9aeS/ | صحيفة أو موقع
   - ذا بينينسولا | http://thepeninsulaqatar.com/article/17/12/2026/qatar-to-host-annual-nba-preseason-game-starting-in-2027 | صحيفة أو موقع
   - غلف تايمز عبر مينافن | https://menafn.com/1112134132/NBA-And-Qatar-Sports-Investments-Announce-Multiyear-Collaboration-Bringing-Leagues-First-Games-To-Qatar | صحيفة أو موقع
