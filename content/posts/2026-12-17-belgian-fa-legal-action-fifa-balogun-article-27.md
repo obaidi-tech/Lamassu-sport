@@ -12,7 +12,7 @@ sources:
   - تي في سي نيوز | https://tvcnews.tv/belgian-fa-seeks-legal-advice-over-fifa-decision-to-suspend-baloguns-red-card-ban | صحيفة أو موقع
 no_image: true
 getty: |
-  <a id='DrfD6TMXSORhiDUS4fKwCA' class='gie-single' href='https://www.gettyimages.com/detail/2284252185' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'DrfD6TMXSORhiDUS4fKwCA',sig:'FNPnqHSMn5LgwjSHA8nUbL2SW0mVLGfz3zKG1t_WA3E=',w:'594px',h:'370px',items:'2284252185',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='X_LfNuSVRd96eRyon9wSDQ' class='gie-single' href='https://www.gettyimages.com/detail/2153333542' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'X_LfNuSVRd96eRyon9wSDQ',sig:'ZBBFMx_W-MC55ajW5brkZ1R6zu_Jm97BRXhaJsEodD0=',w:'594px',h:'396px',items:'2153333542',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-20-tashima-balogun-fifa-bid.md
   - 2026-12-16-fifa-council-250-million-club-solidarity.md
@@ -32,9 +32,9 @@ related:
 
 وأضافت أن الاتحاد يسعى إلى الحصول على إجابات وضمانات، وإلى تعديلات تنظيمية تضمن احترام المبادئ العامة للقانون في المراحل النهائية من البطولات الدولية المقبلة.
 
-<a id='X_LfNuSVRd96eRyon9wSDQ' class='gie-single' href='https://www.gettyimages.com/detail/2153333542' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'X_LfNuSVRd96eRyon9wSDQ',sig:'ZBBFMx_W-MC55ajW5brkZ1R6zu_Jm97BRXhaJsEodD0=',w:'594px',h:'396px',items:'2153333542',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+<a id='DrfD6TMXSORhiDUS4fKwCA' class='gie-single' href='https://www.gettyimages.com/detail/2284252185' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'DrfD6TMXSORhiDUS4fKwCA',sig:'FNPnqHSMn5LgwjSHA8nUbL2SW0mVLGfz3zKG1t_WA3E=',w:'594px',h:'370px',items:'2284252185',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 
-تعليق: صورة أرشيفية.
+تعليق: باسكال فان دام، رئيسة الاتحاد البلجيكي لكرة القدم.
 
 ## رد الفيفا
 
