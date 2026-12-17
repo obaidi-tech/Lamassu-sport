@@ -18,6 +18,8 @@ sources:
   - هو سكورد (كاوناس وفرايبورغ) | https://www.whoscored.com/matches/2029769/live/europe-conference-league-2026-2027-fk-kauno-zalgiris-freiburg | صحيفة أو موقع
   - غيت فرنش فوتبول نيوز عبر ياهو سبورتس (موناكو) | https://sports.yahoo.com/soccer/articles/player-ratings-monaco-6-0-215900306.html | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='9WqNG7d-Q-te4BDWLBInaA' class='gie-single' href='https://www.gettyimages.com/detail/2309737054' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'9WqNG7d-Q-te4BDWLBInaA',sig:'Ihi2e-ixgmWmeCsAddnLyLmcSystTg_cOEh_Crv2RWg=',w:'594px',h:'396px',items:'2309737054',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-17-thursday-preview-conference-league-final-matchday-avila-madrid.md
   - 2026-12-17-carabao-qf-liverpool-palace-atletico-arosa.md
