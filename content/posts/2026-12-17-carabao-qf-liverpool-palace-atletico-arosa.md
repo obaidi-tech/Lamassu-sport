@@ -13,6 +13,8 @@ sources:
   - إفي عبر إنفوباي (أروسا وأتلتيكو) | https://www.infobae.com/espana/agencias/2026/12/16/0-5-arnau-ortiz-liquida-al-arosa-con-cuatro-goles/ | وكالة
   - فافيل (أروسا وأتلتيكو) | https://www.vavel.com/es/futbol/2026/12/16/1284027-arosa-vs-atletico-de-madrid-en-vivo-y-en-directo-goles-y-minuto-a-minuto-en-copa-del-rey.html | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='5-svpRC6SfNl_W6y0yN2tw' class='gie-single' href='https://www.gettyimages.com/detail/2310231131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'5-svpRC6SfNl_W6y0yN2tw',sig:'51mmsA-FJHMCZ_Z9ACdXtzsDWL59-AgfZMGpu-1QPAk=',w:'594px',h:'396px',items:'2310231131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-16-city-5-0-bradford-zaragoza-0-3-barcelona.md
 ---
