@@ -13,6 +13,8 @@ sources:
   - لو360 | https://en.le360.ma/sports/afcon-2025-icas-dismisses-moroccos-challenge-against-arbitrator-ulrich-haas-over-alleged-phone-call_QCDI7X5BAZFJRIO7N5KXLWESIA/ | صحيفة أو موقع
   - غانا سوكرنت | https://ghanasoccernet.com/icas-dismisses-morocco-challenge-against-arbitrator-in-senegal-afcon-title-dispute | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='KMZY6OXMRatJEW4pHd-6Fw' class='gie-single' href='https://www.gettyimages.com/detail/2256423583' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'KMZY6OXMRatJEW4pHd-6Fw',sig:'NYwXJ-TWi65r_T3XM9BQwdL9j0oEDNzugbT6pTC48Ow=',w:'594px',h:'391px',items:'2256423583',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-11-24-cas-restores-senegal-afcon-title.md
   - 2026-11-23-cas-senegal-afcon-appeal-ruling.md
