@@ -12,6 +12,8 @@ sources:
   - تايمز أوف عمان | https://timesofoman.com/article/179868-qatar-rally-to-launch-2027-fia-middle-east-rally-championship | صحيفة أو موقع
   - الاتحاد القطري للسيارات والدراجات النارية | https://qmmf.gov.qa/home | رسمي
 no_image: true
+getty: |
+  <a id='7a_-PbRHS8lT84MnqpKNuA' class='gie-single' href='https://www.gettyimages.com/detail/2249022282' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'7a_-PbRHS8lT84MnqpKNuA',sig:'hvYqUxKqD4-ILwZCnhYv1w1xN1g9Nytlz0-EbmeP_Jw=',w:'594px',h:'396px',items:'2249022282',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 ---
 
 أعلن الاتحاد القطري للسيارات والدراجات النارية التفاصيل الأولية لرالي قطر الدولي 2027، الذي يقام من 27 إلى 30 يناير ويفتتح بطولة الشرق الأوسط للراليات التابعة للاتحاد الدولي للسيارات (فيا).
