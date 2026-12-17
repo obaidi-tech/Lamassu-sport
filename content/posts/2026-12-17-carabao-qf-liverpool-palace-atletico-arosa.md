@@ -33,6 +33,10 @@ related:
 
 وقال تيمبر بعد المباراة إن شقيقه التوأم يوريين، مدافع أرسنال الذي جدد عقده في اليوم نفسه، هو أفضل ظهير أيمن في العالم. ويلتقي الفريقان مجدداً في الدوري نهاية الأسبوع.
 
+<a id='ObGvVMA9S593VbLW7XYB7Q' class='gie-single' href='https://www.gettyimages.com/detail/2309563502' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ObGvVMA9S593VbLW7XYB7Q',sig:'5f76T7s_dvhVYrFvQplJ4ajrCy1l61GKRlKK9P7z_Ew=',w:'594px',h:'396px',items:'2309563502',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: من مباريات كريستال بالاس.
+
 ## ليفربول: رباعية ثم ارتباك
 
 تقدم ليفربول 4-0 في أقل من ساعة في ملعب أنفيلد. افتتح جيمس ماكونيل التسجيل في الدقيقة 36 بتمريرة من فيكتور مونيوز، ثم أضاف الإسباني هدفين في الدقيقتين 40 و50.
