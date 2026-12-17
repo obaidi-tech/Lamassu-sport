@@ -15,6 +15,8 @@ sources:
   - سبورتس مول (فليتوود وإيفرتون) | https://sportsmole.co.uk/football/fleetwood-town/league-cup/preview/fleetwood-vs-everton-prediction-team-news-lineups_611227.html | صحيفة أو موقع
   - ريد إيفرتون (موعد فليتوود وإيفرتون) | https://readeverton.com/fleetwood-town-v-everton-how-to-watch-and-carabao-cup-match-details/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='qUP4SDx7SZNfSY-A_2fulg' class='gie-single' href='https://www.gettyimages.com/detail/2301604512' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'qUP4SDx7SZNfSY-A_2fulg',sig:'uwhaX4GvQwAoLi0Dl82EmVnzgcKVdp2zSYOuzrjP5Us=',w:'594px',h:'453px',items:'2301604512',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-17-carabao-qf-liverpool-palace-atletico-arosa.md
   - 2026-12-11-europa-conference-roundup-leverkusen-monaco-brighton.md
