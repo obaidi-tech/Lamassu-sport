@@ -15,7 +15,7 @@ sources:
   - الراية (مواعيد السوبر القطري الإماراتي) | https://www.raya.com/2026/12/04/بأسعار-تبدأ-من-15-ريالا-طرح-تذاكر-السوبر-القطري-الإماراتي-2026 | صحيفة أو موقع
 no_image: true
 getty: |
-  <a id='vUs6Od39QAN6zhKKMB0NOw' class='gie-single' href='https://www.gettyimages.com/detail/2310221593' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'vUs6Od39QAN6zhKKMB0NOw',sig:'-wKqia6borJ65q76SGRKv0ydcLQX-wDzVYqH94HacuY=',w:'594px',h:'396px',items:'2310221593',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='7_sZdmFbQ-1WMOc7mnBD5g' class='gie-single' href='https://www.gettyimages.com/detail/2239341939' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'7_sZdmFbQ-1WMOc7mnBD5g',sig:'NdTawKzvIzFD1VBWqCwl4qAj1moVZHhAqIpX23lLIUs=',w:'594px',h:'399px',items:'2239341939',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-16-psg-2-0-sundowns-intercontinental-cup-final.md
   - 2026-12-16-fifa-club-management-summit-doha.md
