@@ -11,6 +11,8 @@ sources:
   - الاتحاد الإسباني لكرة القدم (نتائج كأس الملك) | https://rfef.es/es/noticias/la-copa-no-deja-de-sorprender | رسمي
   - إل غول ديجيتال (ريوس وريال سوسييداد) | https://www.elgoldigital.com/futbol/copa-del-rey/reus-real-sociedad-cronica-copa-del-rey-oskarsson-aramburu/ | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='Ti7wvQMDTyNvHfeXf-BelQ' class='gie-single' href='https://www.gettyimages.com/detail/2309548034' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Ti7wvQMDTyNvHfeXf-BelQ',sig:'IT7YLILPExJcEr_gVDF9lCNcD2GxaaCZARllNjq5eyQ=',w:'594px',h:'396px',items:'2309548034',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-16-city-5-0-bradford-zaragoza-0-3-barcelona.md
   - 2026-12-18-everton-fleetwood-conference-league-md6-avila-madrid.md

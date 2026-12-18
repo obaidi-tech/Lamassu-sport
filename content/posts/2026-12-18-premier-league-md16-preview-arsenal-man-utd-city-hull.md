@@ -10,6 +10,8 @@ sources:
   - سبورت رادار (الترتيب ومواعيد الجولة) | | بيانات
   - فيفبلاي (الجولة 16 من الدوري الإنجليزي) | https://www.fifplay.com/premier-league-2026-2027-matchday-16/ | موقع
 no_image: true
+getty: |
+  <a id='EPqAhsH8Tu9Yw8FCnk53NQ' class='gie-single' href='https://www.gettyimages.com/detail/2309668701' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'EPqAhsH8Tu9Yw8FCnk53NQ',sig:'zef2-WBJxOad98YGuDCDW5O6Fl01YswHRFwjOnfgAAQ=',w:'594px',h:'396px',items:'2309668701',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-13-arsenal-4-1-bournemouth-six-point-lead.md
   - 2026-12-14-crystal-palace-2-1-man-utd.md
