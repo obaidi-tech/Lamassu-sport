@@ -7,6 +7,8 @@ tags: [الدوري الألماني]
 sources:
   - سبورت رادار (النتائج وأحداث المباريات والترتيب) | | بيانات
 no_image: true
+getty: |
+  <a id='Twosn081SbRWqfThRGWTeA' class='gie-single' href='https://www.gettyimages.com/detail/2310694357' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Twosn081SbRWqfThRGWTeA',sig:'qD_MhafB2mXTy_8mHbxZmJwjfmv7Cirrz1ckZy8m64k=',w:'594px',h:'396px',items:'2310694357',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-19-saturday-preview-liverpool-spurs-leipzig-dortmund-roma-juve.md
   - 2026-12-19-bayern-2-0-bremen-frosinone-2-6-lazio-lecce-1-5-inter.md

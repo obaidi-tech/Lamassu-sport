@@ -8,6 +8,8 @@ sources:
   - نص من فريق تحرير لاماسو | | ناقل
   - سبورت رادار (أحداث المباراة) | | بيانات
 no_image: true
+getty: |
+  <a id='39lyz7YQQyh-OGdnD5sc2w' class='gie-single' href='https://www.gettyimages.com/detail/2310712028' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'39lyz7YQQyh-OGdnD5sc2w',sig:'55AkVgJBSA6wntRKFpDh8gvyckzkLBqd-_UeXkZR0HM=',w:'594px',h:'395px',items:'2310712028',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related:
   - 2026-12-19-saturday-preview-liverpool-spurs-leipzig-dortmund-roma-juve.md
   - 2026-12-19-bayern-2-0-bremen-frosinone-2-6-lazio-lecce-1-5-inter.md
