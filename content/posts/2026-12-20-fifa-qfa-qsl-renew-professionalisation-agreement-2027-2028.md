@@ -5,7 +5,7 @@ date: 2026-12-20 22:05
 excerpt: "جدد الفيفا والاتحاد القطري لكرة القدم ومؤسسة دوري نجوم قطر اتفاقية تطوير الاحتراف في الأندية لعامي 2027 و2028، مع انتقال التركيز من التخطيط الاستراتيجي إلى التنفيذ بأهداف قابلة للقياس."
 tags: [فيفا]
 sources:
-  - نص من فريق تحرير لاماسو | | ناقل
+  - الاتحاد القطري لكرة القدم (بيان التجديد) | https://www.qfa.qa/news/%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D9%88%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A-%D9%84%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D9%88%D9%85%D8%A4%D8%B3%D8%B3%D8%A9-%D8%AF%D9%88%D8%B1%D9%8A-%D9%86%D8%AC%D9%88%D9%85-%D9%82%D8%B7%D8%B1-%D9%8A%D8%AC%D8%AF%D8%AF%D9%88%D9%86-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81-%D9%81%D9%8A-%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%83%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D9%82%D8%B7%D8%B1%D9%8A%D8%A9-2 | رسمي
   - الفيفا (تجديد التعاون) | https://inside.fifa.com/en/news/qfa-qsl-collaboration-advance-professionalisation-qatari-club-football | رسمي
   - الفيفا (عرض الخطط الاستراتيجية للأندية) | https://inside.fifa.com/news/qatar-stars-league-clubs-strategic-plans-partnership | رسمي
 image: images/fifa-qfa-qsl-agreement-signing-2026-12.jpg
