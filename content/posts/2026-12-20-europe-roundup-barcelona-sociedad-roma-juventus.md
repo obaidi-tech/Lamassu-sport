@@ -3,6 +3,7 @@ title: "رافينيا يقود برشلونة ويوفنتوس يكتسح رو�
 category: top5
 label: حصاد
 date: 2026-12-20 01:20
+updated: 2026-12-20 09:10
 excerpt: "سجل رافينيا هدفين في أول خمس دقائق ليقود برشلونة إلى الفوز على ريال سوسييداد 3-0 والابتعاد بفارق 11 نقطة، فيما فاز يوفنتوس على روما 3-0 في الأولمبيكو."
 tags: []
 sources:
@@ -27,6 +28,10 @@ related:
 ورفع برشلونة رصيده إلى 51 نقطة من 17 فوزاً وخسارة واحدة، بفارق 11 نقطة عن ريال مدريد الذي يحل على ديبورتيفو لا كورونيا الأحد، فيما تراجع سوسييداد إلى المركز السابع برصيد 25 نقطة.
 
 ## يوفنتوس يضرب في روما
+
+<a id='MG4D8l_1T7N6ez1CbDntxA' class='gie-single' href='https://www.gettyimages.com/detail/2310734138' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'MG4D8l_1T7N6ez1CbDntxA',sig:'ncTCP1SMYeXGYvSgKu9H7HTYozK9diqTti9yxSE9uo0=',w:'594px',h:'396px',items:'2310734138',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: من مباراة روما ويوفنتوس.
 
 وفاز يوفنتوس على مضيفه روما 3-0، بأهداف راندال كولو مواني في الدقيقة 18، ونيك فولتيماده من ركلة جزاء في الدقيقة 42، وفرانشيسكو كونسيساو في الدقيقة 79، رغم استحواذ روما على الكرة بنسبة 62%. وبقي روما رابعاً برصيد 33 نقطة متساوياً مع كومو الخامس، وصعد يوفنتوس إلى المركز السادس برصيد 27 نقطة.
 
