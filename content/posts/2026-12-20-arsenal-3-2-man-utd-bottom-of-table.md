@@ -2,12 +2,14 @@
 title: "يونايتد يتذيل الترتيب بعد خسارته أمام أرسنال"
 category: top5
 date: 2026-12-20 21:50
+updated: 2026-12-20 22:15
 excerpt: "فاز أرسنال على مانشستر يونايتد 3-2 في ملعب الإمارات واستعاد فارق النقاط الست في الصدارة، فيما تراجع يونايتد إلى المركز الأخير في الدوري الإنجليزي رغم ثنائية برونو فيرنانديز."
 tags: [الدوري الإنجليزي]
 story_id: man-utd-crisis-2026
 follows: 2026-12-20-arsenal-man-utd-preview-emirates.md
 sources:
   - سبورت رادار (أحداث المباراة والترتيب) | | بيانات
+  - نص من فريق تحرير لاماسو (هدافو أرسنال) | | ناقل
 no_image: true
 getty: |
   <a id='J6BiUp8cRYxOkV1UtshmCA' class='gie-single' href='https://www.gettyimages.com/detail/2310881943' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'J6BiUp8cRYxOkV1UtshmCA',sig:'D7ULUekwprtf3VIiV2ay7WfQb33pjDl68qE0jsSZ6rg=',w:'594px',h:'387px',items:'2310881943',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
@@ -17,7 +19,7 @@ related:
   - 2026-12-19-liverpool-2-1-spurs-gakpo-city-2-1-hull.md
 ---
 
-تراجع مانشستر يونايتد إلى المركز الأخير في الدوري الإنجليزي بعد خسارته أمام أرسنال المتصدر 2-3 في ملعب الإمارات، اليوم الأحد، في الجولة السادسة عشرة، فيما استعاد أرسنال فارق النقاط الست عن مانشستر سيتي. الهدافون والأرقام في هذا الخبر بحسب بيانات المباراة.
+تراجع مانشستر يونايتد إلى المركز الأخير في الدوري الإنجليزي بعد خسارته أمام أرسنال المتصدر 2-3 في ملعب الإمارات، اليوم الأحد، في الجولة السادسة عشرة، فيما استعاد أرسنال فارق النقاط الست عن مانشستر سيتي. هدفا برونو فيرنانديز والأرقام بحسب بيانات المباراة.
 
 ## ثلاثية لأرسنال ورد متأخر من برونو
 
