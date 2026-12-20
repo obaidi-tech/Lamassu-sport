@@ -8,9 +8,9 @@ sources:
   - نص من فريق تحرير لاماسو | | ناقل
   - الفيفا (تجديد التعاون) | https://inside.fifa.com/en/news/qfa-qsl-collaboration-advance-professionalisation-qatari-club-football | رسمي
   - الفيفا (عرض الخطط الاستراتيجية للأندية) | https://inside.fifa.com/news/qatar-stars-league-clubs-strategic-plans-partnership | رسمي
-no_image: true
-getty: |
-  <a id='DNpWeePmRl5GgzrIac_x-A' class='gie-single' href='https://www.gettyimages.com/detail/2308802944' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'DNpWeePmRl5GgzrIac_x-A',sig:'EUGgzn_fJmkyoQe9vTpHNkB7eEuWMRSrxVUISspNaOE=',w:'594px',h:'396px',items:'2308802944',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+image: images/fifa-qfa-qsl-agreement-signing-2026-12.jpg
+image_credit: الفيفا (عبر الاتحاد القطري لكرة القدم)
+image_alt: ممثلو الفيفا والاتحاد القطري لكرة القدم ومؤسسة دوري نجوم قطر خلال توقيع اتفاقية التعاون في الدوحة
 related:
   - 2026-12-16-fifa-club-management-summit-doha.md
 ---
