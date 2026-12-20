@@ -25,6 +25,10 @@ related:
 
 وأعاد كاي هافرتز الفارق إلى هدفين في الدقيقة 49 بتمريرة ثانية من وايت، قبل أن يسجل برونو هدفه الثاني برأسه في الدقيقة 53 بتمريرة من ماركوس راشفورد. وتقاسم الفريقان الاستحواذ تقريباً، وسدد يونايتد 15 كرة مقابل 11 لأرسنال، دون أن ينجح في إدراك التعادل.
 
+<a id='uNZsU5mQTFlfEgTVgW8OGQ' class='gie-single' href='https://www.gettyimages.com/detail/2291454173' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'uNZsU5mQTFlfEgTVgW8OGQ',sig:'iBXSj7JX-MjSA2I0J9SLzhP3RI51ELXm7CN7Sa-x_vA=',w:'594px',h:'388px',items:'2291454173',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: كاي هافرتز يحتفل بالهدف الثالث لأرسنال.
+
 ## يونايتد في القاع
 
 ورفع أرسنال رصيده إلى 37 نقطة، بفارق ست نقاط عن مانشستر سيتي الثاني. وتجمد رصيد يونايتد عند 11 نقطة، ليتراجع إلى المركز العشرين، بعدما تعادل كريستال بالاس مع سندرلاند 2-2 ورفع رصيده إلى 12 نقطة، متساوياً مع إبسويتش تاون الذي خسر أمام برايتون 0-4.
