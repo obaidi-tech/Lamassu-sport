@@ -10,6 +10,8 @@ sources:
   - سعودي غازيت (النسخة الثالثة عشرة) | https://saudigazette.com.sa/article/664560/sports/kuwait-to-host-2026-27-saudi-super-cup-from-dec-19-23 | صحيفة أو موقع
   - المدينة (مواعيد المباريات) | https://www.al-madina.com/article/1017483 | صحيفة أو موقع
 no_image: true
+getty: |
+  <a id='Mq1sxW25R7VNGGiozFNwQg' class='gie-single' href='https://www.gettyimages.com/detail/2293049296' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'Mq1sxW25R7VNGGiozFNwQg',sig:'EVLLt6pyhxd1gSGoEYzba0ShI7QAzN1Ne3d7731tU2M=',w:'594px',h:'383px',items:'2293049296',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 related: []
 ---
 
