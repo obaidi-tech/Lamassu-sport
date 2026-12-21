@@ -1,5 +1,5 @@
 ---
-title: "أليسون يقود فيلا العشرة للفوز على تشيلسي"
+title: "أليسون يقود فيلا للفوز على تشيلسي"
 category: top5
 date: 2026-12-22 02:00
 excerpt: ثنائية مبكرة للبرازيلي في ستامفورد بريدج منحت أستون فيلا الفوز 2-0 رغم النقص العددي منذ الدقيقة 55، ليتقدم إلى المركز السابع ويهبط تشيلسي إلى العاشر.
@@ -25,6 +25,10 @@ related:
 ## نقص عددي وقرار ملغى
 
 طُرد البرازيلي جواو غوميز في الدقيقة 55 بعد إنذاره الثاني. وبعد دقائق أشهر الحكم جون بروكس بطاقة حمراء مباشرة في وجه أليسون بسبب تدخل من الخلف، لكنه خفّضها إلى صفراء بعد مراجعة تقنية الفيديو.
+
+<a id='iQXydgxtTK1SBNTJNHSyzg' class='gie-single' href='https://www.gettyimages.com/detail/2310412602' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'iQXydgxtTK1SBNTJNHSyzg',sig:'WR6z19rZYZBEKLJn7k660lybAn9iyR7S6l0ml85Cb3I=',w:'594px',h:'396px',items:'2310412602',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: الحكم جون بروكس يشهر البطاقة الحمراء في وجه أليسون قبل أن يخفّضها إلى صفراء بعد مراجعة الفيديو.
 
 وضغط تشيلسي بحثاً عن العودة، وأُلغي له هدفان: الأول لداني ويلبيك في بداية الشوط الثاني، والثاني للبديل جواو بيدرو بداعي التسلل، في أول مباراة له بعد غياب تجاوز شهرين بسبب الإصابة.
 
