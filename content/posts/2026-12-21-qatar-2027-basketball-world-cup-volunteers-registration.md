@@ -4,6 +4,8 @@ category: other_sports
 date: 2026-12-21 23:45
 excerpt: التسجيل متاح حتى 26 يناير 2027 عبر منصة الأدعم، لمن بلغوا 20 عاماً من داخل قطر وخارجها، في ست مجالات تشمل الجماهير والإعلام والمنافسات.
 no_image: true
+getty: |
+  <a id='rJoPjLrmQTZDMHqs9mpTXw' class='gie-single' href='https://www.gettyimages.com/detail/2292874695' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'rJoPjLrmQTZDMHqs9mpTXw',sig:'Mo4dBmVpwUXzkVqlaFEQOpTgqVGs_eqqRArjrQ3MkCg=',w:'594px',h:'396px',items:'2292874695',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
   - اللجنة الأولمبية القطرية (بيان اللجنة المنظمة) | https://www.olympic.qa/ar/media-center | رسمي
