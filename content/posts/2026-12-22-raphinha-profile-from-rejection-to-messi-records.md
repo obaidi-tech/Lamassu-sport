@@ -5,6 +5,8 @@ label: بروفايل
 date: 2026-12-22 02:20
 excerpt: رفضته أندية بورتو أليغري لضعف بنيته، وكاد يترك الكرة في آفاي، ثم فكّر في الرحيل عن برشلونة قبل اتصال من فليك. اليوم يتصدر هدافي أوروبا في 2026 ويطارد أرقام ميسي ورونالدو.
 no_image: true
+getty: |
+  <a id='euASjSryTw9p_YQSaoJRTg' class='gie-single' href='https://www.gettyimages.com/detail/2308516898' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'euASjSryTw9p_YQSaoJRTg',sig:'nxJXfldbSni-_iZKw01o-F-bs-nvdzK57NA6vU5_RXs=',w:'594px',h:'396px',items:'2308516898',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
   - الجزيرة نت (عن صحيفة إلموندو) | https://www.aljazeera.net/sport/2026/12/21/%D8%B1%D9%81%D8%B6%D8%AA%D9%87-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D9%8A%D8%A9-%D9%88%D9%83%D8%A7%D8%AF-%D9%8A%D8%B5%D8%A8%D8%AD-%D8%AD%D9%84%D8%A7%D9%82%D8%A7-%D9%88%D8%A7%D9%84%D9%8A%D9%88%D9%85 | موقع
@@ -60,6 +62,10 @@ tags: []
 ثم جاء فليك صيف 2024. وكشف رافينيا لصحيفة «سبورت» في مايو 2025 أن المدرب اتصل به ليبلغه أنه يعوّل عليه: «كان المدرب الوحيد القادر على منعي من الرحيل، وقد فعل».
 
 منحه فليك حرية الدخول من الجناح الأيسر إلى العمق، فسجل 34 هدفاً في 57 مباراة في موسم 2024-2025، وأسهم في ثلاثية الدوري والكأس والسوبر.
+
+<a id='1sJrK0C-TGdupnAr1tz1wg' class='gie-single' href='https://www.gettyimages.com/detail/2309996540' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'1sJrK0C-TGdupnAr1tz1wg',sig:'PajxQZVyghlVFP5sPxFan9usG4yzzMvpEOlZsgd6k14=',w:'594px',h:'396px',items:'2309996540',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: رافينيا قائد برشلونة في موسمه الأول مهاجماً صريحاً.
 
 ## من جناح إلى رأس حربة
 
