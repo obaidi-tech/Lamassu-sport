@@ -5,7 +5,7 @@ date: 2026-12-22 02:00
 excerpt: ثنائية مبكرة للبرازيلي في ستامفورد بريدج منحت أستون فيلا الفوز 2-0 رغم النقص العددي منذ الدقيقة 55، ليتقدم إلى المركز السابع ويهبط تشيلسي إلى العاشر.
 no_image: true
 getty: |
-  <a id='SVdWV9P-SX9tN_XlPMCfpw' class='gie-single' href='https://www.gettyimages.com/detail/2294370799' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'SVdWV9P-SX9tN_XlPMCfpw',sig:'O39SWL0Gc_lH0uIl1oYAxamfGGbOMZLvuxtQQF_AVVQ=',w:'594px',h:'396px',items:'2294370799',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='AWD703_cTuljy4ouCuL9Gg' class='gie-single' href='https://www.gettyimages.com/detail/2310405795' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'AWD703_cTuljy4ouCuL9Gg',sig:'NoT0DEYPGqWHastAiCc-GdUiPNrHFsujuh9s15L8n8o=',w:'594px',h:'396px',items:'2310405795',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags: [الدوري الإنجليزي]
 sources:
   - سبورت رادار (أحداث المباراة وإحصاءاتها والترتيب) | | بيانات
