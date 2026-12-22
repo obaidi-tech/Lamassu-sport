@@ -5,7 +5,7 @@ date: 2026-12-22 19:45
 excerpt: محكمة سان إيسيدرو تدين بالإجماع الأفراد الستة من الطاقم الطبي في قضية وفاة مارادونا، بعقوبات تراوحت بين 3 و10 سنوات، وأشدها لطبيبه الشخصي ليوبولدو لوكي.
 no_image: true
 getty: |
-  <a id='lf2_EqHKQ99SscYDupNr9w' class='gie-single' href='https://www.gettyimages.com/detail/631237154' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'lf2_EqHKQ99SscYDupNr9w',sig:'yric2dmkoPariQk7cMB_pfJ9jKn1Fsc3TWwzqkFfTRA=',w:'594px',h:'396px',items:'631237154',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='ZOcAVp2UT05OlzyyGx7fJg' class='gie-single' href='https://www.gettyimages.com/detail/2310486819' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'ZOcAVp2UT05OlzyyGx7fJg',sig:'aUj3yllcSsxOoC9xmsUQjyc4amh1RHNghYjpp7t3Qto=',w:'594px',h:'396px',items:'2310486819',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 story_id: maradona-death-trial
 follows: 2026-12-19-maradona-death-trial-verdict-tuesday.md
 tags: []
