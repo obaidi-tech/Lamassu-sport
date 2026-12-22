@@ -4,6 +4,8 @@ category: top5
 date: 2026-12-22 23:40
 excerpt: لاعب ريال مدريد تسلّم أرفع وسام مدني في بلدية مسقط رأسه، في حفل حضره تلاميذ من مدرسته الابتدائية، تقديراً لإنجازاته وتأثيره في الشباب.
 no_image: true
+getty: |
+  <a id='kW_n8Cp6SUxWhWnXv2izeA' class='gie-single' href='https://www.gettyimages.com/detail/2310041060' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'kW_n8Cp6SUxWhWnXv2izeA',sig:'fvgE2tFdkbey6cfGsQeqUT9q2N3HHP8wHPRMcFb2Qo4=',w:'594px',h:'396px',items:'2310041060',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags: [ريال مدريد]
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
