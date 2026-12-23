@@ -6,7 +6,10 @@ study: true
 in_files: true
 date: 2026-12-22 01:40
 excerpt: "من أكبر كأس عالم في التاريخ إلى أول حدث أولمبي على أرض أفريقيا، ومن رحيل ميسي ورونالدو عن المنتخبات إلى أبطال في العشرين من أعمارهم: حصاد لاماسو لعام رياضي لم يشبه ما قبله."
-tags: [فيفا, الأولمبياد, الفورمولا 1]
+tags:
+  - فيفا
+  - الأولمبياد
+  - الفورمولا 1
 sources:
   - سي بي إس نيوز (نهائي كأس العالم) | https://www.cbsnews.com/news/2026-fifa-world-cup-final-spain-argentina-sunday/ | صحيفة أو موقع
   - إي إس بي إن (نهائي كأس العالم وطرد إنزو فرنانديز) | https://global.espn.com/football/story/_/id/49403084/2026-world-cup-final-spain-argentina-score-ferran-torres | صحيفة أو موقع
