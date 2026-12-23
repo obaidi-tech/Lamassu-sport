@@ -2,7 +2,7 @@
 title: "إصابة جديدة تبعد بروبي عن سندرلاند"
 category: top5
 date: 2026-12-23 21:15
-excerpt: المدرب ريجيس لو بري وصف إصابة المهاجم الهولندي بالكبيرة، ما يرجح غيابه عن مباريات نهاية العام، فيما يواصل القائد غرانيت تشاكا غيابه أيضاً.
+excerpt: وصف المدرب ريجيس لو بري إصابة المهاجم الهولندي بالكبيرة، ما يرجح غيابه عن مباريات نهاية العام، فيما يواصل القائد غرانيت تشاكا غيابه أيضاً.
 no_image: true
 getty: |
   <a id='iXsooM_1T8pXG33KcJNj5A' class='gie-single' href='https://www.gettyimages.com/detail/2310363502' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'iXsooM_1T8pXG33KcJNj5A',sig:'Sgwt5rWUp7Vwt8xej0jPVOspXvOPD-zVYTCdIgJpi3c=',w:'594px',h:'396px',items:'2310363502',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>

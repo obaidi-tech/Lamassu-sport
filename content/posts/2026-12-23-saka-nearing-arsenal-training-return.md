@@ -2,7 +2,7 @@
 title: "ساكا يقترب من العودة إلى تدريبات أرسنال"
 category: top5
 date: 2026-12-23 21:05
-excerpt: أرتيتا قال إن جناحه، الغائب منذ 21 أكتوبر بإصابة في الفخذ، متقدم على الجدول المتوقع وقد يشارك في التدريبات الجماعية نهاية الأسبوع، لكن مباراة بالاس تبدو مبكرة.
+excerpt: قال أرتيتا إن جناحه، الغائب منذ 21 أكتوبر بإصابة في الفخذ، متقدم على الجدول المتوقع وقد يشارك في التدريبات الجماعية نهاية الأسبوع، لكن مباراة بالاس تبدو مبكرة.
 no_image: true
 getty: |
   <a id='--jgLyYfTuxE6acp240TQQ' class='gie-single' href='https://www.gettyimages.com/detail/2301698637' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'--jgLyYfTuxE6acp240TQQ',sig:'3ojSyRd3QtOmd-BO_RtOtyKC7l6nC_qWatVXz-jGZUk=',w:'594px',h:'396px',items:'2301698637',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
