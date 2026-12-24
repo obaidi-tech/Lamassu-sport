@@ -629,13 +629,18 @@ a.meter:hover{color:var(--ink);text-decoration:none}
 .edition__how{margin:6px 0 0;font-family:var(--head);font-weight:600;font-size:.82rem;color:var(--ink-2);max-width:62em}
 .card-date{margin:4px 0 0;font-family:var(--head);font-weight:600;font-size:.78rem;color:var(--ink-2)}
 .page-head__stamp{margin:6px 0 0;font-family:var(--head);font-weight:600;font-size:.85rem;color:var(--ink-2)}
-.trust{margin:28px 0 8px;padding:18px 22px;background:var(--card);border:1px solid var(--line);border-right:6px solid var(--amber);border-radius:8px}
-.trust h2{font-size:1.2rem}
-.trust__lead{margin:4px 0 8px;font-family:var(--head);font-weight:700}
-.trust__list{margin:0;padding-inline-start:1.2em}
-.trust__list li{margin:2px 0}
-.trust__links{margin:8px 0 0;font-family:var(--head);font-weight:600;font-size:.9rem}
-.trust__links a{text-decoration:underline;text-underline-offset:.2em}
+.trust-line{margin:14px 0 4px;font-family:var(--head);font-weight:600;font-size:.85rem;color:var(--ink-2)}
+.trust-line a{display:inline-block;padding:10px 4px;color:var(--ink);font-weight:700;text-decoration:underline;text-underline-offset:.25em}
+.trust{margin:32px 0 8px;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.06);scroll-margin-top:16px}
+.trust h2{font-size:1.05rem}
+.trust__lead{margin:2px 0 8px;font-family:var(--head);font-weight:600;font-size:.9rem;color:var(--ink-2)}
+.trust__list{margin:0;padding:0;list-style:none;display:grid;gap:6px;font-size:.92rem;line-height:1.7}
+.trust__list b{color:#9A6B00;font-family:var(--head)}
+@media (prefers-color-scheme:dark){.trust__list b{color:var(--amber)}}
+@media (min-width:760px){.trust__list{grid-template-columns:1fr 1fr;gap:8px 28px}}
+.trust__links{margin:12px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+.trust__btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:8px;font-family:var(--head);font-weight:700;font-size:.9rem;background:var(--paper)}
+.trust__btn:hover{text-decoration:none;border-color:var(--amber)}
 .live__state{margin:0;padding:4px 12px;font-family:var(--head);font-weight:700;font-size:.8rem;color:var(--ink-2);border-bottom:1px solid var(--line)}
 .live__state:empty{display:none}
 .live__state.is-live{color:#B42318}
