@@ -5,7 +5,7 @@ date: 2026-12-24 13:05
 excerpt: قالت دالما مارادونا إن إدانة أفراد الطاقم الطبي الستة تسمح لوالدها بأن يرقد بسلام وتخفف عن العائلة عبء سنوات من المطالبة بالعدالة، فيما أعلن المدانون عزمهم الطعن في الأحكام.
 no_image: true
 getty: |
-  <a id='eOpBDz4WTjFrt0gmmXy2lw' class='gie-single' href='https://www.gettyimages.com/detail/102606839' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'eOpBDz4WTjFrt0gmmXy2lw',sig:'zMu32qYAdSjeGiWe_9DCW5Y3laH47CR0iUXBVzCarlI=',w:'594px',h:'395px',items:'102606839',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='WONpLf6_S31-H-28u8cnzw' class='gie-single' href='https://www.gettyimages.com/detail/2310479186' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'WONpLf6_S31-H-28u8cnzw',sig:'ry79-r4J7krQTVgxitT4cPLxHU-2EJ_o2XkDhhOBZt4=',w:'594px',h:'396px',items:'2310479186',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 story_id: maradona-death-trial
 follows: 2026-12-22-maradona-medical-team-convicted-luque-10-years.md
 tags: []
