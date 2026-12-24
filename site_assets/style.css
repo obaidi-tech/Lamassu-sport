@@ -624,3 +624,22 @@ a.meter:hover{color:var(--ink);text-decoration:none}
 .standings__item figcaption{margin:0 0 8px;font-size:1.02rem}
 .standings__item iframe{display:block;width:100%;max-width:100%;border:0}
 .standings__credit{display:inline-block;margin-top:6px;font-size:.8rem;color:var(--ink-2)}
+
+/* trust & freshness (owner review, 24 Dec 2026) */
+.edition__how{margin:6px 0 0;font-family:var(--head);font-weight:600;font-size:.82rem;color:var(--ink-2);max-width:62em}
+.card-date{margin:4px 0 0;font-family:var(--head);font-weight:600;font-size:.78rem;color:var(--ink-2)}
+.page-head__stamp{margin:6px 0 0;font-family:var(--head);font-weight:600;font-size:.85rem;color:var(--ink-2)}
+.trust{margin:28px 0 8px;padding:18px 22px;background:var(--card);border:1px solid var(--line);border-right:6px solid var(--amber);border-radius:8px}
+.trust h2{font-size:1.2rem}
+.trust__lead{margin:4px 0 8px;font-family:var(--head);font-weight:700}
+.trust__list{margin:0;padding-inline-start:1.2em}
+.trust__list li{margin:2px 0}
+.trust__links{margin:8px 0 0;font-family:var(--head);font-weight:600;font-size:.9rem}
+.trust__links a{text-decoration:underline;text-underline-offset:.2em}
+.live__state{margin:0;padding:4px 12px;font-family:var(--head);font-weight:700;font-size:.8rem;color:var(--ink-2);border-bottom:1px solid var(--line)}
+.live__state:empty{display:none}
+.live__state.is-live{color:#B42318}
+.search__sort{margin:8px 0 0;font-family:var(--head);font-weight:600;font-size:.9rem;color:var(--ink-2)}
+.search__sort label{margin-inline-start:10px;cursor:pointer}
+.getty{background:var(--off);background:color-mix(in srgb,var(--off) 45%,transparent);min-height:120px}
+.hero__credit{color:#E3E8EF;opacity:1}

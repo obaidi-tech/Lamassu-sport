@@ -8,6 +8,7 @@
   <input id="q" name="q" type="search" placeholder="مثال: كأس آسيا، بايرن، الاتحاد الآسيوي" autocomplete="off" autofocus>
   <button type="submit">ابحث</button>
 </form>
+<p class="search__sort">الترتيب: <label><input type="radio" name="sort" value="date" checked> الأحدث أولاً</label> <label><input type="radio" name="sort" value="rel"> الأكثر صلة</label></p>
 <p class="search__status" id="search-status" aria-live="polite"></p>
 <ol class="latest" id="search-results"></ol>
 <noscript><p class="empty">يحتاج البحث إلى تفعيل JavaScript في المتصفح. يمكنك تصفح <a href="latest.html">آخر الأخبار</a> أو <a href="archive.html">الأرشيف</a>.</p></noscript>
@@ -43,7 +44,10 @@
       });
       if (all) hits.push([score, d]);
     });
-    hits.sort(function (a, b) { return b[0] - a[0] || (b[1].d > a[1].d ? 1 : -1); });
+    var byDate = (document.querySelector('input[name="sort"]:checked') || {}).value !== 'rel';
+    hits.sort(byDate
+      ? function (a, b) { return (b[1].d > a[1].d ? 1 : b[1].d < a[1].d ? -1 : b[0] - a[0]); }
+      : function (a, b) { return b[0] - a[0] || (b[1].d > a[1].d ? 1 : -1); });
     status.textContent = hits.length ? ('النتائج: ' + hits.length) : 'لا نتائج. جرّب كلمة أخرى أو اسماً أقصر.';
     out.innerHTML = hits.slice(0, 50).map(function (h) {
       var d = h[1];
@@ -56,6 +60,7 @@
   input.value = q;
   fetch('search-index.json').then(function (r) { return r.json(); }).then(function (data) {
     index = data; if (q) run(q);
+    document.querySelectorAll('input[name="sort"]').forEach(function (r) { r.addEventListener('change', function () { run(input.value); }); });
     var timer; input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { run(input.value); }, 150); });
   }).catch(function () { status.textContent = 'تعذر تحميل فهرس البحث. أعد تحميل الصفحة.'; });
 })();

@@ -47,8 +47,8 @@
   <p class="story__byline">{% if a.contributor %}بقلم{% else %}إعداد:{% endif %} {% if own_news and a.author %}{% if is_owner %}<a href="{{ site.linkedin }}" target="_blank" rel="noopener me">{{ a.author }}</a>{% else %}{{ a.author }}{% endif %}{% else %}{{ site.site_name }}{% endif %}</p>
   {% endif %}
   <div class="meta story__meta">
-    <span>نُشر: <time datetime="{{ a.published_at }}">{{ a.published_at | day }}{% if not own_op %}، {{ a.published_at | time }}{% endif %}</time></span>
-    {% if a.updated_at %}<span class="story__updated">آخر تحديث: <time datetime="{{ a.updated_at }}">{{ a.updated_at | day }}، {{ a.updated_at | time }}</time></span>{% endif %}
+    <span>نُشر: <time datetime="{{ a.published_at }}">{{ a.published_at | day }}{% if not own_op %}، {{ a.published_at | time }} بتوقيت مكة المكرمة{% endif %}</time></span>
+    {% if a.updated_at %}<span class="story__updated">آخر تحديث: <time datetime="{{ a.updated_at }}">{{ a.updated_at | day }}، {{ a.updated_at | time }} بتوقيت مكة المكرمة</time></span>{% endif %}
     {% if not own_op and a.n_sources %}{{ meter(a.n_sources, a.category, '#sources') }}{% endif %}
   </div>
   {% if a.getty %}
@@ -101,6 +101,7 @@
   {% endif %}
   {{ share(page_url, a.title) }}
 
+  {% set has_channel = site.corrections_form or site.email %}
   {% set correct_link %}{% if site.corrections_form %}{{ site.corrections_form }}{% elif site.email %}mailto:{{ site.email }}?subject={{ ('تصحيح: ' ~ a.title) | urlencode }}{% else %}{{ root }}contact.html{% endif %}{% endset %}
   {% if own_op %}
   {% if is_owner %}
@@ -145,11 +146,11 @@
   {% if a.tags %}<nav class="tags" aria-label="وسوم الخبر"><span class="tags__label">وسوم:</span>{% for t in a.tags %}<a class="tags__item" href="{{ root }}tag/{{ t.slug }}.html">{{ t.name }}</a>{% endfor %}</nav>{% endif %}
 
   <p class="story__note">
-    {% if own_op %}مقال رأي يعبّر عن كاتبه. للتعليق أو طلب تصحيح: <a href="{% if site.email %}mailto:{{ site.email }}?subject={{ ('تعليق: ' ~ a.title) | urlencode }}{% else %}{{ root }}contact.html{% endif %}">راسلنا</a>.
-    {% elif a.roundup %}ملخصات بصياغتنا لمقالات رأي وتحليل تعبّر عن كتّابها، وفق <a href="{{ root }}about.html">سياسة الموقع</a>. لاحظت خطأً في التلخيص؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.
-    {% elif a.category == 'opinion' %}ملخص بصياغتنا لمقال رأي يعبّر عن كاتبه، وفق <a href="{{ root }}about.html">سياسة الموقع</a>. لاحظت خطأً في التلخيص؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.
-    {% elif own_news %}أُعدّ هذا الخبر من مصادره المذكورة وفق <a href="{{ root }}about.html">سياسة الموقع</a>. لاحظت خطأً؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.
-    {% else %}أُعدّ هذا الخبر آلياً من المصادر المذكورة وفق <a href="{{ root }}about.html">سياسة الموقع</a>. لاحظت خطأً؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.{% endif %}
+    {% if own_op %}مقال رأي يعبّر عن كاتبه.{% if has_channel %} للتعليق أو طلب تصحيح: <a href="{% if site.email %}mailto:{{ site.email }}?subject={{ ('تعليق: ' ~ a.title) | urlencode }}{% else %}{{ site.corrections_form }}{% endif %}">راسلنا</a>.{% endif %}
+    {% elif a.roundup %}ملخصات بصياغتنا لمقالات رأي وتحليل تعبّر عن كتّابها، وفق <a href="{{ root }}about.html">سياسة الموقع</a>.{% if has_channel %} لاحظت خطأً في التلخيص؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.{% endif %}
+    {% elif a.category == 'opinion' %}ملخص بصياغتنا لمقال رأي يعبّر عن كاتبه، وفق <a href="{{ root }}about.html">سياسة الموقع</a>.{% if has_channel %} لاحظت خطأً في التلخيص؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.{% endif %}
+    {% elif own_news %}أُعدّ هذا الخبر من مصادره المذكورة وفق <a href="{{ root }}about.html">سياسة الموقع</a>.{% if has_channel %} لاحظت خطأً؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.{% endif %}
+    {% else %}أُعدّ هذا الخبر آلياً من المصادر المذكورة وفق <a href="{{ root }}about.html">سياسة الموقع</a>.{% if has_channel %} لاحظت خطأً؟ <a href="{{ correct_link }}">أرسل طلب تصحيح</a>.{% endif %}{% endif %}
   </p>
 </article>
 

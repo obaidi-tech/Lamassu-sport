@@ -60,6 +60,7 @@ def load_live(path: str, today: date, now: datetime | None = None) -> list:
             continue                                     # over: the next match takes its place
         out.append({"id": mid, "title": str(m.get("title") or ""), "until": until, "when": when,
                     "ends_ms": int(ends.timestamp() * 1000) if ends else 0,
+                    "start_ms": int(when.replace(tzinfo=RIYADH).timestamp() * 1000) if when else 0,
                     "src": f"https://widgets.sofascore.com/{lang}/embed/liveResult?id={mid}&widgetTheme=light",
                     "page": f"https://www.sofascore.com/event/{mid}"})
     # by kick-off; matches without a time keep their place after the timed ones of the same day

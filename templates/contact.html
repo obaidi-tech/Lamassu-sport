@@ -4,7 +4,7 @@
 {% block main %}
 <article class="story prose contact">
   <h1>تواصل معنا</h1>
-  <p>نرحب برسائلكم في كل ما يخص الموقع: تصحيح معلومة في خبر منشور، أو اقتراح موضوع أو قصة تستحق التغطية، أو مقال رأي ترغبون في نشره.</p>
+  {% if site.email or site.linkedin or site.corrections_form %}<p>نرحب برسائلكم في كل ما يخص الموقع: تصحيح معلومة في خبر منشور، أو اقتراح موضوع أو قصة تستحق التغطية، أو مقال رأي ترغبون في نشره.</p>{% endif %}
 
   <div class="contact__cards">
     {% if site.email %}

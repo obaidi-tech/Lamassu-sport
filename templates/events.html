@@ -16,5 +16,5 @@
   <ul class="events__list">{% for e in items %}{{ event_card(e) }}{% endfor %}</ul>
 </section>
 {% endfor %}
-<p class="events__foot">{% if events_updated %}<strong>آخر تحديث للمواعيد: {{ events_updated }}.</strong> {% endif %}المواعيد كما أعلنتها الجهات المنظمة، وقد تتغير. لاحظت موعداً غير دقيق؟ <a href="{{ root }}contact.html">راسلنا</a>.</p>
+<p class="events__foot">{% if events_updated %}<strong>آخر تحديث للمواعيد: {{ events_updated }}.</strong> {% endif %}المواعيد كما أعلنتها الجهات المنظمة، وقد تتغير.{% if site.corrections_form or site.email %} لاحظت موعداً غير دقيق؟ <a href="{% if site.corrections_form %}{{ site.corrections_form }}{% else %}mailto:{{ site.email }}{% endif %}">راسلنا</a>.{% endif %}</p>
 {% endblock %}
