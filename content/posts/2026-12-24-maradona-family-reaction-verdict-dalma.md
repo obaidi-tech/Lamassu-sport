@@ -25,6 +25,10 @@ related:
 
 أما جيانينا فقالت إنها تشعر بمشاعر مختلطة. وحضر جلسة النطق بالحكم أبناء مارادونا الخمسة وأفراد آخرون من عائلته، الذين تأثروا بشدة عند تلاوة الأحكام، فيما احتفل مشجعون تجمعوا خارج المحكمة.
 
+<a id='J1cvlLj8QVZXSLET603z3A' class='gie-single' href='https://www.gettyimages.com/detail/984955664' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'J1cvlLj8QVZXSLET603z3A',sig:'Hfp0bT_stBYpcAtm_7E8vxdXyz1BoBEef8MY0-MS3aw=',w:'594px',h:'479px',items:'984955664',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: الراحل دييغو مارادونا مع أفراد من عائلته.
+
 ## الأحكام
 
 أصدرت المحكمة أحكامها بالإجماع بعد محاكمة استمرت أشهراً، وتراوحت العقوبات بين ثلاث سنوات مع وقف التنفيذ وعشر سنوات سجناً:
