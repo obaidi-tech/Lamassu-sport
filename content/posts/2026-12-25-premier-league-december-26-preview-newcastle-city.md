@@ -37,6 +37,10 @@ related:
 
 ## ليفربول وفيلا
 
+<a id='fjhd8VyuRGlClQgnaGRn5w' class='gie-single' href='https://www.gettyimages.com/detail/2306305022' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fjhd8VyuRGlClQgnaGRn5w',sig:'sxICUDKQgP49o-LmXqHkS6i5hKjlIHL1OSKaFoIoFeg=',w:'594px',h:'396px',items:'2306305022',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: لاعبو ليفربول.
+
 يزور ليفربول، الرابع برصيد 29 نقطة، ملعب هال سيتي التاسع (24 نقطة)، بعد فوزه على توتنهام 2-1 في الجولة الماضية. ويفتتح أستون فيلا السابع اليوم باستضافة ليدز الخامس، في مواجهة بين فريقين يفصلهما نقطتان فقط، بعد أن عاد فيلا من ستامفورد بريدج بفوز 2-0 على تشيلسي رغم النقص العددي.
 
 ويحل برايتون الثالث (30 نقطة) ضيفاً على فولهام السابع عشر، فيما يستضيف توتنهام بورنموث بعد أن أكد مدربه روبرتو دي زيربي ثقته بالمهاجم دومينيك سولانكي.
