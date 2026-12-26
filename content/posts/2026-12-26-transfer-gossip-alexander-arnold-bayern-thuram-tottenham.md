@@ -11,7 +11,8 @@ tags:
   - الدوري الإنجليزي
   - ريال مدريد
 sources:
-  - نص من فريق تحرير لاماسو (جولة صحف بي بي سي سبورت) | | ناقل
+  - نص من فريق تحرير لاماسو | | ناقل
+  - بي بي سي سبورت (جولة الصحف) | https://www.bbc.com/sport/football/articles/cmgrrwdljenno | موقع
   - غول (باشتراك) | https://www.goal.com/en-gb/news/trent-alexander-arnold-bayern-munich-real-madrid-jose-mourinho-liverpool/bltfe5a2f4f4a2c6681 | موقع
   - فوتبول 365 | https://www.football365.com/news/man-utd-ex-liverpool-star-appeals-pochettino-january-signing-verdict-reached-selling | موقع
   - كالتشيو ميركاتو | https://www.calciomercato.it/2026/12/25/pericolo-premier-e-ausilio-per-thuram-la-risposta-dellinter-cm/ | موقع
