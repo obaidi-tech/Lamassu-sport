@@ -5,6 +5,8 @@ label: تقارير
 date: 2026-12-27 22:40
 excerpt: أنفقت أندية كرة القدم الاحترافية للرجال 1.33 مليار دولار على أتعاب وكلائها في الانتقالات الدولية خلال 2026، في ثاني أعلى حصيلة سنوية منذ 2017، بحسب تقرير الفيفا السنوي لوكلاء كرة القدم.
 no_image: true
+getty: |
+  <a id='_0NI5VxARmFfw7xhCwk60A' class='gie-single' href='https://www.gettyimages.com/detail/977341946' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'_0NI5VxARmFfw7xhCwk60A',sig:'SF0_oZqIAOl_JmlXXZNRN24hKR7b0MXRdP8rOIbl7CU=',w:'594px',h:'396px',items:'977341946',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - فيفا
 sources:
