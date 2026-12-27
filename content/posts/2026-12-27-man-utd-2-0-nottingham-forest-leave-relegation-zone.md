@@ -5,7 +5,7 @@ date: 2026-12-27 21:45
 excerpt: فاز مانشستر يونايتد على ضيفه نوتنغهام فورست 2-0 في أولد ترافورد بهدفين في مطلع الشوط الثاني، ليقفز من المركز الأخير إلى السابع عشر برصيد 14 نقطة ويغادر منطقة الهبوط مؤقتاً.
 no_image: true
 getty: |
-  <a id='J6BiUp8cRYxOkV1UtshmCA' class='gie-single' href='https://www.gettyimages.com/detail/2310881943' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'J6BiUp8cRYxOkV1UtshmCA',sig:'D7ULUekwprtf3VIiV2ay7WfQb33pjDl68qE0jsSZ6rg=',w:'594px',h:'387px',items:'2310881943',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='pV6vjM3HR1l-Qlcr8r4GJA' class='gie-single' href='https://www.gettyimages.com/detail/2311909330' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'pV6vjM3HR1l-Qlcr8r4GJA',sig:'jj8y-UR3rrk0ypIe_f-Og7G7vqc-A-AiprboNmxk35M=',w:'594px',h:'413px',items:'2311909330',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 story_id: man-utd-crisis-2026
