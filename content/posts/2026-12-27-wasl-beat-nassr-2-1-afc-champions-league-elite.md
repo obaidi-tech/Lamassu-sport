@@ -10,6 +10,8 @@ tags:
   - النصر
 sources:
   - نص من فريق تحرير لاماسو | | ناقل
+  - الاتحاد الآسيوي لكرة القدم | https://www.the-afc.com/en/club/afc_champions_league_elite.html/news/md3-al-nassr-club-ksa-x-x-al-wasl-fc-uae-1 | رسمي
+  - وكالة أنباء الإمارات (وام) | https://www.wam.ae/en/article/c3yo6xd-afc-champions-league-elite-west-region-uaes-wasl | وكالة
   - يلا كورة (قائمة النصر للمباراة) | https://www.yallakora.com/asian-champions-league/3054/news/579724/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A-%D8%A3%D8%AC%D9%86%D8%A8%D9%8A-%D9%81%D9%82%D8%B7-%D9%8A%D8%AF%D8%B9%D9%85%D8%A7%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D9%88%D8%B5%D9%84 | موقع
 related:
   - 2026-12-27-nassr-wasl-afc-champions-league-elite-preview.md
