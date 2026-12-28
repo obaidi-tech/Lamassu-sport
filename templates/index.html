@@ -5,7 +5,7 @@
    "description": site.description or site.tagline,
    "potentialAction": {"@type": "SearchAction", "target": site.site_url | trim('/') ~ '/search.html?q={search_term_string}', "query-input": "required name=search_term_string"}},
   {"@context": "https://schema.org", "@type": "Organization", "name": site.site_name, "url": site.site_url | trim('/') ~ '/',
-   "logo": site.site_url | trim('/') ~ '/icon-512.png', "slogan": site.tagline, "sameAs": ([site.linkedin] if site.linkedin else [])}
+   "logo": site.site_url | trim('/') ~ '/icon-512.png', "slogan": site.tagline, "sameAs": (([site.instagram] if site.instagram else []) + ([site.linkedin] if site.linkedin else []))}
 ] | tojson_ar }}</script>{% endblock %}
 {% block hero %}
 {% if lead and lead.getty %}

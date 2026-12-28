@@ -133,6 +133,8 @@ class Builder:
         self.site["email"] = email if "@" in email and "example." not in email else ""
         li = str(self.site.get("linkedin_url") or "")
         self.site["linkedin"] = li if li.startswith("https://") and "linkedin.com/" in li else ""
+        ig = str(self.site.get("instagram_url") or "")
+        self.site["instagram"] = ig if ig.startswith("https://www.instagram.com/") else ""
         form = str(self.site.get("contribute_form_url") or "").strip()
         ok_form = form.startswith("https://") and any(h in form for h in ("docs.google.com/forms", "forms.gle/"))
         self.site["contribute"] = form if ok_form else ""

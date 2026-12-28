@@ -13,6 +13,12 @@
       <span class="contact__value" dir="ltr">{{ site.email }}</span>
     </a>
     {% endif %}
+    {% if site.instagram %}
+    <a class="contact__card" href="{{ site.instagram }}" target="_blank" rel="noopener me">
+      <span class="contact__label">إنستغرام</span>
+      <span class="contact__value" dir="ltr">@lamassusport</span>
+    </a>
+    {% endif %}
     {% if site.linkedin %}
     <a class="contact__card" href="{{ site.linkedin }}" target="_blank" rel="noopener me">
       <span class="contact__label">لينكدإن{% if site.owner_name %} — {{ site.owner_name }}{% endif %}</span>
