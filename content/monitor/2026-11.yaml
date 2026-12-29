@@ -5849,3 +5849,12 @@ entries:
     archive_checked: true
     post: 2026-12-28-premier-league-matchday-18-preview-everton-city.md
     note: "تقديم الجولة 18 من نص المالك (يُنشر مساء الاثنين ليغني عن تقديم مخطط الثلاثاء). المواعيد من موقع الدوري وسبورت رادار، والترتيب من standings. غيتي 2310707057 من تقديم 26 ديسمبر."
+  - id: M-2026-12-29-01
+    date: 2026-12-29 09:20
+    title: "بريتشارد يقود بوسطن للفوز على كليفلاند"
+    source: سبورت رادار عبر fetch_sports_data
+    status: جديد
+    verified: true
+    archive_checked: true
+    post: 2026-12-29-pritchard-28-celtics-cavaliers-nba-roundup.md
+    note: "مهمة مجدولة (أُعيدت جدولتها مرتين لانتظار نهاية دنفر-مينيسوتا). 4 مباريات منتهية، game_stats للأربع. كل الأرقام «بحسب بيانات المباريات». غيتي 2298755256."
