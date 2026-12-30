@@ -6,7 +6,7 @@ date: 2026-12-30 01:35
 excerpt: اكتسح ليدز يونايتد مضيفه هال سيتي 5-0 وصعد إلى المركز الرابع، وسجل عمر مرموش هدف توتنهام في التعادل 1-1 مع برايتون، فيما تعادل إيفرتون ومانشستر سيتي سلبياً في افتتاح الجولة 18 من الدوري الإنجليزي.
 no_image: true
 getty: |
-  <a id='lI2HvoI-SWVUau2-ZOb9Ew' class='gie-single' href='https://www.gettyimages.com/detail/2309304373' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'lI2HvoI-SWVUau2-ZOb9Ew',sig:'ahJUmT2r1WUP4hlXPDpJ0rx7yHLE7xDXzfOH9QH9XTg=',w:'594px',h:'396px',items:'2309304373',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='JPyZ4kj5R79GTpArv1k3Cg' class='gie-single' href='https://www.gettyimages.com/detail/2311240056' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'JPyZ4kj5R79GTpArv1k3Cg',sig:'QXQR-VINXno4t53hB5o8_avVykTZ1MWCpI-YiPW0Ytg=',w:'594px',h:'396px',items:'2311240056',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 sources:
