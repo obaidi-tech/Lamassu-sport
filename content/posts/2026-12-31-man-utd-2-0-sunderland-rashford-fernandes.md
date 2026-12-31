@@ -7,7 +7,7 @@ follows: 2026-12-27-man-utd-2-0-nottingham-forest-leave-relegation-zone.md
 excerpt: تغلب مانشستر يونايتد على ضيفه سندرلاند 2-0 بهدفي ماركوس راشفورد وبرونو فيرنانديز، محققاً فوزه الثاني توالياً بشباك نظيفة، ليبتعد أربع نقاط عن مراكز الهبوط في الدوري الإنجليزي.
 no_image: true
 getty: |
-  <a id='vSoWdEhJSKFjD0KpvG1bgQ' class='gie-single' href='https://www.gettyimages.com/detail/2311909570' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'vSoWdEhJSKFjD0KpvG1bgQ',sig:'Hndtm3FlvJv-fQ7l9OcZIwwaJopH-dH6kMI_WZaqvu4=',w:'594px',h:'396px',items:'2311909570',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='uI2FCOXpS3lctk1VCfSmXw' class='gie-single' href='https://www.gettyimages.com/detail/2311467043' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'uI2FCOXpS3lctk1VCfSmXw',sig:'ADu-fLsIFya46eaBmlFKBJDLfxQRFlnlObg9d5dpJng=',w:'594px',h:'396px',items:'2311467043',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 sources:
