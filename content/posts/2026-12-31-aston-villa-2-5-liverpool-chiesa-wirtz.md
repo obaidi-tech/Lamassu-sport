@@ -5,7 +5,7 @@ date: 2026-12-31 01:25
 excerpt: قلب ليفربول تأخره بهدفين أمام مضيفه أستون فيلا إلى فوز كبير 5-2 مستغلاً طرد تايرون مينغز، ليصعد إلى المركز الرابع في الدوري الإنجليزي ويتراجع فيلا إلى الثامن.
 no_image: true
 getty: |
-  <a id='5-svpRC6SfNl_W6y0yN2tw' class='gie-single' href='https://www.gettyimages.com/detail/2310231131' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'5-svpRC6SfNl_W6y0yN2tw',sig:'51mmsA-FJHMCZ_Z9ACdXtzsDWL59-AgfZMGpu-1QPAk=',w:'594px',h:'396px',items:'2310231131',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='oGezEW4VQ21ZDvkB7MGMrQ' class='gie-single' href='https://www.gettyimages.com/detail/2311481083' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'oGezEW4VQ21ZDvkB7MGMrQ',sig:'erwlamNw26H_feNeZRgbi1fcbeb-NwfC-TPD1YaFqYQ=',w:'594px',h:'396px',items:'2311481083',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 sources:
