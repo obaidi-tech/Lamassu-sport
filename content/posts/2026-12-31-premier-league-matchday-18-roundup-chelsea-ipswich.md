@@ -6,7 +6,7 @@ date: 2026-12-31 01:45
 excerpt: اكتسح تشيلسي مضيفه إبسويتش 4-0 بثنائية من مويسيس كايسيدو، وأهدر نيوكاسل تقدمه بهدفين أمام نوتنغهام فورست، في ختام الجولة 18 من الدوري الإنجليزي التي ابتعد فيها أرسنال بست نقاط في الصدارة وسحق فيها ليفربول أستون فيلا 5-2.
 no_image: true
 getty: |
-  <a id='fjhd8VyuRGlClQgnaGRn5w' class='gie-single' href='https://www.gettyimages.com/detail/2306305022' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'fjhd8VyuRGlClQgnaGRn5w',sig:'sxICUDKQgP49o-LmXqHkS6i5hKjlIHL1OSKaFoIoFeg=',w:'594px',h:'396px',items:'2306305022',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='lIjAouwvQmZ0uRgShRlzOQ' class='gie-single' href='https://www.gettyimages.com/detail/2312316997' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'lIjAouwvQmZ0uRgShRlzOQ',sig:'3uO8b0tN5C7cqPcDUCUj7OYNlXph62lrXW-JgzV2CoM=',w:'594px',h:'397px',items:'2312316997',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 sources:
