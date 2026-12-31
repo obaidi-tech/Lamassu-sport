@@ -5,7 +5,7 @@ date: 2026-12-31 00:35
 excerpt: قلب أرسنال تأخره أمام مضيفه فولهام إلى فوز 2-1 بهدفي بييرو إنكابيي وخريستوس تزوليس، ليرفع رصيده إلى 41 نقطة ويبتعد بست نقاط عن مانشستر سيتي في صدارة الدوري الإنجليزي مع نهاية العام.
 no_image: true
 getty: |
-  <a id='gCF8G612TopsridWQmfgjw' class='gie-single' href='https://www.gettyimages.com/detail/2312304855' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'gCF8G612TopsridWQmfgjw',sig:'JV4_XrKc9e0qWyumnTdVbFX1-gUsDdAVbgdzaWth6_s=',w:'594px',h:'396px',items:'2312304855',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+  <a id='oGezEW4VQ21ZDvkB7MGMrQ' class='gie-single' href='https://www.gettyimages.com/detail/2311481083' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'oGezEW4VQ21ZDvkB7MGMrQ',sig:'erwlamNw26H_feNeZRgbi1fcbeb-NwfC-TPD1YaFqYQ=',w:'594px',h:'396px',items:'2311481083',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - الدوري الإنجليزي
 sources:
@@ -26,6 +26,10 @@ related:
 افتتح كالفن باسي التسجيل لفولهام من مسافة قريبة في الدقيقة 12 إثر ركلة ركنية، قبل أن يعادل المدافع بييرو إنكابيي لأرسنال في الدقيقة 20 بعد تمريرة من نوني مادويكي. وفي الدقيقة 41، أنهى خريستوس تزوليس هجمة مرتدة سريعة بدأت من رمية ديفيد رايا وصنعها كاي هافيرتز، ليمنح فريقه التقدم.
 
 ولم يشهد الشوط الثاني أهدافاً، رغم فرص إضافية لأرسنال. وسدد الفريق اللندني 14 كرة منها 7 على المرمى، مقابل 5 تسديدات لفولهام واحدة منها فقط بين الخشبات الثلاث، بحسب بيانات المباراة.
+
+<a id='gCF8G612TopsridWQmfgjw' class='gie-single' href='https://www.gettyimages.com/detail/2312304855' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'gCF8G612TopsridWQmfgjw',sig:'JV4_XrKc9e0qWyumnTdVbFX1-gUsDdAVbgdzaWth6_s=',w:'594px',h:'396px',items:'2312304855',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
+
+تعليق: من مباراة فولهام وأرسنال في ملعب كرافن كوتيدج.
 
 ## صدارة بفارق ست نقاط
 
