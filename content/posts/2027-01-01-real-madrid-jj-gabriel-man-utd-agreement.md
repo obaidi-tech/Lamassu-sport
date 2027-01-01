@@ -4,6 +4,8 @@ category: top5
 date: 2027-01-01 22:10
 excerpt: أعلن ريال مدريد ومانشستر يونايتد التوصل إلى اتفاق لانتقال المهاجم الشاب جيه جيه غابرييل (16 عاماً) إلى أكاديمية النادي الإسباني، بعد أشهر من مغادرته النادي الإنجليزي.
 no_image: true
+getty: |
+  <a id='odZiAJ5XQYl9tlhAAn7RqA' class='gie-single' href='https://www.gettyimages.com/detail/2292852871' target='_blank' style='color:#a7a7a7;text-decoration:none;font-weight:normal !important;border:none;display:inline-block;'>Embed from Getty Images</a><script>window.gie=window.gie||function(c){(gie.q=gie.q||[]).push(c)};gie(function(){gie.widgets.load({id:'odZiAJ5XQYl9tlhAAn7RqA',sig:'BPCoLuO1csPdLEcWOzDiv3sZ8v2utbzWlZ9UKFdf9q0=',w:'594px',h:'396px',items:'2292852871',caption: true ,tld:'com',is360: false })});</script><script src='//embed-cdn.gettyimages.com/widgets.js' charset='utf-8' async></script>
 tags:
   - ريال مدريد
 sources:
