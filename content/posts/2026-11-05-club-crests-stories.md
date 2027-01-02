@@ -10,6 +10,25 @@ sources:
   - ويكيبيديا (إنتر ميلان) | https://en.wikipedia.org/wiki/Inter_Milan
   - ويكيبيديا (طائر ليفر) | https://en.wikipedia.org/wiki/Liver_bird
   - ويكيبيديا (بوكا جونيورز) | https://en.wikipedia.org/wiki/Boca_Juniors
+  - يوفنتوس: توم سافيدج وقمصان نوتس كاونتي | https://www.juventus.com/en/news/news/2017/-black-and-white-brothers-unite-in-the-name-of-tom-savage-.php
+  - ذا ناشيونال: يوفنتوس على خطى نوتس كاونتي | https://www.thenationalnews.com/sport/bianconeri-following-in-county-s-footsteps-1.484716
+  - برشلونة: أصل ألوان النادي | https://www.fcbarcelona.com/en/news/813829/the-origins-of-fc-barcelonas-colours
+  - لاليغا: أصل ألوان برشلونة وأتلتيكو | https://www.laliga.com/es-AR/noticias/origen-colores-fc-barcelona-atletico-de-madrid
+  - أتلتيك بلباو: كيف صار النادي أحمر وأبيض | https://www.athletic-club.eus/en/news/2021/01/09/how-athletic-turned-red-and-white/
+  - أتلتيك بلباو: تاريخ النادي | https://www.athletic-club.eus/en/club/history
+  - أرشيف أرسنال: أصل القمصان الحمراء | https://thearsenalcollection.org.uk/?p=43209
+  - فور فور تو: كتاب قميص أرسنال وتفنيد رواية فورست | https://www.fourfourtwo.com/features/the-arsenal-shirt-review-a-sumptuous-history-of-one-of-footballs-most-famous-kits
+  - ميلان: تاريخ النادي | https://www.acmilan.com/en/club/history
+  - ميلان: تكريم هربرت كيلبين | https://www.acmilan.com/en/news/articles/club/2019-12-16/ac-milan-and-the-city-of-milan-celebrate-kilpin
+  - إنتر: ألوان الليل | https://110.inter.it/en/?cat=257
+  - إنتر: تاريخ الشعار وتطوره | https://inter.it/en/news/2021-03-27-history-inter-crest
+  - ريال مدريد: ذكرى منح لقب «ريال» | https://www.realmadrid.com/en-US/news/club/latest-news/se-cumplen-105-anos-desde-que-el-club-recibio-el-titulo-de-real-29-06-2025
+  - غول: ريال مدريد والتاج عبر التاريخ | https://www.goal.com/en/news/general-franco-real-madrid-king-history-behind-clubs-link-spain-establishment/fcoqldp8h2bb1841o2rspmuhe
+  - الدوري الفرنسي: تعريف باريس سان جيرمان وشعاره | https://www.ligue1.com/Articles/NEWS/2020/03/17/all-you-need-to-know-paris-saint-germain
+  - أوروبا 1: مهد لويس الرابع عشر في شعار باريس سان جيرمان | https://www.europe1.fr/node/206081
+  - ليفربول: 60 عاماً على الزي الأحمر بالكامل | https://www.liverpoolfc.com/news/60-years-liverpool-wear-all-red-strip-first-time
+  - ليفربول: 25 نوفمبر 1964 | https://bootroom.liverpoolfc.com/history/timeline/1944-1969/reds-sport-all-red-kit-for-first-time
+  - إل غرافيكو: حكايات ألوان الأندية الأرجنتينية | https://www.elgrafico.com.ar/articulo/%C2%A1habla-memoria!/33281/detras-de-estos-colores-hay-una-historia%E2%80%A6
 commons: File:1899 Foot-Ball Club Juventus.jpg
 image_alt: فريق يوفنتوس عام 1899، في سنواته الأولى بتورينو
 ---
